@@ -24,16 +24,24 @@ def fetch_text(
         url, data=body, headers=request_headers, method=method
     )
     last_error: Exception | None = None
-    for attempt in range(attempts):
+    attempt = 0
+    while True:
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 return response.read().decode("utf-8", errors="replace")
+        except urllib.error.HTTPError as exc:
+            # Workday rate-limits bursts; wait and retry up to 4 times.
+            if exc.code == 429 and attempt < 4:
+                attempt += 1
+                time.sleep(6 * attempt)
+                continue
+            raise
         except (urllib.error.URLError, TimeoutError) as exc:
             last_error = exc
-            if attempt + 1 < attempts:
-                time.sleep(1.5 * (attempt + 1))
-    assert last_error is not None
-    raise last_error
+            attempt += 1
+            if attempt >= attempts:
+                raise last_error
+            time.sleep(1.5 * attempt)
 
 
 def fetch_json(url: str, *, timeout: int = 25) -> object:

@@ -442,7 +442,7 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
         return (info.get("jobPostingInfo") or {}) if isinstance(info, dict) else {}
 
     jobs: list[Job] = []
-    with ThreadPoolExecutor(max_workers=6) as executor:
+    with ThreadPoolExecutor(max_workers=3) as executor:
         for item, info in zip(candidates, executor.map(detail, candidates)):
             locations = [info.get("location") or item.get("locationsText", ""), *(info.get("additionalLocations") or [])]
             exact = (info.get("startDate") or "")[:10]
@@ -536,7 +536,7 @@ def fetch_all(config: dict[str, Any]) -> FetchResult:
         for source_type, adapter in adapters.items()
         for board in config.get(source_type, [])
     ]
-    with ThreadPoolExecutor(max_workers=6) as executor:
+    with ThreadPoolExecutor(max_workers=3) as executor:
         futures = {executor.submit(adapter, board): source_id for source_id, adapter, board in tasks}
         for future in as_completed(futures):
             source_id = futures[future]

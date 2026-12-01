@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
@@ -127,7 +128,34 @@ def check_sources(root: Path) -> int:
         print(f"{source_id:55} {raw:>6} {interns:>12} {qualified:>10} {priority:>9}")
     for error in result.errors:
         print(f"FAILED {error}")
+    kept = {
+        (job.source_id, job.title, job.location)
+        for job in qualify_jobs(result.jobs, load_companies(companies_path), load_blocklist(companies_path))
+    }
+    print("\nIntern-like postings from employer sites that were NOT kept, with the reason:")
+    for job in result.jobs:
+        if not job.source_id.startswith("workday:") or (job.source_id, job.title, job.location) in kept:
+            continue
+        if not re.search(r"\b(intern|internship|co-?op)\b", job.title, re.I):
+            continue
+        print(f"  {job.company[:22]:22} | {job.title[:70]:70} | {job.location[:30]:30} | {_reject_reason(job)}")
     return 0
+
+
+def _reject_reason(job: Job) -> str:
+    from .normalize import is_summer_2027, is_unpaid, is_us_location
+
+    if classify_role(job.title, job.description) is None:
+        return "role not relevant"
+    if requires_graduate_student(f"{job.title} {job.apply_url}", job.description):
+        return "graduate students only"
+    if not is_summer_2027(job.title, job.description, job.source_id):
+        return "not Summer 2027"
+    if not is_us_location(job.location, job.description):
+        return "not U.S."
+    if is_unpaid(job.title, job.description):
+        return "unpaid"
+    return "duplicate or other"
 
 
 def send_digest(root: Path, *, force: bool = False, preview: Path | None = None) -> int:

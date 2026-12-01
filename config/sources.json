@@ -315,6 +315,12 @@
       "name": "Engineering list (Tracker05)",
       "url": "https://raw.githubusercontent.com/Tracker05/mechanical-engineering-internships/main/README.md",
       "skip_sections": "fall|spring|winter|drop radar|timeline"
+    },
+    {
+      "id": "zapply",
+      "name": "Internships list (zapplyjobs)",
+      "url": "https://raw.githubusercontent.com/zapplyjobs/Internships-2027/main/README.md",
+      "assume_us": true
     }
   ]
 }

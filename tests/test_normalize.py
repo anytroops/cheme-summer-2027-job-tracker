@@ -47,10 +47,12 @@ class NormalizeTests(unittest.TestCase):
             with self.subTest(title=title):
                 self.assertIsNone(classify_role(title))
 
-    def test_generic_engineering_needs_cheme_in_description(self) -> None:
-        title = "Engineering Internship, Summer 2027"
-        self.assertEqual(classify_role(title, "Majors: Chemical Engineering, Mechanical"), "general_engineering")
-        self.assertIsNone(classify_role(title, "Majors: Mechanical, Electrical"))
+    def test_generic_engineering_titles_are_kept(self) -> None:
+        self.assertEqual(classify_role("Engineering Internship, Summer 2027"), "general_engineering")
+        self.assertEqual(classify_role("Biomedical Engineering Intern, Imaging"), "general_engineering")
+        self.assertEqual(classify_role("R&D Device Engineer Summer Intern"), "rnd")
+        self.assertIsNone(classify_role("Site Reliability Engineer Co-op"))
+        self.assertIsNone(classify_role("Network Engineering & Operations Intern"))
 
     def test_cheme_title_overrides_excluded_discipline(self) -> None:
         self.assertEqual(

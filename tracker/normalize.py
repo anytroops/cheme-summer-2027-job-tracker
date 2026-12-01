@@ -36,7 +36,8 @@ _EXCLUDED_TITLE = re.compile(
     r"data analy|business intelligence|forward deployed|drone|agile|insurance|underwriting|wealth|banking|"
     r"investment|consult|social media|content|editorial|retail store|store operations|flight|aviation|"
     r"construction|real estate|ux|user experience|game|animation|sports|analytics|insights|research analyst|"
-    r"intelligence|data\b|global technology|regulatory products)",
+    r"intelligence|data\b|global technology|regulatory products|site reliability|network|cloud|devops|"
+    r"security|it support|help desk|technical support|customer support)",
     re.I,
 )
 # A title that mentions one of these is kept even when it also names an excluded discipline.
@@ -155,7 +156,7 @@ def classify_role(title: str, description: str = "") -> str | None:
     for role, pattern in _ROLE_PATTERNS:
         if re.search(pattern, text, re.I):
             return role
-    if _GENERAL_ENGINEERING.search(text) and _CHEME_DESCRIPTION.search(plain_text(description)):
+    if _GENERAL_ENGINEERING.search(text):
         return "general_engineering"
     return None
 
