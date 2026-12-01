@@ -122,7 +122,7 @@ class SourceTests(unittest.TestCase):
             jobs = fetch_workday(board, today=date(2026, 12, 1))
 
         self.assertIn({"jobFamilyGroup": ["INT"], "locationCountry": ["US"]}, seen)
-        self.assertIn({"locationCountry": ["US"]}, seen)  # keyword search keeps the U.S. filter
+        self.assertIn({}, seen)  # keyword search runs unfiltered, exactly as before
         # Category postings are kept even when the title lacks "intern" (the student-worker role).
         self.assertEqual(len(jobs), 3)
 

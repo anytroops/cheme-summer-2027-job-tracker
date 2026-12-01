@@ -423,7 +423,7 @@ def _clearly_foreign(text: str) -> bool:
 
 WORKDAY_NOTES: dict[str, str] = {}
 
-_INTERN_FACET = re.compile(r"\b(intern|interns|internship|internships|co-?op|student|students|university|campus|early career)", re.I)
+_INTERN_FACET = re.compile(r"(?<!non-)(?<!non )\b(intern|interns|internship|internships|co-?op|students?|campus|early careers?)\b", re.I)
 _US_FACET = re.compile(r"^(united states( of america)?|usa|us)$", re.I)
 
 
@@ -501,16 +501,19 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
             # internship filter separately to avoid accidentally requiring all of them.
             for parameter, ids in intern_filter.items():
                 before = set(postings)
-                _workday_pages(base, {parameter: ids, **us_filter}, "", postings)
+                total = _workday_pages(base, {parameter: ids, **us_filter}, "", postings)
+                if us_filter and total == 0:
+                    # Some sites' country filter does not combine with categories; retry without it.
+                    _workday_pages(base, {parameter: ids}, "", postings)
                 category_paths |= set(postings) - before
-        if us_filter:
+        if us_filter and intern_filter:
             note += " + U.S. filter"
     except Exception as exc:  # Filters are an optimisation; keyword search below still runs.
         note = f"filters unavailable ({type(exc).__name__})"
 
     # 2. Keyword search as a safety net (with the U.S. filter when the site offers one).
     for term in board.get("searches", _DEFAULT_SEARCHES):
-        _workday_pages(base, dict(us_filter), term, postings)
+        _workday_pages(base, {}, term, postings)
     WORKDAY_NOTES[f"workday:{tenant}/{site}"] = f"{note}; {len(postings)} postings, {len(category_paths)} via category"
 
     candidates = [
