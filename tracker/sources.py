@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import html
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import UTC, date, datetime, timedelta
 from html.parser import HTMLParser
@@ -428,6 +429,7 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
     for term in board.get("searches", _DEFAULT_SEARCHES):
         offset = 0
         total = 0
+        retries = 0
         while offset < 1000:
             payload = request_json(
                 f"{base}/jobs",
@@ -437,11 +439,17 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
             )
             assert isinstance(payload, dict)
             page = payload.get("jobPostings") or []
+            total = max(total, int(payload.get("total") or 0))
+            if not page and offset < total and retries < 3:
+                # Throttled sites return an empty page instead of an error; wait and ask again.
+                retries += 1
+                time.sleep(8 * retries)
+                continue
             for item in page:
                 if item.get("externalPath"):
                     postings.setdefault(item["externalPath"], item)
+            time.sleep(0.6)
             # Workday only reports the total on the first page; later pages say 0.
-            total = max(total, int(payload.get("total") or 0))
             offset += 20
             if len(page) < 20 or offset >= total:
                 break
@@ -461,7 +469,7 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
         return (info.get("jobPostingInfo") or {}) if isinstance(info, dict) else {}
 
     jobs: list[Job] = []
-    with ThreadPoolExecutor(max_workers=3) as executor:
+    with ThreadPoolExecutor(max_workers=2) as executor:
         for item, info in zip(candidates, executor.map(detail, candidates)):
             locations = [info.get("location") or item.get("locationsText", ""), *(info.get("additionalLocations") or [])]
             exact = (info.get("startDate") or "")[:10]
@@ -555,14 +563,20 @@ def fetch_all(config: dict[str, Any]) -> FetchResult:
         for source_type, adapter in adapters.items()
         for board in config.get(source_type, [])
     ]
-    with ThreadPoolExecutor(max_workers=3) as executor:
-        futures = {executor.submit(adapter, board): source_id for source_id, adapter, board in tasks}
-        for future in as_completed(futures):
-            source_id = futures[future]
+    def run_group(group: list[tuple[str, Any, dict[str, Any]]]) -> None:
+        for source_id, adapter, board in group:
             try:
-                jobs.extend(future.result())
+                jobs.extend(adapter(board))
                 successes.add(source_id)
             except Exception as exc:  # A single source should not erase known jobs.
                 errors.append(f"{source_id}: {type(exc).__name__}: {exc}")
+
+    # Workday sites share infrastructure and throttle bursts, so they run one at a time
+    # in one lane while every other source runs in the other.
+    workday = [task for task in tasks if task[0].startswith("workday:")]
+    others = [task for task in tasks if not task[0].startswith("workday:")]
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        for future in [executor.submit(run_group, workday), executor.submit(run_group, others)]:
+            future.result()
     errors.sort()
     return FetchResult(jobs=jobs, successful_source_ids=successes, errors=errors)
