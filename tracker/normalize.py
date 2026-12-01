@@ -126,14 +126,14 @@ def canonical_url(url: str) -> str:
         for key, value in parse_qsl(parts.query, keep_blank_values=True)
         if key.lower() not in {"utm_source", "utm_medium", "utm_campaign", "ref", "source"}
     ]
-    path = parts.path.rstrip("/")
-    if "myworkday" in parts.netloc.lower():
-        path = path.lower()
-    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), path, urlencode(keep), ""))
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/"), urlencode(keep), ""))
 
 
 def make_job_id(company: str, title: str, location: str, url: str) -> str:
     clean_url = canonical_url(url)
+    if "myworkday" in clean_url:
+        # Workday paths are case-insensitive; the same posting is often listed with different casing.
+        clean_url = clean_url.lower()
     ats_id = external_job_key(clean_url)
     identity = (
         f"{normalize_name(company)}|external:{ats_id}"

@@ -137,6 +137,9 @@ class FilterRegressionTests(unittest.TestCase):
         self.assertEqual(detect_area("Manhattan, New York"), "nyc")
 
     def test_workday_urls_dedupe_case_insensitively(self) -> None:
-        a = canonical_url("https://amgen.wd1.myworkdayjobs.com/Careers/job/X_R-1")
-        b = canonical_url("https://amgen.wd1.myworkdayjobs.com/careers/job/x_r-1")
+        from tracker.normalize import make_job_id
+
+        a = make_job_id("Amgen", "T", "CA", "https://amgen.wd1.myworkdayjobs.com/Careers/job/X_R-1")
+        b = make_job_id("Amgen", "T", "Thousand Oaks", "https://amgen.wd1.myworkdayjobs.com/careers/job/x_r-1")
         self.assertEqual(a, b)
+        self.assertIn("/Careers/", canonical_url("https://amgen.wd1.myworkdayjobs.com/Careers/job/X_R-1"))
