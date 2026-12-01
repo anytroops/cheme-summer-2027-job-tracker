@@ -409,6 +409,15 @@ def _workday_posted_date(posted_on: str, today: date) -> str:
     return (today - timedelta(days=int(match.group(1)))).isoformat() if match else ""
 
 
+def _clearly_foreign(text: str) -> bool:
+    from .normalize import is_us_location
+
+    lowered = text.lower()
+    if re.search(r"\b(usa|united states|us-|-us\b)|/us-|/usa", lowered):
+        return False
+    return not is_us_location(text.replace("/", " ").replace("-", " "), "$1")
+
+
 def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[Job]:
     host, tenant, site = board["host"], board["tenant"], board["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
@@ -416,7 +425,8 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
     postings: dict[str, dict[str, Any]] = {}
     for term in board.get("searches", _DEFAULT_SEARCHES):
         offset = 0
-        while offset < 400:
+        total = 0
+        while offset < 1000:
             payload = request_json(
                 f"{base}/jobs",
                 method="POST",
@@ -428,11 +438,18 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
             for item in page:
                 if item.get("externalPath"):
                     postings.setdefault(item["externalPath"], item)
+            # Workday only reports the total on the first page; later pages say 0.
+            total = max(total, int(payload.get("total") or 0))
             offset += 20
-            if len(page) < 20 or offset >= int(payload.get("total") or 0):
+            if len(page) < 20 or offset >= total:
                 break
 
-    candidates = [item for item in postings.values() if _INTERNSHIP_HINT.search(item.get("title", ""))]
+    candidates = [
+        item
+        for item in postings.values()
+        if _INTERNSHIP_HINT.search(item.get("title", ""))
+        and not _clearly_foreign(item.get("locationsText", "") + " " + item.get("externalPath", ""))
+    ]
 
     def detail(item: dict[str, Any]) -> dict[str, Any]:
         try:

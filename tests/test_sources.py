@@ -67,6 +67,26 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(jobs[0].source_id, "workday:ms/External")
         self.assertNotIn("https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/job/NY/VP_2", calls)
 
+    def test_workday_keeps_paging_when_later_pages_report_zero_total(self) -> None:
+        board = {"company": "J&J", "host": "jj.wd5.myworkdayjobs.com", "tenant": "jj", "site": "JJ", "searches": ["intern"]}
+
+        def page(offset: int) -> dict:
+            items = [
+                {"title": f"Process Intern {offset + i}", "externalPath": f"/job/Raritan-New-Jersey/P_{offset + i}",
+                 "locationsText": "Raritan, New Jersey", "postedOn": "Posted Today"}
+                for i in range(20 if offset < 40 else 5)
+            ]
+            return {"total": 45 if offset == 0 else 0, "jobPostings": items}
+
+        def fake_request(url: str, **kwargs: object) -> object:
+            if url.endswith("/jobs"):
+                return page(kwargs["payload"]["offset"])
+            return {"jobPostingInfo": {"jobDescription": "Summer 2027"}}
+
+        with patch("tracker.sources.request_json", side_effect=fake_request):
+            jobs = fetch_workday(board, today=date(2026, 12, 1))
+        self.assertEqual(len(jobs), 45)
+
     def test_oracle_parses_requisitions(self) -> None:
         board = {"company": "JPMorgan Chase", "host": "jpmc.fa.oraclecloud.com", "site": "CX_1001", "searches": ["intern"]}
         payload = {
