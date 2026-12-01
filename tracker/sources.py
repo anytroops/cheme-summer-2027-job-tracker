@@ -13,7 +13,7 @@ from .fetch import fetch_json, fetch_text, request_json
 from .models import FetchResult, Job
 from .normalize import plain_text
 
-_DEFAULT_SEARCHES = ("intern", "co-op")
+_DEFAULT_SEARCHES = ("intern", "internship", "co-op")
 _INTERNSHIP_HINT = re.compile(r"\b(intern|internship|co-?op|summer)\b", re.I)
 
 
