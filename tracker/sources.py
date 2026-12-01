@@ -13,7 +13,7 @@ from .fetch import fetch_json, fetch_text, request_json
 from .models import FetchResult, Job
 from .normalize import plain_text
 
-_DEFAULT_SEARCHES = ("intern", "internship", "co-op")
+_DEFAULT_SEARCHES = ("intern", "co-op")
 _INTERNSHIP_HINT = re.compile(r"\b(intern|internship|co-?op|summer)\b", re.I)
 
 
@@ -633,12 +633,12 @@ def fetch_all(config: dict[str, Any]) -> FetchResult:
             except Exception as exc:  # A single source should not erase known jobs.
                 errors.append(f"{source_id}: {type(exc).__name__}: {exc}")
 
-    # Workday sites share infrastructure and throttle bursts, so they run one at a time
-    # in one lane while every other source runs in the other.
+    # Workday sites run in three lanes (each lane one site at a time) next to the other sources.
     workday = [task for task in tasks if task[0].startswith("workday:")]
     others = [task for task in tasks if not task[0].startswith("workday:")]
-    with ThreadPoolExecutor(max_workers=2) as executor:
-        for future in [executor.submit(run_group, workday), executor.submit(run_group, others)]:
+    lanes = [workday[index::3] for index in range(3)] + [others]
+    with ThreadPoolExecutor(max_workers=len(lanes)) as executor:
+        for future in [executor.submit(run_group, lane) for lane in lanes]:
             future.result()
     errors.sort()
     return FetchResult(jobs=jobs, successful_source_ids=successes, errors=errors)
