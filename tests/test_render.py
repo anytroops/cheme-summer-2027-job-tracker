@@ -39,7 +39,7 @@ class RenderTests(unittest.TestCase):
             CompanyRule("Merck", 1, "reason", ()),
         ]
         readme = render_readme([], "2026-12-01T00:00:00+00:00", rules)
-        section = readme[readme.index("## 🔎 Check these manually"):]
+        section = readme[readme.index("## 🔎 Also worth checking directly"):]
         self.assertIn("| Stepan Company | Chicago metro | Tier 3 · Accessible |", section)
         self.assertIn("google.com/search?q=Stepan+Company", section)
         self.assertNotIn("| Merck |", section)

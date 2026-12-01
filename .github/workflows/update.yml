@@ -4,10 +4,14 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      send_email_now:
+        description: "Send the email right away (ignores the once-a-day limit)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
-  issues: write
 
 concurrency:
   group: cheme-tracker-update
@@ -28,29 +32,25 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Refresh jobs
-        id: refresh
+        run: python -m tracker.cli update
+
+      - name: Send daily email
         env:
-          NEW_JOBS_OUTPUT: ${{ runner.temp }}/new-jobs.md
-          NEW_PREFERRED_OUTPUT: ${{ runner.temp }}/new-preferred.md
-          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-        shell: bash
+          EMAIL_USERNAME: ${{ secrets.EMAIL_USERNAME }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_GREETING_NAME: ${{ secrets.EMAIL_GREETING_NAME }}
         run: |
-          python -m tracker.cli update
-          if [[ -s "$NEW_JOBS_OUTPUT" ]]; then
-            echo "has_new_jobs=true" >> "$GITHUB_OUTPUT"
+          if [[ "${{ inputs.send_email_now }}" == "true" ]]; then
+            python -m tracker.cli email --force
           else
-            echo "has_new_jobs=false" >> "$GITHUB_OUTPUT"
-          fi
-          if [[ -s "$NEW_PREFERRED_OUTPUT" ]]; then
-            echo "has_new_preferred=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "has_new_preferred=false" >> "$GITHUB_OUTPUT"
+            python -m tracker.cli email
           fi
 
       - name: Commit material changes
         shell: bash
         run: |
-          if git diff --quiet; then
+          if git diff --quiet && [[ -z "$(git ls-files --others --exclude-standard data)" ]]; then
             echo "No material changes."
             exit 0
           fi
@@ -59,27 +59,3 @@ jobs:
           git add README.md data/
           git commit -m "chore: refresh internship listings"
           git push
-
-      - name: Notify repository owner about new jobs
-        if: steps.refresh.outputs.has_new_jobs == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          NEW_JOBS_OUTPUT: ${{ runner.temp }}/new-jobs.md
-        run: |
-          gh issue create \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "New Summer 2027 ChemE roles found" \
-            --body-file "$NEW_JOBS_OUTPUT" \
-            --assignee "$GITHUB_REPOSITORY_OWNER"
-
-      - name: Notify repository owner about new NYC / Chicago jobs
-        if: steps.refresh.outputs.has_new_preferred == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          NEW_PREFERRED_OUTPUT: ${{ runner.temp }}/new-preferred.md
-        run: |
-          gh issue create \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "📍 New NYC / Chicago Summer 2027 ChemE roles found" \
-            --body-file "$NEW_PREFERRED_OUTPUT" \
-            --assignee "$GITHUB_REPOSITORY_OWNER"

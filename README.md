@@ -10,19 +10,20 @@ U.S. Summer 2027 internships for a chemical engineering student (class of 2028, 
 
 Includes NYC, Long Island, Westchester, Fairfield County CT and New Jersey. Sorted by tier, then newest.
 
-_No open NYC / NJ roles right now. New ones trigger a separate GitHub issue._
+_No open NYC / NJ roles right now._
 
 ## 🌆 Chicago metro
 
 Includes Chicago and the surrounding suburbs (Deerfield, Abbott Park, Naperville, Bedford Park and more). Sorted by tier, then newest.
 
-_No open Chicago roles right now. New ones trigger a separate GitHub issue._
+_No open Chicago roles right now._
 
 ## Tiers
 
 - **Tier 1 · Top**: the most selective flagship ChemE programs (for example P&G, Dow, Chevron, J&J, Merck). Highest pay and strongest resume signal.
 - **Tier 2 · Strong**: large, well-known employers with established intern programs (for example Kraft Heinz, Mondelez, IFF, Baxter, BD).
 - **Tier 3 · Accessible**: established mid-size employers with formal programs where offers are usually easier to get. Good for building experience and a safety net.
+- **Unranked**: any other company with a relevant paid internship. Staffing agencies and blocked companies are excluded.
 - 🗽 = NYC / NJ metro, 🌆 = Chicago metro. Posting dates marked `~` are approximate.
 
 ## All roles
@@ -31,9 +32,9 @@ Every qualifying U.S. role, newest first.
 
 _No open roles right now._
 
-## 🔎 Check these manually
+## 🔎 Also worth checking directly
 
-Good-fit employers whose career sites don't offer a feed the tracker can read automatically. Their roles still show up above if they appear in another source. Tier 3 entries are established mid-size employers with formal programs where offers are usually easier to get.
+Good-fit employers whose own career sites aren't read directly. Many of their roles still show up above through the community lists. Tier 3 entries are established mid-size employers with formal programs where offers are usually easier to get.
 
 | Company | Area | Tier | Why | Search |
 |---|---|:---:|---|:---:|
@@ -83,10 +84,10 @@ Good-fit employers whose career sites don't offer a feed the tracker can read au
 
 ## Notifications
 
-When a new qualifying role is found, the hourly workflow opens a GitHub issue assigned to the repository owner with direct apply links. New NYC / Chicago roles get their own separate issue. Watch this repository (or turn on GitHub mobile notifications) to get alerts.
+Once a day (around 8am New York time) a friendly email lists every role found since the previous email, NYC and Chicago first, each with an Apply button. No email is sent on days with nothing new. See [`EMAIL_SETUP.md`](EMAIL_SETUP.md).
 
 ## How it works
 
-The tracker reads employer career sites (mostly Workday) plus the public Simplify Summer 2027 list, keeps internships whose titles match chemical-engineering-relevant functions, drops software, finance, marketing and other unrelated roles, restricts results to U.S. locations, removes duplicates, and archives a posting after it is missing from three successful checks in a row.
+The tracker reads employer career sites (mostly Workday) plus several community-maintained internship lists (ChemE, biotech/pharma, supply chain, engineering and Simplify), accepts any company that is not a staffing agency or blocked, keeps internships whose titles match chemical-engineering-relevant functions, drops software, finance, marketing and other unrelated roles, restricts results to U.S. locations, removes duplicates, and archives a posting after it is missing from three successful checks in a row.
 
 See [`METHODOLOGY.md`](METHODOLOGY.md) for the rules and [`config/companies.json`](config/companies.json) for the company list and tiers.

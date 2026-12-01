@@ -6,47 +6,315 @@
   "lever": [],
   "ashby": [],
   "workday": [
-    {"company": "Procter & Gamble", "host": "pg.wd5.myworkdayjobs.com", "tenant": "pg", "site": "1000"},
-    {"company": "Johnson & Johnson", "host": "jj.wd5.myworkdayjobs.com", "tenant": "jj", "site": "JJ"},
-    {"company": "Merck", "host": "msd.wd5.myworkdayjobs.com", "tenant": "msd", "site": "SearchJobs"},
-    {"company": "Pfizer", "host": "pfizer.wd1.myworkdayjobs.com", "tenant": "pfizer", "site": "PfizerCareers"},
-    {"company": "Bristol Myers Squibb", "host": "bristolmyerssquibb.wd5.myworkdayjobs.com", "tenant": "bristolmyerssquibb", "site": "BMS"},
-    {"company": "Sanofi", "host": "sanofi.wd3.myworkdayjobs.com", "tenant": "sanofi", "site": "SanofiCareers"},
-    {"company": "Regeneron", "host": "regeneron.wd1.myworkdayjobs.com", "tenant": "regeneron", "site": "Careers"},
-    {"company": "Eli Lilly", "host": "lilly.wd115.myworkdayjobs.com", "tenant": "lilly", "site": "CMP"},
-    {"company": "Genentech", "host": "roche.wd3.myworkdayjobs.com", "tenant": "roche", "site": "ROG-A2O-GENE"},
-    {"company": "Dow", "host": "dow.wd1.myworkdayjobs.com", "tenant": "dow", "site": "ExternalCareers"},
-    {"company": "Chevron", "host": "chevron.wd5.myworkdayjobs.com", "tenant": "chevron", "site": "University"},
-    {"company": "3M", "host": "3m.wd1.myworkdayjobs.com", "tenant": "3m", "site": "Search"},
-    {"company": "Air Products", "host": "airproducts.wd5.myworkdayjobs.com", "tenant": "airproducts", "site": "AP0001"},
-    {"company": "Abbott", "host": "abbott.wd5.myworkdayjobs.com", "tenant": "abbott", "site": "abbottcareers"},
-    {"company": "Kraft Heinz", "host": "heinz.wd1.myworkdayjobs.com", "tenant": "heinz", "site": "KraftHeinz_Careers"},
-    {"company": "Mars", "host": "mars.wd3.myworkdayjobs.com", "tenant": "mars", "site": "ExternalPrivate1"},
-    {"company": "Mondelez", "host": "mdlz.wd3.myworkdayjobs.com", "tenant": "mdlz", "site": "External"},
-    {"company": "General Mills", "host": "genmills.wd1.myworkdayjobs.com", "tenant": "genmills", "site": "GMI_External_Careers"},
-    {"company": "Conagra Brands", "host": "conagrabrands.wd1.myworkdayjobs.com", "tenant": "conagrabrands", "site": "Careers_US"},
-    {"company": "J.M. Smucker", "host": "smucker.wd5.myworkdayjobs.com", "tenant": "smucker", "site": "us_external_careers"},
-    {"company": "Clorox", "host": "clorox.wd1.myworkdayjobs.com", "tenant": "clorox", "site": "Clorox"},
-    {"company": "Church & Dwight", "host": "churchdwight.wd1.myworkdayjobs.com", "tenant": "churchdwight", "site": "chdcareers"},
-    {"company": "Haleon", "host": "gsknch.wd3.myworkdayjobs.com", "tenant": "gsknch", "site": "GSKCareers"},
-    {"company": "Zoetis", "host": "zoetis.wd5.myworkdayjobs.com", "tenant": "zoetis", "site": "zoetis_intern"},
-    {"company": "BD", "host": "bdx.wd1.myworkdayjobs.com", "tenant": "bdx", "site": "US_EARLY_TALENT_SITE"},
-    {"company": "Baxter", "host": "baxter.wd1.myworkdayjobs.com", "tenant": "baxter", "site": "baxter"},
-    {"company": "Fresenius Kabi", "host": "freseniusglobal.wd3.myworkdayjobs.com", "tenant": "freseniusglobal", "site": "FK_Careers"},
-    {"company": "Ingredion", "host": "ingredion.wd1.myworkdayjobs.com", "tenant": "ingredion", "site": "IngredionCareers"},
-    {"company": "IFF", "host": "iff.wd5.myworkdayjobs.com", "tenant": "iff", "site": "IFF_Careers"},
-    {"company": "AB InBev", "host": "abinbev.wd1.myworkdayjobs.com", "tenant": "abinbev", "site": "usa"},
-    {"company": "Chemours", "host": "chemours.wd103.myworkdayjobs.com", "tenant": "chemours", "site": "Chemours"},
-    {"company": "Westlake", "host": "westlake.wd1.myworkdayjobs.com", "tenant": "westlake", "site": "westlake"},
-    {"company": "Marathon Petroleum", "host": "mpc.wd1.myworkdayjobs.com", "tenant": "mpc", "site": "MPCCareers"},
-    {"company": "Evonik", "host": "evonik.wd3.myworkdayjobs.com", "tenant": "evonik", "site": "External_Careers"},
-    {"company": "Entegris", "host": "entegris.wd1.myworkdayjobs.com", "tenant": "entegris", "site": "EntegrisCareers"},
-    {"company": "GlobalFoundries", "host": "globalfoundries.wd1.myworkdayjobs.com", "tenant": "globalfoundries", "site": "External"},
-    {"company": "GE Vernova", "host": "gevernova.wd5.myworkdayjobs.com", "tenant": "gevernova", "site": "Vernova_ExternalSite"},
-    {"company": "Momentive", "host": "momentive.wd1.myworkdayjobs.com", "tenant": "momentive", "site": "MC"},
-    {"company": "Monument Chemical", "host": "thgrp.wd12.myworkdayjobs.com", "tenant": "thgrp", "site": "MonumentChemical"},
-    {"company": "Copeland", "host": "copeland.wd5.myworkdayjobs.com", "tenant": "copeland", "site": "Copeland_External_Careers_Page"},
-    {"company": "TTM Technologies", "host": "ttmtech.wd5.myworkdayjobs.com", "tenant": "ttmtech", "site": "jobs"}
+    {
+      "company": "Procter & Gamble",
+      "host": "pg.wd5.myworkdayjobs.com",
+      "tenant": "pg",
+      "site": "1000"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "host": "jj.wd5.myworkdayjobs.com",
+      "tenant": "jj",
+      "site": "JJ"
+    },
+    {
+      "company": "Merck",
+      "host": "msd.wd5.myworkdayjobs.com",
+      "tenant": "msd",
+      "site": "SearchJobs"
+    },
+    {
+      "company": "Pfizer",
+      "host": "pfizer.wd1.myworkdayjobs.com",
+      "tenant": "pfizer",
+      "site": "PfizerCareers"
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "host": "bristolmyerssquibb.wd5.myworkdayjobs.com",
+      "tenant": "bristolmyerssquibb",
+      "site": "BMS"
+    },
+    {
+      "company": "Sanofi",
+      "host": "sanofi.wd3.myworkdayjobs.com",
+      "tenant": "sanofi",
+      "site": "SanofiCareers"
+    },
+    {
+      "company": "Regeneron",
+      "host": "regeneron.wd1.myworkdayjobs.com",
+      "tenant": "regeneron",
+      "site": "Careers"
+    },
+    {
+      "company": "Eli Lilly",
+      "host": "lilly.wd115.myworkdayjobs.com",
+      "tenant": "lilly",
+      "site": "CMP"
+    },
+    {
+      "company": "Genentech",
+      "host": "roche.wd3.myworkdayjobs.com",
+      "tenant": "roche",
+      "site": "ROG-A2O-GENE"
+    },
+    {
+      "company": "Dow",
+      "host": "dow.wd1.myworkdayjobs.com",
+      "tenant": "dow",
+      "site": "ExternalCareers"
+    },
+    {
+      "company": "Chevron",
+      "host": "chevron.wd5.myworkdayjobs.com",
+      "tenant": "chevron",
+      "site": "University"
+    },
+    {
+      "company": "3M",
+      "host": "3m.wd1.myworkdayjobs.com",
+      "tenant": "3m",
+      "site": "Search"
+    },
+    {
+      "company": "Air Products",
+      "host": "airproducts.wd5.myworkdayjobs.com",
+      "tenant": "airproducts",
+      "site": "AP0001"
+    },
+    {
+      "company": "Abbott",
+      "host": "abbott.wd5.myworkdayjobs.com",
+      "tenant": "abbott",
+      "site": "abbottcareers"
+    },
+    {
+      "company": "Kraft Heinz",
+      "host": "heinz.wd1.myworkdayjobs.com",
+      "tenant": "heinz",
+      "site": "KraftHeinz_Careers"
+    },
+    {
+      "company": "Mars",
+      "host": "mars.wd3.myworkdayjobs.com",
+      "tenant": "mars",
+      "site": "ExternalPrivate1"
+    },
+    {
+      "company": "Mondelez",
+      "host": "mdlz.wd3.myworkdayjobs.com",
+      "tenant": "mdlz",
+      "site": "External"
+    },
+    {
+      "company": "General Mills",
+      "host": "genmills.wd1.myworkdayjobs.com",
+      "tenant": "genmills",
+      "site": "GMI_External_Careers"
+    },
+    {
+      "company": "Conagra Brands",
+      "host": "conagrabrands.wd1.myworkdayjobs.com",
+      "tenant": "conagrabrands",
+      "site": "Careers_US"
+    },
+    {
+      "company": "J.M. Smucker",
+      "host": "smucker.wd5.myworkdayjobs.com",
+      "tenant": "smucker",
+      "site": "us_external_careers"
+    },
+    {
+      "company": "Clorox",
+      "host": "clorox.wd1.myworkdayjobs.com",
+      "tenant": "clorox",
+      "site": "Clorox"
+    },
+    {
+      "company": "Church & Dwight",
+      "host": "churchdwight.wd1.myworkdayjobs.com",
+      "tenant": "churchdwight",
+      "site": "chdcareers"
+    },
+    {
+      "company": "Haleon",
+      "host": "gsknch.wd3.myworkdayjobs.com",
+      "tenant": "gsknch",
+      "site": "GSKCareers"
+    },
+    {
+      "company": "Zoetis",
+      "host": "zoetis.wd5.myworkdayjobs.com",
+      "tenant": "zoetis",
+      "site": "zoetis_intern"
+    },
+    {
+      "company": "BD",
+      "host": "bdx.wd1.myworkdayjobs.com",
+      "tenant": "bdx",
+      "site": "US_EARLY_TALENT_SITE"
+    },
+    {
+      "company": "Baxter",
+      "host": "baxter.wd1.myworkdayjobs.com",
+      "tenant": "baxter",
+      "site": "baxter"
+    },
+    {
+      "company": "Fresenius Kabi",
+      "host": "freseniusglobal.wd3.myworkdayjobs.com",
+      "tenant": "freseniusglobal",
+      "site": "FK_Careers"
+    },
+    {
+      "company": "Ingredion",
+      "host": "ingredion.wd1.myworkdayjobs.com",
+      "tenant": "ingredion",
+      "site": "IngredionCareers"
+    },
+    {
+      "company": "IFF",
+      "host": "iff.wd5.myworkdayjobs.com",
+      "tenant": "iff",
+      "site": "IFF_Careers"
+    },
+    {
+      "company": "AB InBev",
+      "host": "abinbev.wd1.myworkdayjobs.com",
+      "tenant": "abinbev",
+      "site": "usa"
+    },
+    {
+      "company": "Chemours",
+      "host": "chemours.wd103.myworkdayjobs.com",
+      "tenant": "chemours",
+      "site": "Chemours"
+    },
+    {
+      "company": "Westlake",
+      "host": "westlake.wd1.myworkdayjobs.com",
+      "tenant": "westlake",
+      "site": "westlake"
+    },
+    {
+      "company": "Marathon Petroleum",
+      "host": "mpc.wd1.myworkdayjobs.com",
+      "tenant": "mpc",
+      "site": "MPCCareers"
+    },
+    {
+      "company": "Evonik",
+      "host": "evonik.wd3.myworkdayjobs.com",
+      "tenant": "evonik",
+      "site": "External_Careers"
+    },
+    {
+      "company": "Entegris",
+      "host": "entegris.wd1.myworkdayjobs.com",
+      "tenant": "entegris",
+      "site": "EntegrisCareers"
+    },
+    {
+      "company": "GlobalFoundries",
+      "host": "globalfoundries.wd1.myworkdayjobs.com",
+      "tenant": "globalfoundries",
+      "site": "External"
+    },
+    {
+      "company": "GE Vernova",
+      "host": "gevernova.wd5.myworkdayjobs.com",
+      "tenant": "gevernova",
+      "site": "Vernova_ExternalSite"
+    },
+    {
+      "company": "Momentive",
+      "host": "momentive.wd1.myworkdayjobs.com",
+      "tenant": "momentive",
+      "site": "MC"
+    },
+    {
+      "company": "Monument Chemical",
+      "host": "thgrp.wd12.myworkdayjobs.com",
+      "tenant": "thgrp",
+      "site": "MonumentChemical"
+    },
+    {
+      "company": "Copeland",
+      "host": "copeland.wd5.myworkdayjobs.com",
+      "tenant": "copeland",
+      "site": "Copeland_External_Careers_Page"
+    },
+    {
+      "company": "TTM Technologies",
+      "host": "ttmtech.wd5.myworkdayjobs.com",
+      "tenant": "ttmtech",
+      "site": "jobs"
+    },
+    {
+      "company": "Campbell's",
+      "host": "campbellsoup.wd5.myworkdayjobs.com",
+      "tenant": "campbellsoup",
+      "site": "ExternalCareers_GlobalSite"
+    },
+    {
+      "company": "Tapestry",
+      "host": "tapestry.wd108.myworkdayjobs.com",
+      "tenant": "tapestry",
+      "site": "Tapestry_Careers"
+    },
+    {
+      "company": "Chanel",
+      "host": "cc.wd3.myworkdayjobs.com",
+      "tenant": "cc",
+      "site": "ChanelCareers"
+    },
+    {
+      "company": "Solenis",
+      "host": "solenis.wd1.myworkdayjobs.com",
+      "tenant": "solenis",
+      "site": "Solenis"
+    },
+    {
+      "company": "Schreiber Foods",
+      "host": "schreiberfoods.wd115.myworkdayjobs.com",
+      "tenant": "schreiberfoods",
+      "site": "Schreiber_Careers"
+    },
+    {
+      "company": "Elanco",
+      "host": "elanco.wd5.myworkdayjobs.com",
+      "tenant": "elanco",
+      "site": "External_Career"
+    }
   ],
-  "oracle": []
+  "oracle": [],
+  "lists": [
+    {
+      "id": "cheme",
+      "name": "ChemE list (NathanYKo/Chem-e)",
+      "url": "https://raw.githubusercontent.com/NathanYKo/Chem-e/main/README.md",
+      "skip_sections": "new grad|early career|full.?time",
+      "assume_us": true
+    },
+    {
+      "id": "biotech",
+      "name": "Biotech list (vinaynarahari)",
+      "url": "https://raw.githubusercontent.com/vinaynarahari/Summer2027-Biotech-Internships/main/README.md",
+      "assume_us": true
+    },
+    {
+      "id": "supply-chain",
+      "name": "Supply chain list (nehaabalaji)",
+      "url": "https://raw.githubusercontent.com/nehaabalaji/Summer-2027-Internship/main/README.md",
+      "assume_us": true
+    },
+    {
+      "id": "mechanical",
+      "name": "Engineering list (Tracker05)",
+      "url": "https://raw.githubusercontent.com/Tracker05/mechanical-engineering-internships/main/README.md",
+      "skip_sections": "fall|spring|winter|drop radar|timeline"
+    }
+  ]
 }

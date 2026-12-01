@@ -31,7 +31,12 @@ _EXCLUDED_TITLE = re.compile(
     r"communications|corporate affairs|public affairs|mba\b|graphic|clinical field|medical science|"
     r"biostatistic|statistic|pharmacometric|computational|genomics|immunology|trader|trading|"
     r"(?:electrical|mechanical|civil|computer|petroleum|nuclear|controls|automation|hardware|systems) engineer|"
-    r"aerospace|robotics|firmware|embedded|tapeout|test engineer|design verification|layout|workplace strategy)",
+    r"aerospace|robotics|firmware|embedded|tapeout|test engineer|design verification|layout|workplace strategy|"
+    r"product management|product manager|product operations|growth|revenue|airport|e-?commerce|metrics|"
+    r"data analy|business intelligence|forward deployed|drone|agile|insurance|underwriting|wealth|banking|"
+    r"investment|consult|social media|content|editorial|retail store|store operations|flight|aviation|"
+    r"construction|real estate|ux|user experience|game|animation|sports|analytics|insights|research analyst|"
+    r"intelligence|data\b|global technology|regulatory products)",
     re.I,
 )
 # A title that mentions one of these is kept even when it also names an excluded discipline.
@@ -45,7 +50,7 @@ _ROLE_PATTERNS = (
     ("supply_chain", r"\bsupply chain\b|\bprocurement\b|\bsourcing\b|\blogistics\b|\bpurchasing\b|\b(demand|supply|production|materials?) planning\b|\bsupplier\b|\bproduct supply\b"),
     ("ehs_sustainability", r"\benvironmental\b|\behs\b|\beh&s\b|\bhealth,? (and|&) safety\b|\bsustainability\b"),
     ("rnd", r"\br ?& ?d\b|\bresearch\b|\bproduct development\b|\bformulation|\binnovation\b|\bscientist\b|"
-     r"\bmaterials?\b|\bmetallurg|\bpolymer|\bchemist|\bsensory\b|\blab(oratory)?\b|\bdrug (product|substance)\b|\bpackaging\b"),
+     r"\bmaterials?\b|\bmetallurg|\bpolymer|\bchemist|\bsensory\b|\blab(oratory)?\b|\bdrug (product|substance)\b|\bpackaging\b|\bclinical\b|\bbioanaly|\banalytical\b"),
     ("manufacturing_operations", r"\bmanufactur|\bproduction\b|\boperations\b|\bplant\b|\breliability\b|\bequipment\b|"
      r"\bindustrial engineer|\bcontinuous improvement\b|\bmaintenance\b|\bfacilities engineer|\bbrewing\b"),
 )
@@ -198,7 +203,7 @@ def is_summer_2027(title: str, description: str, source_id: str) -> bool:
         return False
     if names_other_year(title_text):
         return False
-    if source_id == "simplify-summer-2027":
+    if source_id == "simplify-summer-2027" or source_id.startswith("list:"):
         return True
     return "2027" in text or ("summer" in text and re.search(_INTERNSHIP, text) is not None)
 
@@ -220,8 +225,25 @@ def is_us_location(location: str, description: str = "") -> bool:
     return bool(re.search(r"\$\s?\d", text)) and not _FOREIGN_HINTS.search(value)
 
 
+def short_location(location: str, limit: int = 70) -> str:
+    value = re.sub(r"^\d+\s+locations\s*", "", plain_text(location), flags=re.I)
+    if len(value) <= limit:
+        return value
+    parts = [part.strip() for part in re.split(r";", value) if part.strip()]
+    shown = []
+    for part in parts:
+        if len("; ".join([*shown, part])) > limit:
+            break
+        shown.append(part)
+    rest = len(parts) - len(shown)
+    return ("; ".join(shown) or value[:limit]) + (f" + {rest} more" if rest > 0 else "…")
+
+
 def detect_area(location: str) -> str:
     value = plain_text(location)
+    # Postings open in many states are not really "near" either city.
+    if re.match(r"^\s*(\d{2,}|[6-9])\s+locations", value, re.I) or value.count(";") >= 6:
+        return ""
     nyc = bool(_NYC_AREA.search(value))
     chicago = bool(_CHICAGO_AREA.search(value))
     if nyc and chicago:
@@ -240,3 +262,44 @@ def match_company(value: str, rules: list[CompanyRule]) -> CompanyRule | None:
             if needle == normalized:
                 return rule
     return None
+
+
+_STAFFING = re.compile(
+    r"\b(staffing|recruit(ing|ment|ers)?|talent solutions|aerotek|actalent|kelly services|randstad|adecco|"
+    r"robert half|insight global|teksystems|jobot|manpower|kforce|apex systems|collabera|experis|"
+    r"volt workforce|hays|spherion|express employment)\b",
+    re.I,
+)
+
+
+def is_blocked_company(name: str, blocked: tuple[str, ...] = ()) -> bool:
+    if _STAFFING.search(plain_text(name)):
+        return True
+    needle = normalize_name(name)
+    return any(needle == normalize_name(item) for item in blocked)
+
+
+def is_unpaid(title: str, description: str = "") -> bool:
+    text = f"{plain_text(title)} {plain_text(description)[:6000]}"
+    return bool(re.search(r"\bunpaid\b|\bvolunteer\b|\bfor academic credit only\b", text, re.I))
+
+
+_NON_INDUSTRY_COMPANY = re.compile(
+    r"\b(bank|banking|trading|capital|securities|financial|finance|insurance|exchange|ventures|"
+    r"asset management|investments?|health plan|sports|media|entertainment|airlines?|air)\b",
+    re.I,
+)
+_SCIENCE_TITLE = re.compile(
+    r"chem|material|polymer|formulat|\blab|bio|pharma|food|product development|r ?& ?d|scien|"
+    r"metallurg|process|clinical|drug|vaccine|analytical|sensory|packaging",
+    re.I,
+)
+
+
+def plausible_unranked(company: str, title: str, role: str) -> bool:
+    """Extra checks for companies that are not in the curated list."""
+    if _NON_INDUSTRY_COMPANY.search(plain_text(company)):
+        return False
+    if role == "rnd" and not _SCIENCE_TITLE.search(plain_text(title)):
+        return False
+    return True

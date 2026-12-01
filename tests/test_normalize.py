@@ -108,3 +108,14 @@ class NormalizeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LocationDisplayTests(unittest.TestCase):
+    def test_short_location_and_nationwide_area(self) -> None:
+        from tracker.normalize import short_location
+
+        many = "50 locationsState of Minnesota; " + "; ".join(f"State of S{i}" for i in range(40)) + "; State of New Jersey"
+        self.assertTrue(short_location(many).endswith("more"))
+        self.assertLessEqual(len(short_location(many)), 85)
+        self.assertEqual(detect_area(many), "")
+        self.assertEqual(short_location("Rahway, NJ"), "Rahway, NJ")

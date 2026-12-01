@@ -7,10 +7,11 @@ import sys
 from datetime import UTC, datetime
 from pathlib import Path
 
-from .config import ROOT, CompanyRule, load_companies, load_sources
+from .config import ROOT, CompanyRule, load_blocklist, load_companies, load_sources
 from .models import Job
 from .normalize import (
     classify_role,
+    is_blocked_company,
     match_company,
     names_other_year,
     normalize_name,
@@ -26,11 +27,12 @@ def update(root: Path, *, fresh: bool = False) -> int:
     state_path = root / "data" / "jobs.json"
     previous = [] if fresh else load_state(state_path)
     company_rules = load_companies(root / "config" / "companies.json")
+    blocked = load_blocklist(root / "config" / "companies.json")
     previous = [
         job
         for job in previous
         if not requires_graduate_student(f"{job.title} {job.apply_url}", job.description)
-        and _still_tracked(job, company_rules)
+        and _still_tracked(job, company_rules, blocked)
     ]
     existing_identities = {
         (normalize_name(job.company), normalize_name(job.title), normalize_name(job.location))
@@ -44,7 +46,7 @@ def update(root: Path, *, fresh: bool = False) -> int:
             print(f"- {error}", file=sys.stderr)
         return 1
 
-    current = qualify_jobs(result.jobs, company_rules)
+    current = qualify_jobs(result.jobs, company_rules, blocked)
     exact_dates_enriched = enrich_exact_posted_dates(current, previous)
     stamp = datetime.now(UTC).isoformat(timespec="seconds")
     merged = merge_state(current, previous, result.successful_source_ids)
@@ -95,10 +97,14 @@ def update(root: Path, *, fresh: bool = False) -> int:
     return 0
 
 
-def _still_tracked(job: Job, rules: list[CompanyRule]) -> bool:
-    """Drop stored jobs whose company or role left the allowlist, or that name another year."""
+def _still_tracked(job: Job, rules: list[CompanyRule], blocked: tuple[str, ...] = ()) -> bool:
+    """Drop stored jobs whose company is now blocked, whose role is no longer allowed, or that name another year."""
+    if is_blocked_company(job.company, blocked):
+        return False
     rule = match_company(job.company, rules)
-    return rule is not None and rule.allows(job.role) and not names_other_year(job.title)
+    if rule is not None and not rule.allows(job.role):
+        return False
+    return classify_role(job.title, job.description) is not None and not names_other_year(job.title)
 
 
 def check_sources(root: Path) -> int:
@@ -110,7 +116,8 @@ def check_sources(root: Path) -> int:
         entry[0] += 1
         if classify_role(job.title) is not None:
             entry[1] += 1
-    for job in qualify_jobs(result.jobs, load_companies(root / "config" / "companies.json")):
+    companies_path = root / "config" / "companies.json"
+    for job in qualify_jobs(result.jobs, load_companies(companies_path), load_blocklist(companies_path)):
         entry = counts[job.source_id]
         entry[2] += 1
         entry[3] += bool(job.area)
@@ -123,14 +130,50 @@ def check_sources(root: Path) -> int:
     return 0
 
 
+def send_digest(root: Path, *, force: bool = False, preview: Path | None = None) -> int:
+    """Email new roles once a day. Does nothing when email secrets are not configured."""
+    from .emailer import build_email, due_today, email_configured, pending_jobs, send_email
+
+    metadata_path = root / "data" / "metadata.json"
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.exists() else {}
+    last_sent = metadata.get("last_email_sent", "")
+    jobs = load_state(root / "data" / "jobs.json")
+    pending = pending_jobs(jobs, last_sent)
+    subject, html_body, text_body = build_email(
+        pending, greeting_name=os.environ.get("EMAIL_GREETING_NAME", "").strip(), welcome=not last_sent
+    )
+    if preview is not None:
+        preview.write_text(html_body, encoding="utf-8")
+        print(f"Wrote preview of '{subject}' to {preview}")
+        return 0
+    if not email_configured():
+        print("Email not configured (EMAIL_USERNAME, EMAIL_APP_PASSWORD, EMAIL_TO); skipping.")
+        return 0
+    if not force and not due_today(last_sent):
+        print("Daily email already sent or not yet 8am Eastern; skipping.")
+        return 0
+    if not pending:
+        print("No new roles since the last email; skipping.")
+        return 0
+    send_email(subject, html_body, text_body)
+    metadata["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
+    metadata_path.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
+    print(f"Sent '{subject}'.")
+    return 0
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Update the Summer 2027 ChemE internship tracker")
-    parser.add_argument("command", choices=["update", "check-sources"], nargs="?", default="update")
+    parser.add_argument("command", choices=["update", "check-sources", "email"], nargs="?", default="update")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--fresh", action="store_true", help="Rebuild state without prior listings")
+    parser.add_argument("--force", action="store_true", help="email: send now even if one was sent today")
+    parser.add_argument("--preview", type=Path, help="email: write the HTML to this file instead of sending")
     args = parser.parse_args()
     if args.command == "check-sources":
         raise SystemExit(check_sources(args.root.resolve()))
+    if args.command == "email":
+        raise SystemExit(send_digest(args.root.resolve(), force=args.force, preview=args.preview))
     raise SystemExit(update(args.root.resolve(), fresh=args.fresh))
 
 

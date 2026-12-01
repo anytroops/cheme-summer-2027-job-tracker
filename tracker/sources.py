@@ -175,6 +175,155 @@ def fetch_simplify(url: str) -> list[Job]:
     return parse_simplify_markdown(fetch_text(url))
 
 
+_MONTHS = {m: i for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"), 1)}
+_LEADING_SYMBOLS = re.compile(r"^[^\w(]+")
+_TRAILING_BADGES = re.compile(r"(\s*(🆕|🔥|🇺🇸|🛂|🔒|✓|🎓|⭐))+\s*$")
+
+
+def _clean_cell(value: str) -> str:
+    text = plain_text(value)
+    text = _LEADING_SYMBOLS.sub("", text)
+    return _TRAILING_BADGES.sub("", text).strip()
+
+
+def _list_posted_date(value: str, today: date) -> tuple[str, bool]:
+    """Parse 'Dec 1', 'Nov 15, 2026', '2026-11-15', '3d', '2w' or '1mo'. Returns (date, is_estimated)."""
+    text = plain_text(value).strip().lower()
+    if not text:
+        return "", False
+    iso = re.search(r"\b(20\d{2})-(\d{2})-(\d{2})\b", text)
+    if iso:
+        return iso.group(0), False
+    named = re.search(r"\b([a-z]{3})[a-z]*\.?\s+(\d{1,2})(?:,\s*(20\d{2}))?", text)
+    if named and named.group(1) in _MONTHS:
+        month, day = _MONTHS[named.group(1)], int(named.group(2))
+        year = int(named.group(3)) if named.group(3) else today.year
+        try:
+            parsed = date(year, month, day)
+        except ValueError:
+            return "", False
+        if not named.group(3) and parsed > today:
+            parsed = parsed.replace(year=year - 1)
+        return parsed.isoformat(), False
+    approx = _approximate_posted_date(text, today)
+    return approx, bool(approx)
+
+
+def _header_index(headers: list[str], *names: str) -> int:
+    for index, header in enumerate(headers):
+        if any(name in header for name in names):
+            return index
+    return -1
+
+
+def parse_community_list(
+    markdown: str,
+    *,
+    source_id: str,
+    source_name: str,
+    skip_sections: str = "",
+    assume_us: bool = False,
+    today: date | None = None,
+) -> list[Job]:
+    """Read every HTML or Markdown table in a community-maintained internship README."""
+    current_date = today or datetime.now(UTC).date()
+    skip = re.compile(skip_sections, re.I) if skip_sections else None
+    jobs: list[Job] = []
+    sections = re.split(r"(?=^#{1,3}\s|^<h[1-3][^>]*>)", markdown, flags=re.M)
+    for section in sections:
+        heading_match = re.match(r"^(?:#{1,3}\s+(.+)|<h[1-3][^>]*>(.+?)</h[1-3]>)", section.strip())
+        heading = plain_text(next((g for g in heading_match.groups() if g), "")) if heading_match else ""
+        if skip and skip.search(heading):
+            continue
+        rows = _html_rows(section) + _markdown_rows(section)
+        headers: list[str] = []
+        previous_company = ""
+        for cells in rows:
+            texts = [plain_text(str(cell["text"])).lower() for cell in cells]
+            if "company" in texts[:1] or (texts and texts[0] == "company"):
+                headers = texts
+                previous_company = ""
+                continue
+            if not headers or len(cells) < 3:
+                continue
+            company_i = _header_index(headers, "company")
+            title_i = _header_index(headers, "role", "position", "title", "job")
+            location_i = _header_index(headers, "location")
+            link_i = _header_index(headers, "apply", "application", "link")
+            posted_i = _header_index(headers, "posted", "age", "date")
+            if min(company_i, title_i, location_i) < 0 or max(company_i, title_i, location_i) >= len(cells):
+                continue
+            company = _clean_cell(str(cells[company_i]["text"]))
+            if company in {"", "↳"} or company.startswith("↳"):
+                company = previous_company
+            else:
+                previous_company = company
+            title = _clean_cell(str(cells[title_i]["text"]))
+            location = plain_text(str(cells[location_i]["text"]))
+            links = list(cells[link_i]["links"]) if 0 <= link_i < len(cells) else []
+            if not links:
+                links = [link for cell in cells for link in cell["links"]]
+            apply_url = _application_link(links)
+            if not all((company, title, apply_url)) or "🔒" in str(cells[link_i]["text"] if 0 <= link_i < len(cells) else ""):
+                continue
+            posted_at, estimated = (
+                _list_posted_date(str(cells[posted_i]["text"]), current_date)
+                if 0 <= posted_i < len(cells)
+                else ("", False)
+            )
+            note = " (United States)" if assume_us else ""
+            jobs.append(
+                Job(
+                    company=company,
+                    title=title,
+                    location=location,
+                    apply_url=apply_url,
+                    source=source_name,
+                    source_id=source_id,
+                    posted_at=posted_at,
+                    posted_at_is_estimated=estimated,
+                    description=f"{heading} internship listing{note}",
+                )
+            )
+    return jobs
+
+
+def _html_rows(section: str) -> list[list[dict[str, Any]]]:
+    rows: list[list[dict[str, Any]]] = []
+    for table in re.findall(r"<table>.*?</table>", section, flags=re.S | re.I):
+        parser = _TableParser()
+        parser.feed(table)
+        rows.extend(parser.rows)
+    return rows
+
+
+def _markdown_rows(section: str) -> list[list[dict[str, Any]]]:
+    rows: list[list[dict[str, Any]]] = []
+    for line in section.splitlines():
+        line = line.strip()
+        if not line.startswith("|") or re.fullmatch(r"\|[\s:|-]+\|?", line):
+            continue
+        parts = re.split(r"(?<!\\)\|", line.strip("|"))
+        cells = []
+        for part in parts:
+            links = re.findall(r"\]\((https?://[^)\s]+)\)", part) + re.findall(r'href="([^"]+)"', part)
+            text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", part)
+            text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text).replace("**", "")
+            cells.append({"text": text, "links": [html.unescape(link) for link in links]})
+        rows.append(cells)
+    return rows
+
+
+def fetch_community_list(board: dict[str, Any]) -> list[Job]:
+    return parse_community_list(
+        fetch_text(board["url"]),
+        source_id=f"list:{board['id']}",
+        source_name=board["name"],
+        skip_sections=board.get("skip_sections", ""),
+        assume_us=bool(board.get("assume_us", False)),
+    )
+
+
 def fetch_greenhouse(board: dict[str, Any]) -> list[Job]:
     token = board["token"]
     payload = fetch_json(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true")
@@ -357,6 +506,8 @@ def source_id_for(source_type: str, board: dict[str, Any]) -> str:
         return f"workday:{board['tenant']}/{board['site']}"
     if source_type == "oracle":
         return f"oracle:{board['site']}"
+    if source_type == "lists":
+        return f"list:{board['id']}"
     return f"{source_type}:{board.get('token') or board.get('site') or board.get('board')}"
 
 
@@ -378,6 +529,7 @@ def fetch_all(config: dict[str, Any]) -> FetchResult:
         "ashby": fetch_ashby,
         "workday": fetch_workday,
         "oracle": fetch_oracle,
+        "lists": fetch_community_list,
     }
     tasks = [
         (source_id_for(source_type, board), adapter, board)

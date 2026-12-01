@@ -20,6 +20,8 @@ There is no baseline offer to compare against. Instead, each employer gets a sta
 | **Tier 2 · Strong** | Large, well-known employers with established intern programs | Kraft Heinz, Mondelez, General Mills, IFF, Baxter, BD, Ingredion |
 | **Tier 3 · Accessible** | Established mid-size employers with formal programs where offers are usually easier to get | Momentive, Insmed, Stepan, Givaudan, AAK, Ferrara |
 
+Any other company with a relevant **paid** internship is included as **Unranked**, unless it is a staffing agency, is in the `blocked` list in `config/companies.json`, or is clearly outside industry (banks, trading firms, insurers, media and similar). For unranked companies, research-type titles must also mention a science or engineering subject. Postings that say unpaid or volunteer are dropped.
+
 Tiers describe the company and its program, not any specific team. They live in [`config/companies.json`](config/companies.json) with a one-line reason each, so they are easy to audit and change.
 
 Companies marked `"manual": true` are good fits whose career sites have no feed the tracker can read automatically (or one that hasn't been verified yet). They are listed in the README under **Check these manually** with a careers search link, and their roles still appear if they show up in another source.
@@ -47,19 +49,24 @@ A posting must also:
 - be a Summer 2027 internship or co-op (titles naming another season or year are dropped)
 - be located in the United States
 - not be limited to graduate (master's or PhD) students
-- belong to a company in `config/companies.json`
+- not come from a staffing agency or a blocked company, and not be unpaid
 
 ## Preferred areas
 
 - **🗽 NYC / NJ metro**: NYC, Long Island, Westchester (Tarrytown, Purchase, Valhalla and more), Fairfield County CT, and all of New Jersey (the pharma and chemicals corridor).
 - **🌆 Chicago metro**: Chicago and suburbs such as Deerfield, Abbott Park, Naperville, Bedford Park, Westchester IL, Lake Zurich, Des Plaines and Aurora.
 
-These roles get their own README sections, sorted by tier then newest, and a separate GitHub issue when new.
+These roles get their own README sections, sorted by tier then newest, and come first in the daily email.
 
 ## Sources and reliability
 
 - Employer Workday career sites (most large chemical, pharma and food companies use Workday)
-- The public Simplify Summer 2027 internship list
+- Community-maintained lists that are refreshed automatically and together cover hundreds of employers:
+  - [NathanYKo/Chem-e](https://github.com/NathanYKo/Chem-e) (chemical engineering)
+  - [vinaynarahari/Summer2027-Biotech-Internships](https://github.com/vinaynarahari/Summer2027-Biotech-Internships) (biotech and pharma, including manufacturing, quality and supply chain)
+  - [nehaabalaji/Summer-2027-Internship](https://github.com/nehaabalaji/Summer-2027-Internship) (supply chain and operations)
+  - [Tracker05/mechanical-engineering-internships](https://github.com/Tracker05/mechanical-engineering-internships) (manufacturing and process roles)
+  - The public Simplify Summer 2027 list
 - Greenhouse, Lever, Ashby and Oracle adapters are available for employers that use them
 
 Employer links win when the same job appears in more than one source. A posting is archived only after it is missing from three successful checks of its source in a row; a source that fails never closes its jobs. Source failures are recorded in `data/metadata.json`.

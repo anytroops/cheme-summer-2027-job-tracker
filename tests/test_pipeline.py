@@ -26,15 +26,30 @@ class PipelineTests(unittest.TestCase):
         job = qualified[0]
         self.assertEqual((job.company, job.tier, job.role, job.area), ("Merck", 1, "process_engineering", "nyc"))
 
-    def test_drops_unlisted_company_unrelated_role_and_foreign_location(self) -> None:
+    def test_drops_unrelated_role_foreign_location_and_graduate_only(self) -> None:
         rules = [CompanyRule("Merck", 1, "reason", ())]
         raw = [
-            _job("Process Engineering Intern", company="Unknown Chemicals"),
             _job("2027 Finance Intern"),
             _job("Process Engineering Intern", location="Dublin, Ireland"),
             _job("PhD Process Development Intern"),
         ]
         self.assertEqual(qualify_jobs(raw, rules), [])
+
+    def test_unlisted_company_is_kept_as_unranked(self) -> None:
+        qualified = qualify_jobs([_job("Process Engineering Intern", company="Acme Polymers")], [])
+        self.assertEqual([(job.company, job.tier) for job in qualified], [("Acme Polymers", 0)])
+
+    def test_drops_staffing_blocked_unpaid_and_non_industry_companies(self) -> None:
+        unpaid = _job("Quality Intern", company="Acme Polymers")
+        unpaid.description = "This is an unpaid internship for Summer 2027."
+        raw = [
+            _job("Process Engineering Intern", company="Aerotek"),
+            _job("Process Engineering Intern", company="Sketchy Labs"),
+            unpaid,
+            _job("Operations Intern", company="First Example Bank"),
+            _job("Research Intern", company="Some Startup"),
+        ]
+        self.assertEqual(qualify_jobs(raw, [], ("Sketchy Labs",)), [])
 
     def test_failed_source_does_not_close_job(self) -> None:
         old = _job("Process Engineering Intern")

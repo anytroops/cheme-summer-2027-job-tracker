@@ -8,7 +8,10 @@ from .normalize import (
     canonical_url,
     classify_role,
     detect_area,
+    is_blocked_company,
     is_summer_2027,
+    is_unpaid,
+    plausible_unranked,
     is_us_location,
     make_job_id,
     match_company,
@@ -17,21 +20,27 @@ from .normalize import (
 )
 
 
-def qualify_jobs(raw_jobs: list[Job], companies: list[CompanyRule]) -> list[Job]:
+def qualify_jobs(
+    raw_jobs: list[Job], companies: list[CompanyRule], blocked: tuple[str, ...] = ()
+) -> list[Job]:
     qualified: dict[str, Job] = {}
     identities: dict[tuple[str, str, str], str] = {}
     for job in raw_jobs:
-        company = match_company(job.company, companies)
-        if company is None:
+        if is_blocked_company(job.company, blocked):
             continue
+        company = match_company(job.company, companies) or CompanyRule(job.company.strip(), 0, "", ())
         role = classify_role(job.title, job.description)
         if role is None or not company.allows(role):
+            continue
+        if company.tier == 0 and not plausible_unranked(job.company, job.title, role):
             continue
         if requires_graduate_student(f"{job.title} {job.apply_url}", job.description):
             continue
         if not is_summer_2027(job.title, job.description, job.source_id):
             continue
         if not is_us_location(job.location, job.description):
+            continue
+        if is_unpaid(job.title, job.description):
             continue
         job.company = company.name
         job.role = role
@@ -60,7 +69,7 @@ def qualify_jobs(raw_jobs: list[Job], companies: list[CompanyRule]) -> list[Job]
 
 
 def _source_priority(source: str) -> int:
-    return {"Greenhouse": 0, "Lever": 0, "Ashby": 0, "Workday": 0, "Oracle": 0, "Simplify/Pitt CSC": 1}.get(source, 2)
+    return {"Greenhouse": 0, "Lever": 0, "Ashby": 0, "Workday": 0, "Oracle": 0}.get(source, 1)
 
 
 def merge_state(
