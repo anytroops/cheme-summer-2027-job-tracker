@@ -1,10 +1,4 @@
 {
-  "last_material_update": "2026-12-01T05:44:25+00:00",
-  "source_errors": [
-    "workday:campbellsoup/ExternalCareers_GlobalSite: HTTPError: HTTP Error 429: Too Many Requests",
-    "workday:copeland/Copeland_External_Careers_Page: HTTPError: HTTP Error 429: Too Many Requests",
-    "workday:elanco/External_Career: HTTPError: HTTP Error 429: Too Many Requests",
-    "workday:gevernova/Vernova_ExternalSite: HTTPError: HTTP Error 429: Too Many Requests",
-    "workday:solenis/Solenis: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "last_material_update": "2026-12-01T05:58:54+00:00",
+  "source_errors": []
 }
