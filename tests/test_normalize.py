@@ -121,3 +121,22 @@ class LocationDisplayTests(unittest.TestCase):
         self.assertLessEqual(len(short_location(many)), 85)
         self.assertEqual(detect_area(many), "")
         self.assertEqual(short_location("Rahway, NJ"), "Rahway, NJ")
+
+
+class FilterRegressionTests(unittest.TestCase):
+    def test_grad_interns_and_off_target_engineering(self) -> None:
+        self.assertTrue(requires_graduate_student("Grad Intern - Pathology Lab"))
+        self.assertFalse(requires_graduate_student("Undergrad Intern - Operations"))
+        for title in ("RF/Microwave Engineering Intern", "Mobile Engineer Intern", "Sourcing Recruiter Intern - Summer 2027",
+                      "Electrical & Electronics Engineering Intern", "RFIC Design Engineer Intern"):
+            with self.subTest(title=title):
+                self.assertIsNone(classify_role(title))
+
+    def test_manhattan_beach_is_not_nyc(self) -> None:
+        self.assertEqual(detect_area("Manhattan Beach, CA"), "")
+        self.assertEqual(detect_area("Manhattan, New York"), "nyc")
+
+    def test_workday_urls_dedupe_case_insensitively(self) -> None:
+        a = canonical_url("https://amgen.wd1.myworkdayjobs.com/Careers/job/X_R-1")
+        b = canonical_url("https://amgen.wd1.myworkdayjobs.com/careers/job/x_r-1")
+        self.assertEqual(a, b)

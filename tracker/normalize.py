@@ -38,7 +38,8 @@ _EXCLUDED_TITLE = re.compile(
     r"construction|real estate|ux|user experience|game|animation|sports|analytics|insights|research analyst|"
     r"intelligence|data\b|global technology|regulatory products|site reliability|network|cloud|devops|"
     r"security|it support|help desk|technical support|customer support|structural|bridge|roadway|highway|"
-    r"transportation|water resources|geotechnical|surveying|architect|media|design engineering)",
+    r"transportation|water resources|geotechnical|surveying|architect|media|design engineering|electronic|"
+    r"rf\b|microwave|rfic|mobile|ios\b|android|antenna|circuit|pcb|asic|fpga|signal|recruit)",
     re.I,
 )
 # A title that mentions one of these is kept even when it also names an excluded discipline.
@@ -82,7 +83,7 @@ _FOREIGN_HINTS = re.compile(
 
 # Preferred metros. "New York" counts unless it is used as a state name (e.g. "Rensselaer, New York").
 _NYC_AREA = re.compile(
-    r"(?<!, )\bnew york\b(?!\s*-\s*\w)|\bnyc\b|\bmanhattan\b|\bbrooklyn\b|\bqueens\b|\bbronx\b|"
+    r"(?<!, )\bnew york\b(?!\s*-\s*\w)|\bnyc\b|\bmanhattan\b(?!\s+beach)|\bbrooklyn\b|\bqueens\b|\bbronx\b|"
     r"\bstaten island\b|\blong island\b|\bnew jersey\b|\bnj\b|\bwestchester county\b|\btarrytown\b|"
     r"\bsleepy hollow\b|\bpurchase\b|\bvalhalla\b|\bwhite plains\b|\bpearl river\b|\byonkers\b|"
     r"\bmelville\b|\bfarmingdale\b|\bbohemia\b|\bronkonkoma\b|\bhauppauge\b|\bstamford\b|\bgreenwich\b|"
@@ -125,7 +126,10 @@ def canonical_url(url: str) -> str:
         for key, value in parse_qsl(parts.query, keep_blank_values=True)
         if key.lower() not in {"utm_source", "utm_medium", "utm_campaign", "ref", "source"}
     ]
-    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), parts.path.rstrip("/"), urlencode(keep), ""))
+    path = parts.path.rstrip("/")
+    if "myworkday" in parts.netloc.lower():
+        path = path.lower()
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), path, urlencode(keep), ""))
 
 
 def make_job_id(company: str, title: str, location: str, url: str) -> str:
@@ -179,6 +183,8 @@ def requires_graduate_student(title: str, description: str = "") -> bool:
         return True
     # Bank programs label graduate-level internships "Summer Associate" or "Internship - Associate".
     if re.search(r"\b(summer|internship)\W+associate\b", title_text, re.I):
+        return True
+    if re.search(r"\bgrad(uate)?\s+(intern|internship|co-?op)\b", title_text, re.I):
         return True
 
     for sentence in re.split(r"[.!?;\n]+", plain_text(description)):
@@ -308,6 +314,13 @@ def plausible_unranked(company: str, title: str, role: str) -> bool:
     if _NON_INDUSTRY_COMPANY.search(plain_text(company)):
         return False
     if role == "rnd" and not _SCIENCE_TITLE.search(plain_text(title)):
+        return False
+    if role == "general_engineering" and not re.search(
+        r"chem|process|material|manufactur|industrial|quality|production|plant|bio|environment|packaging|"
+        r"mechanical|metallurg|polymer|energy|water|food",
+        plain_text(title),
+        re.I,
+    ):
         return False
     return True
 

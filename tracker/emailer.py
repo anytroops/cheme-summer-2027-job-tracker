@@ -14,7 +14,7 @@ from .normalize import ROLE_LABELS, short_location
 
 EASTERN = ZoneInfo("America/New_York")
 SEND_HOUR_ET = 8
-WELCOME_OTHER_LIMIT = 40
+WELCOME_OTHER_LIMIT = 25
 
 _TIER_BADGE = {
     1: ("Top program", "#1d4ed8", "#dbeafe"),
@@ -39,30 +39,32 @@ def _groups(jobs: list[Job]) -> list[tuple[str, list[Job]]]:
     ]
 
 
+_BADGE_CLASS = {1: "t1", 2: "t2", 3: "t3"}
+
+_STYLE = """
+.c{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px 20px;margin:0 0 14px 0}
+.co{font-size:18px;font-weight:700;color:#0f172a}
+.ti{font-size:15px;color:#334155;margin-top:4px;line-height:1.4}
+.lo{font-size:14px;color:#64748b;margin-top:8px}
+.mt{margin-top:10px;font-size:12px;color:#64748b}
+.b{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;margin-right:6px}
+.t1{color:#1d4ed8;background:#dbeafe}.t2{color:#047857;background:#d1fae5}.t3{color:#b45309;background:#fef3c7}
+.ap{display:inline-block;margin-top:14px;background:#7c3aed;color:#ffffff !important;text-decoration:none;font-weight:700;font-size:15px;padding:10px 22px;border-radius:10px}
+.h{padding:22px 0 12px 4px;font-size:20px;font-weight:800;color:#0f172a}
+.n{font-size:14px;font-weight:600;color:#64748b}
+"""
+
+
 def _card(job: Job) -> str:
     esc = html.escape
-    label, color, background = _TIER_BADGE.get(job.tier, _TIER_BADGE[0])
-    badge = (
-        f'<span style="display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;'
-        f'font-weight:600;color:{color};background:{background};">{label}</span>'
-        if label
-        else ""
+    label = _TIER_BADGE.get(job.tier, _TIER_BADGE[0])[0]
+    badge = f'<span class="b {_BADGE_CLASS[job.tier]}">{label}</span>' if label else ""
+    location = esc(short_location(job.location) or "Location not listed")
+    return (
+        f'<div class="c"><div class="co">{esc(job.company)}</div><div class="ti">{esc(job.title)}</div>'
+        f'<div class="lo">📍 {location}</div><div class="mt">{badge}{esc(ROLE_LABELS.get(job.role, ""))}</div>'
+        f'<a class="ap" href="{esc(job.apply_url, quote=True)}">Apply here →</a></div>'
     )
-    role_type = esc(ROLE_LABELS.get(job.role, ""))
-    return f"""
-<tr><td style="padding:0 0 14px 0;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px solid #e2e8f0;border-radius:14px;">
-    <tr><td style="padding:18px 20px;">
-      <div style="font-size:18px;font-weight:700;color:#0f172a;">{esc(job.company)}</div>
-      <div style="font-size:15px;color:#334155;margin-top:4px;line-height:1.4;">{esc(job.title)}</div>
-      <div style="font-size:14px;color:#64748b;margin-top:8px;">📍 {esc(short_location(job.location) or "Location not listed")}</div>
-      <div style="margin-top:10px;">{badge} <span style="font-size:12px;color:#64748b;">{role_type}</span></div>
-      <div style="margin-top:14px;">
-        <a href="{esc(job.apply_url, quote=True)}" style="display:inline-block;background:#7c3aed;color:#ffffff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 22px;border-radius:10px;">Apply here →</a>
-      </div>
-    </td></tr>
-  </table>
-</td></tr>"""
 
 
 def build_email(jobs: list[Job], *, greeting_name: str = "", welcome: bool = False) -> tuple[str, str, str]:
@@ -93,14 +95,13 @@ def build_email(jobs: list[Job], *, greeting_name: str = "", welcome: bool = Fal
             shown, extra = group[:WELCOME_OTHER_LIMIT], len(group) - WELCOME_OTHER_LIMIT
         cards = "".join(_card(job) for job in shown)
         more = (
-            f'<tr><td style="font-size:14px;color:#64748b;padding:0 0 14px 4px;">…plus {extra} more elsewhere in the U.S. '
-            "(top programs shown first).</td></tr>"
+            f'<div class="lo" style="padding:0 0 14px 4px;">…plus {extra} more elsewhere in the U.S. '
+            "(top programs shown first).</div>"
             if extra
             else ""
         )
         sections.append(
-            f'<tr><td style="padding:22px 0 12px 4px;font-size:20px;font-weight:800;color:#0f172a;">{title} '
-            f'<span style="font-size:14px;font-weight:600;color:#64748b;">({len(group)})</span></td></tr>{cards}{more}'
+            f'<tr><td><div class="h">{title} <span class="n">({len(group)})</span></div>{cards}{more}</td></tr>'
         )
         text_lines.append(f"{title} ({len(group)})")
         for job in shown:
@@ -115,7 +116,7 @@ def build_email(jobs: list[Job], *, greeting_name: str = "", welcome: bool = Fal
         '<span style="color:#b45309;font-weight:600;">Easier to get</span> = solid companies where offers are more attainable.'
     )
     body = f"""<!doctype html>
-<html><body style="margin:0;padding:0;background:#f5f3ff;">
+<html><head><meta charset="utf-8"><style>{_STYLE}</style></head><body style="margin:0;padding:0;background:#f5f3ff;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f3ff;">
 <tr><td align="center" style="padding:24px 12px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;">
