@@ -14,7 +14,7 @@ from .normalize import ROLE_LABELS, short_location
 
 EASTERN = ZoneInfo("America/New_York")
 SEND_HOUR_ET = 8
-WELCOME_OTHER_LIMIT = 25
+WELCOME_OTHER_LIMIT = 15
 
 _TIER_BADGE = {
     1: ("Top program", "#1d4ed8", "#dbeafe"),
@@ -39,31 +39,45 @@ def _groups(jobs: list[Job]) -> list[tuple[str, list[Job]]]:
     ]
 
 
-_BADGE_CLASS = {1: "t1", 2: "t2", 3: "t3"}
-
-_STYLE = """
-.c{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px 20px;margin:0 0 14px 0}
-.co{font-size:18px;font-weight:700;color:#0f172a}
-.ti{font-size:15px;color:#334155;margin-top:4px;line-height:1.4}
-.lo{font-size:14px;color:#64748b;margin-top:8px}
-.mt{margin-top:10px;font-size:12px;color:#64748b}
-.b{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;margin-right:6px}
-.t1{color:#1d4ed8;background:#dbeafe}.t2{color:#047857;background:#d1fae5}.t3{color:#b45309;background:#fef3c7}
-.ap{display:inline-block;margin-top:14px;background:#7c3aed;color:#ffffff !important;text-decoration:none;font-weight:700;font-size:15px;padding:10px 22px;border-radius:10px}
-.h{padding:22px 0 12px 4px;font-size:20px;font-weight:800;color:#0f172a}
-.n{font-size:14px;font-weight:600;color:#64748b}
-"""
+_FONT = "font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;"
 
 
 def _card(job: Job) -> str:
+    """One role as a self-contained table with inline styles, so every mail app keeps the spacing."""
     esc = html.escape
-    label = _TIER_BADGE.get(job.tier, _TIER_BADGE[0])[0]
-    badge = f'<span class="b {_BADGE_CLASS[job.tier]}">{label}</span>' if label else ""
+    label, color, background = _TIER_BADGE.get(job.tier, _TIER_BADGE[0])
+    badge = (
+        f'<span style="display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;'
+        f'color:{color};background-color:{background};">{label}</span>&nbsp;&nbsp;'
+        if label
+        else ""
+    )
     location = esc(short_location(job.location) or "Location not listed")
+    role_type = esc(ROLE_LABELS.get(job.role, ""))
+    url = esc(job.apply_url, quote=True)
     return (
-        f'<div class="c"><div class="co">{esc(job.company)}</div><div class="ti">{esc(job.title)}</div>'
-        f'<div class="lo">📍 {location}</div><div class="mt">{badge}{esc(ROLE_LABELS.get(job.role, ""))}</div>'
-        f'<a class="ap" href="{esc(job.apply_url, quote=True)}">Apply here →</a></div>'
+        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" '
+        'style="border-collapse:separate;background-color:#ffffff;border:1px solid #d9dee7;border-radius:12px;">'
+        f'<tr><td style="padding:18px 20px;{_FONT}">'
+        f'<p style="margin:0 0 4px 0;font-size:18px;line-height:24px;font-weight:700;color:#111827;">{esc(job.company)}</p>'
+        f'<p style="margin:0 0 10px 0;font-size:15px;line-height:22px;color:#374151;">{esc(job.title)}</p>'
+        f'<p style="margin:0 0 12px 0;font-size:14px;line-height:20px;color:#6b7280;">📍&nbsp;{location}</p>'
+        f'<p style="margin:0 0 16px 0;font-size:12px;line-height:20px;color:#6b7280;">{badge}{role_type}</p>'
+        '<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>'
+        '<td style="background-color:#6d28d9;border-radius:8px;">'
+        f'<a href="{url}" style="display:inline-block;padding:11px 22px;{_FONT}font-size:15px;font-weight:700;'
+        'color:#ffffff;text-decoration:none;">Apply here &rarr;</a></td></tr></table>'
+        '</td></tr></table>'
+        '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">'
+        '<tr><td style="height:16px;line-height:16px;font-size:1px;">&nbsp;</td></tr></table>'
+    )
+
+
+def _section_header(title: str, count: int) -> str:
+    return (
+        f'<p style="margin:28px 0 14px 0;padding:0 0 8px 0;border-bottom:2px solid #6d28d9;{_FONT}'
+        f'font-size:21px;line-height:28px;font-weight:800;color:#111827;">{title}'
+        f'<span style="font-size:15px;font-weight:600;color:#6b7280;">&nbsp;&nbsp;{count} role{"s" if count != 1 else ""}</span></p>'
     )
 
 
@@ -95,13 +109,13 @@ def build_email(jobs: list[Job], *, greeting_name: str = "", welcome: bool = Fal
             shown, extra = group[:WELCOME_OTHER_LIMIT], len(group) - WELCOME_OTHER_LIMIT
         cards = "".join(_card(job) for job in shown)
         more = (
-            f'<div class="lo" style="padding:0 0 14px 4px;">…plus {extra} more elsewhere in the U.S. '
-            "(top programs shown first).</div>"
+            f'<p style="margin:0 0 16px 4px;{_FONT}font-size:14px;line-height:20px;color:#6b7280;">'
+            f"…plus {extra} more elsewhere in the U.S. (top programs shown first).</p>"
             if extra
             else ""
         )
         sections.append(
-            f'<tr><td><div class="h">{title} <span class="n">({len(group)})</span></div>{cards}{more}</td></tr>'
+            f"<tr><td>{_section_header(title, len(group))}{cards}{more}</td></tr>"
         )
         text_lines.append(f"{title} ({len(group)})")
         for job in shown:
@@ -116,16 +130,16 @@ def build_email(jobs: list[Job], *, greeting_name: str = "", welcome: bool = Fal
         '<span style="color:#b45309;font-weight:600;">Easier to get</span> = solid companies where offers are more attainable.'
     )
     body = f"""<!doctype html>
-<html><head><meta charset="utf-8"><style>{_STYLE}</style></head><body style="margin:0;padding:0;background:#f5f3ff;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f3ff;">
-<tr><td align="center" style="padding:24px 12px;">
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head><body style="margin:0;padding:0;background-color:#f3f4f6;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f3f4f6;">
+<tr><td align="center" style="padding:20px 12px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;">
   <tr><td style="background:linear-gradient(135deg,#7c3aed,#db2777);background-color:#7c3aed;border-radius:18px;padding:26px 24px;color:#ffffff;">
-    <div style="font-size:26px;font-weight:800;">{hello} 👋</div>
-    <div style="font-size:16px;margin-top:8px;line-height:1.5;">{html.escape(intro)}</div>
+    <p style="margin:0;font-size:26px;line-height:32px;font-weight:800;color:#ffffff;">{hello} 👋</p>
+    <p style="margin:10px 0 0 0;font-size:16px;line-height:24px;color:#ffffff;">{html.escape(intro)}</p>
   </td></tr>
   {''.join(sections)}
-  <tr><td style="padding:8px 4px 0 4px;font-size:13px;color:#64748b;line-height:1.6;">
+  <tr><td style="padding:12px 4px 0 4px;font-size:13px;color:#6b7280;line-height:20px;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;">
     {legend}<br><br>Tip: apply soon. Popular internships can close within a few weeks.
   </td></tr>
 </table>

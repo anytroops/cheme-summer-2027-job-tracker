@@ -39,7 +39,7 @@ _EXCLUDED_TITLE = re.compile(
     r"intelligence|data\b|global technology|regulatory products|site reliability|network|cloud|devops|"
     r"security|it support|help desk|technical support|customer support|structural|bridge|roadway|highway|"
     r"transportation|water resources|geotechnical|surveying|architect|media|design engineering|electronic|"
-    r"rf\b|microwave|rfic|mobile|ios\b|android|antenna|circuit|pcb|asic|fpga|signal|recruit)",
+    r"rf\b|microwave|rfic|mobile|ios\b|android|antenna|circuit|pcb|asic|fpga|signal|recruit|electrical\b)",
     re.I,
 )
 # A title that mentions one of these is kept even when it also names an excluded discipline.
