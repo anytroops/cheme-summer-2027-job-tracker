@@ -87,6 +87,45 @@ class SourceTests(unittest.TestCase):
             jobs = fetch_workday(board, today=date(2026, 12, 1))
         self.assertEqual(len(jobs), 45)
 
+    def test_workday_uses_internship_category_and_us_filters(self) -> None:
+        board = {"company": "J&J", "host": "jj.wd5.myworkdayjobs.com", "tenant": "jj", "site": "JJ", "searches": ["intern"]}
+        facets = [
+            {"facetParameter": "jobFamilyGroup", "values": [
+                {"descriptor": "Intern/Co-Op", "id": "INT", "count": 3},
+                {"descriptor": "Finance", "id": "FIN", "count": 40},
+            ]},
+            {"facetParameter": "locationMainGroup", "values": [
+                {"facetParameter": "locationCountry", "values": [
+                    {"descriptor": "United States of America", "id": "US", "count": 500},
+                    {"descriptor": "Switzerland", "id": "CH", "count": 90},
+                ]},
+            ]},
+        ]
+        seen: list[dict] = []
+
+        def fake_request(url: str, **kwargs: object) -> object:
+            if not url.endswith("/jobs"):
+                return {"jobPostingInfo": {"jobDescription": "Summer 2027", "location": "Raritan, NJ"}}
+            payload = kwargs["payload"]
+            seen.append(payload["appliedFacets"])
+            if payload["limit"] == 1:
+                return {"total": 600, "jobPostings": [], "facets": facets}
+            if payload["appliedFacets"].get("jobFamilyGroup") == ["INT"]:
+                titles = ["R&D Engineer Co-op", "Biomedical Engineering Intern, Imaging", "Process Engineering Student Worker"]
+                return {"total": 3, "jobPostings": [
+                    {"title": t, "externalPath": f"/job/Raritan-New-Jersey/X_{i}", "locationsText": "Raritan, New Jersey"}
+                    for i, t in enumerate(titles)
+                ]}
+            return {"total": 0, "jobPostings": []}
+
+        with patch("tracker.sources.request_json", side_effect=fake_request):
+            jobs = fetch_workday(board, today=date(2026, 12, 1))
+
+        self.assertIn({"jobFamilyGroup": ["INT"], "locationCountry": ["US"]}, seen)
+        self.assertIn({"locationCountry": ["US"]}, seen)  # keyword search keeps the U.S. filter
+        # Category postings are kept even when the title lacks "intern" (the student-worker role).
+        self.assertEqual(len(jobs), 3)
+
     def test_oracle_parses_requisitions(self) -> None:
         board = {"company": "JPMorgan Chase", "host": "jpmc.fa.oraclecloud.com", "site": "CX_1001", "searches": ["intern"]}
         payload = {

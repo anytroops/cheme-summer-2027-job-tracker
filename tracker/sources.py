@@ -421,43 +421,102 @@ def _clearly_foreign(text: str) -> bool:
     return not is_us_location(text.replace("/", " ").replace("-", " "), "$1")
 
 
+WORKDAY_NOTES: dict[str, str] = {}
+
+_INTERN_FACET = re.compile(r"\b(intern|interns|internship|internships|co-?op|student|students|university|campus|early career)", re.I)
+_US_FACET = re.compile(r"^(united states( of america)?|usa|us)$", re.I)
+
+
+def _facet_values(facets: list[dict[str, Any]], parent: str = "") -> list[tuple[str, str, str, int]]:
+    """Flatten Workday facets into (parameter, value id, label, count), including nested location facets."""
+    flat: list[tuple[str, str, str, int]] = []
+    for facet in facets or []:
+        parameter = facet.get("facetParameter") or parent
+        for value in facet.get("values") or []:
+            if value.get("values") and value.get("facetParameter"):
+                flat.extend(_facet_values([value], parameter))
+                continue
+            if value.get("id"):
+                flat.append((parameter, value["id"], str(value.get("descriptor", "")), int(value.get("count") or 0)))
+    return flat
+
+
+def _workday_pages(base: str, facets: dict[str, list[str]], term: str, postings: dict[str, dict[str, Any]]) -> int:
+    offset = total = retries = 0
+    while offset < 2000:
+        payload = request_json(
+            f"{base}/jobs",
+            method="POST",
+            headers={"Accept": "application/json"},
+            payload={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": term},
+        )
+        assert isinstance(payload, dict)
+        page = payload.get("jobPostings") or []
+        # Workday only reports the total on the first page; later pages say 0.
+        total = max(total, int(payload.get("total") or 0))
+        if not page and offset < total and retries < 3:
+            # Throttled sites return an empty page instead of an error; wait and ask again.
+            retries += 1
+            time.sleep(8 * retries)
+            continue
+        for item in page:
+            if item.get("externalPath"):
+                postings.setdefault(item["externalPath"], item)
+        time.sleep(0.6)
+        offset += 20
+        if len(page) < 20 or offset >= total:
+            break
+    return total
+
+
 def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[Job]:
     host, tenant, site = board["host"], board["tenant"], board["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
     current_date = today or datetime.now(UTC).date()
     postings: dict[str, dict[str, Any]] = {}
+    category_paths: set[str] = set()
+
+    # 1. Read the site's filters. Many employers file internships under a category such as
+    #    "Intern/Co-op" or "Students", which keyword search alone can miss.
+    us_filter: dict[str, list[str]] = {}
+    intern_filter: dict[str, list[str]] = {}
+    note = "keyword search only"
+    try:
+        first = request_json(
+            f"{base}/jobs",
+            method="POST",
+            headers={"Accept": "application/json"},
+            payload={"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""},
+        )
+        values = _facet_values(first.get("facets") or []) if isinstance(first, dict) else []
+        for parameter, value_id, label, _count in values:
+            if _US_FACET.match(label.strip()) and re.search(r"country|location", parameter, re.I):
+                us_filter.setdefault(parameter, []).append(value_id)
+            elif _INTERN_FACET.search(label) and not re.search(r"location", parameter, re.I):
+                intern_filter.setdefault(parameter, []).append(value_id)
+        if intern_filter:
+            labels = sorted({label for parameter, _, label, _ in values if parameter in intern_filter and _INTERN_FACET.search(label)})
+            note = "category: " + ", ".join(labels)[:120]
+            # Workday ORs values inside one filter and ANDs different filters, so query each
+            # internship filter separately to avoid accidentally requiring all of them.
+            for parameter, ids in intern_filter.items():
+                before = set(postings)
+                _workday_pages(base, {parameter: ids, **us_filter}, "", postings)
+                category_paths |= set(postings) - before
+        if us_filter:
+            note += " + U.S. filter"
+    except Exception as exc:  # Filters are an optimisation; keyword search below still runs.
+        note = f"filters unavailable ({type(exc).__name__})"
+
+    # 2. Keyword search as a safety net (with the U.S. filter when the site offers one).
     for term in board.get("searches", _DEFAULT_SEARCHES):
-        offset = 0
-        total = 0
-        retries = 0
-        while offset < 1000:
-            payload = request_json(
-                f"{base}/jobs",
-                method="POST",
-                headers={"Accept": "application/json"},
-                payload={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
-            )
-            assert isinstance(payload, dict)
-            page = payload.get("jobPostings") or []
-            total = max(total, int(payload.get("total") or 0))
-            if not page and offset < total and retries < 3:
-                # Throttled sites return an empty page instead of an error; wait and ask again.
-                retries += 1
-                time.sleep(8 * retries)
-                continue
-            for item in page:
-                if item.get("externalPath"):
-                    postings.setdefault(item["externalPath"], item)
-            time.sleep(0.6)
-            # Workday only reports the total on the first page; later pages say 0.
-            offset += 20
-            if len(page) < 20 or offset >= total:
-                break
+        _workday_pages(base, dict(us_filter), term, postings)
+    WORKDAY_NOTES[f"workday:{tenant}/{site}"] = f"{note}; {len(postings)} postings, {len(category_paths)} via category"
 
     candidates = [
         item
-        for item in postings.values()
-        if _INTERNSHIP_HINT.search(item.get("title", ""))
+        for path, item in postings.items()
+        if (path in category_paths or _INTERNSHIP_HINT.search(item.get("title", "")))
         and not _clearly_foreign(item.get("locationsText", "") + " " + item.get("externalPath", ""))
     ]
 

@@ -130,6 +130,11 @@ def check_sources(root: Path) -> int:
         print(f"{source_id:55} {raw:>6} {interns:>12} {qualified:>10} {priority:>9}")
     for error in result.errors:
         print(f"FAILED {error}")
+    from .sources import WORKDAY_NOTES
+
+    print("\nHow each employer site was read:")
+    for source_id in sorted(WORKDAY_NOTES):
+        print(f"  {source_id:50} {WORKDAY_NOTES[source_id]}")
     kept = {
         (job.source_id, job.title, job.location)
         for job in qualify_jobs(result.jobs, load_companies(companies_path), load_blocklist(companies_path))
