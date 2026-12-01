@@ -37,7 +37,8 @@ _EXCLUDED_TITLE = re.compile(
     r"investment|consult|social media|content|editorial|retail store|store operations|flight|aviation|"
     r"construction|real estate|ux|user experience|game|animation|sports|analytics|insights|research analyst|"
     r"intelligence|data\b|global technology|regulatory products|site reliability|network|cloud|devops|"
-    r"security|it support|help desk|technical support|customer support)",
+    r"security|it support|help desk|technical support|customer support|structural|bridge|roadway|highway|"
+    r"transportation|water resources|geotechnical|surveying|architect|media|design engineering)",
     re.I,
 )
 # A title that mentions one of these is kept even when it also names an excluded discipline.
@@ -206,7 +207,12 @@ def is_summer_2027(title: str, description: str, source_id: str) -> bool:
         return False
     if source_id == "simplify-summer-2027" or source_id.startswith("list:"):
         return True
-    return "2027" in text or ("summer" in text and re.search(_INTERNSHIP, text) is not None)
+    if not plain_text(description).strip():
+        # Details could not be fetched; an internship title naming no other season is almost always summer.
+        return re.search(_INTERNSHIP, title_text) is not None
+    if re.search(r"\b20(2[89]|30)\b", text) and "2027" not in text:
+        return False
+    return "2027" in text or "summer" in text or re.search(_INTERNSHIP, title_text) is not None
 
 
 def is_us_location(location: str, description: str = "") -> bool:
@@ -304,3 +310,16 @@ def plausible_unranked(company: str, title: str, role: str) -> bool:
     if role == "rnd" and not _SCIENCE_TITLE.search(plain_text(title)):
         return False
     return True
+
+
+_EXCLUDED_SECTION = re.compile(
+    r"\b(software|data scien|data &|machine learning|\bai\b|quant|finance|accounting|marketing|sales|"
+    r"product management|design|consulting|business analy|legal|human resources|cyber|it\b|"
+    r"computational|civil|architecture)",
+    re.I,
+)
+
+
+def from_excluded_section(source_id: str, description: str) -> bool:
+    """Community lists group roles under headings; skip whole sections that are clearly not relevant."""
+    return source_id.startswith("list:") and bool(_EXCLUDED_SECTION.search(plain_text(description)[:120]))

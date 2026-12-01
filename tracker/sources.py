@@ -229,9 +229,11 @@ def parse_community_list(
     current_date = today or datetime.now(UTC).date()
     skip = re.compile(skip_sections, re.I) if skip_sections else None
     jobs: list[Job] = []
-    sections = re.split(r"(?=^#{1,3}\s|^<h[1-3][^>]*>)", markdown, flags=re.M)
+    sections = re.split(r"(?=^#{1,3}\s|^\s*<h[1-3][^>]*>|^\s*<summary>\s*<h[1-3])", markdown, flags=re.M)
     for section in sections:
-        heading_match = re.match(r"^(?:#{1,3}\s+(.+)|<h[1-3][^>]*>(.+?)</h[1-3]>)", section.strip())
+        heading_match = re.match(
+            r"^(?:#{1,3}\s+(.+)|<h[1-3][^>]*>(.+?)</h[1-3]>|<summary>\s*<h[1-3][^>]*>(.+?)</h[1-3]>)", section.strip()
+        )
         heading = plain_text(next((g for g in heading_match.groups() if g), "")) if heading_match else ""
         if skip and skip.search(heading):
             continue

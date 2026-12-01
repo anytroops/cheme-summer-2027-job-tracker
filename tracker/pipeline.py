@@ -10,6 +10,7 @@ from .normalize import (
     detect_area,
     is_blocked_company,
     is_summer_2027,
+    from_excluded_section,
     is_unpaid,
     plausible_unranked,
     is_us_location,
@@ -29,6 +30,8 @@ def qualify_jobs(
         if is_blocked_company(job.company, blocked):
             continue
         company = match_company(job.company, companies) or CompanyRule(job.company.strip(), 0, "", ())
+        if from_excluded_section(job.source_id, job.description):
+            continue
         role = classify_role(job.title, job.description)
         if role is None or not company.allows(role):
             continue

@@ -8,7 +8,7 @@ import sys
 from datetime import UTC, datetime
 from pathlib import Path
 
-from .config import ROOT, CompanyRule, load_blocklist, load_companies, load_sources
+from .config import ROOT, CompanyRule, load_blocklist, load_companies, load_excluded_urls, load_sources
 from .models import Job
 from .normalize import (
     classify_role,
@@ -47,7 +47,9 @@ def update(root: Path, *, fresh: bool = False) -> int:
             print(f"- {error}", file=sys.stderr)
         return 1
 
-    current = qualify_jobs(result.jobs, company_rules, blocked)
+    excluded = load_excluded_urls(root / "config" / "excluded_postings.json")
+    current = [job for job in qualify_jobs(result.jobs, company_rules, blocked) if job.apply_url not in excluded]
+    previous = [job for job in previous if job.apply_url not in excluded]
     exact_dates_enriched = enrich_exact_posted_dates(current, previous)
     stamp = datetime.now(UTC).isoformat(timespec="seconds")
     merged = merge_state(current, previous, result.successful_source_ids)

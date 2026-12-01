@@ -60,3 +60,13 @@ def load_sources(path: Path | None = None) -> dict[str, Any]:
 def load_blocklist(path: Path | None = None) -> tuple[str, ...]:
     raw = load_json(path or ROOT / "config" / "companies.json")
     return tuple(raw.get("blocked", []))
+
+
+def load_excluded_urls(path: Path | None = None) -> frozenset[str]:
+    """Apply links to leave out entirely (for example, roles already applied to)."""
+    from .normalize import canonical_url
+
+    target = path or ROOT / "config" / "excluded_postings.json"
+    if not target.exists():
+        return frozenset()
+    return frozenset(canonical_url(url) for url in load_json(target).get("urls", []))
