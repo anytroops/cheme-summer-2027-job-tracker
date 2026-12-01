@@ -1,0 +1,55 @@
+import unittest
+from datetime import UTC, datetime
+
+from tracker.config import CompanyRule
+from tracker.models import Job
+from tracker.pipeline import merge_state, qualify_jobs
+
+
+def _job(title: str, location: str = "Rahway, NJ", company: str = "Merck", url: str = "") -> Job:
+    return Job(
+        company=company,
+        title=title,
+        location=location,
+        apply_url=url or f"https://example.com/{abs(hash(title + location))}",
+        source="Workday",
+        source_id="workday:msd/SearchJobs",
+        description="Summer 2027 internship. Pay $30/hour.",
+    )
+
+
+class PipelineTests(unittest.TestCase):
+    def test_sets_tier_role_and_area(self) -> None:
+        rules = [CompanyRule("Merck", 1, "Top pharma", ("MSD",))]
+        qualified = qualify_jobs([_job("2027 Chemical Engineering R&D Intern", company="MSD")], rules)
+        self.assertEqual(len(qualified), 1)
+        job = qualified[0]
+        self.assertEqual((job.company, job.tier, job.role, job.area), ("Merck", 1, "process_engineering", "nyc"))
+
+    def test_drops_unlisted_company_unrelated_role_and_foreign_location(self) -> None:
+        rules = [CompanyRule("Merck", 1, "reason", ())]
+        raw = [
+            _job("Process Engineering Intern", company="Unknown Chemicals"),
+            _job("2027 Finance Intern"),
+            _job("Process Engineering Intern", location="Dublin, Ireland"),
+            _job("PhD Process Development Intern"),
+        ]
+        self.assertEqual(qualify_jobs(raw, rules), [])
+
+    def test_failed_source_does_not_close_job(self) -> None:
+        old = _job("Process Engineering Intern")
+        old.job_id = "one"
+        merged = merge_state([], [old], set(), now=datetime(2026, 12, 2, tzinfo=UTC))
+        self.assertEqual(merged[0].misses, 0)
+        self.assertEqual(merged[0].status, "active")
+
+    def test_closes_after_three_successful_misses(self) -> None:
+        old = _job("Process Engineering Intern")
+        old.job_id = "one"
+        old.misses = 2
+        merged = merge_state([], [old], {"workday:msd/SearchJobs"})
+        self.assertEqual(merged[0].status, "closed")
+
+
+if __name__ == "__main__":
+    unittest.main()
