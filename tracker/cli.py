@@ -166,13 +166,17 @@ def send_digest(
     """Email new roles once a day. Does nothing when email secrets are not configured."""
     from .emailer import build_email, due_today, email_configured, pending_jobs, send_email
 
+    # Kept in its own file so the hourly refresh and the daily email never edit the same file.
+    state_path = root / "data" / "email_state.json"
     metadata_path = root / "data" / "metadata.json"
-    metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.exists() else {}
-    last_sent = metadata.get("last_email_sent", "")
+    state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
+    if not state.get("last_email_sent") and metadata_path.exists():
+        state["last_email_sent"] = json.loads(metadata_path.read_text(encoding="utf-8")).get("last_email_sent", "")
+    last_sent = state.get("last_email_sent", "")
     if mark_sent:
-        metadata["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
-        metadata_path.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
-        print(f"Recorded email sent at {metadata['last_email_sent']}.")
+        state["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
+        state_path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+        print(f"Recorded email sent at {state['last_email_sent']}.")
         return 0
     companies_path = root / "config" / "companies.json"
     excluded = load_excluded_urls(root / "config" / "excluded_postings.json")
@@ -206,8 +210,8 @@ def send_digest(
         print("No new roles since the last email; skipping.")
         return 0
     send_email(subject, html_body, text_body)
-    metadata["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
-    metadata_path.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
+    state["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
+    state_path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
     print(f"Sent '{subject}'.")
     return 0
 
