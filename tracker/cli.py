@@ -160,21 +160,41 @@ def _reject_reason(job: Job) -> str:
     return "duplicate or other"
 
 
-def send_digest(root: Path, *, force: bool = False, preview: Path | None = None) -> int:
+def send_digest(
+    root: Path, *, force: bool = False, preview: Path | None = None, mark_sent: bool = False
+) -> int:
     """Email new roles once a day. Does nothing when email secrets are not configured."""
     from .emailer import build_email, due_today, email_configured, pending_jobs, send_email
 
     metadata_path = root / "data" / "metadata.json"
     metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.exists() else {}
     last_sent = metadata.get("last_email_sent", "")
-    jobs = load_state(root / "data" / "jobs.json")
+    if mark_sent:
+        metadata["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
+        metadata_path.write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
+        print(f"Recorded email sent at {metadata['last_email_sent']}.")
+        return 0
+    companies_path = root / "config" / "companies.json"
+    excluded = load_excluded_urls(root / "config" / "excluded_postings.json")
+    stored = [job for job in load_state(root / "data" / "jobs.json") if job.status == "active"]
+    # Re-apply the current filters so rule changes take effect before the next refresh.
+    jobs = [
+        job
+        for job in qualify_jobs(stored, load_companies(companies_path), load_blocklist(companies_path))
+        if job.apply_url not in excluded
+    ]
     pending = pending_jobs(jobs, last_sent)
     subject, html_body, text_body = build_email(
         pending, greeting_name=os.environ.get("EMAIL_GREETING_NAME", "").strip(), welcome=not last_sent
     )
+    html_body = re.sub(r">\s+<", "><", html_body)
     if preview is not None:
-        preview.write_text(html_body, encoding="utf-8")
-        print(f"Wrote preview of '{subject}' to {preview}")
+        preview.mkdir(parents=True, exist_ok=True)
+        (preview / "subject.txt").write_text(subject, encoding="utf-8")
+        (preview / "email.html").write_text(html_body, encoding="utf-8")
+        (preview / "email.txt").write_text(text_body, encoding="utf-8")
+        (preview / "count.txt").write_text(str(len(pending)), encoding="utf-8")
+        print(f"{len(pending)} roles pending. Wrote '{subject}' to {preview}/")
         return 0
     if not email_configured():
         print("Email not configured (EMAIL_USERNAME, EMAIL_APP_PASSWORD, EMAIL_TO); skipping.")
@@ -198,12 +218,13 @@ def main() -> None:
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--fresh", action="store_true", help="Rebuild state without prior listings")
     parser.add_argument("--force", action="store_true", help="email: send now even if one was sent today")
-    parser.add_argument("--preview", type=Path, help="email: write the HTML to this file instead of sending")
+    parser.add_argument("--preview", type=Path, help="email: write subject/html/text/count into this folder instead of sending")
+    parser.add_argument("--mark-sent", action="store_true", help="email: record that the digest was sent now")
     args = parser.parse_args()
     if args.command == "check-sources":
         raise SystemExit(check_sources(args.root.resolve()))
     if args.command == "email":
-        raise SystemExit(send_digest(args.root.resolve(), force=args.force, preview=args.preview))
+        raise SystemExit(send_digest(args.root.resolve(), force=args.force, preview=args.preview, mark_sent=args.mark_sent))
     raise SystemExit(update(args.root.resolve(), fresh=args.fresh))
 
 

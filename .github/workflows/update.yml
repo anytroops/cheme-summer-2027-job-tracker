@@ -4,11 +4,6 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
-    inputs:
-      send_email_now:
-        description: "Send the email right away (ignores the once-a-day limit)"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -33,19 +28,6 @@ jobs:
 
       - name: Refresh jobs
         run: python -m tracker.cli update
-
-      - name: Send daily email
-        env:
-          EMAIL_USERNAME: ${{ secrets.EMAIL_USERNAME }}
-          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
-          EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          EMAIL_GREETING_NAME: ${{ secrets.EMAIL_GREETING_NAME }}
-        run: |
-          if [[ "${{ inputs.send_email_now }}" == "true" ]]; then
-            python -m tracker.cli email --force
-          else
-            python -m tracker.cli email
-          fi
 
       - name: Commit material changes
         shell: bash
