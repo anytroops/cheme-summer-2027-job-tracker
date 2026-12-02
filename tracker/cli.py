@@ -189,6 +189,12 @@ def send_digest(
     ]
     sent_keys = set(state.get("sent_keys", []))
     pending = pending_jobs(jobs, last_sent, sent_keys)
+    if sent_keys:
+        # Keep each daily email short: every NYC/Chicago role plus the 15 best elsewhere.
+        # Anything not shown stays pending and comes in a later email.
+        near = [job for job in pending if job.area]
+        other = sorted((job for job in pending if not job.area), key=lambda job: (job.tier or 9, job.company.lower()))
+        pending = near + other[:15]
 
     def record_sent() -> None:
         for job in pending:
