@@ -169,7 +169,7 @@ def send_digest(
     root: Path, *, force: bool = False, preview: Path | None = None, mark_sent: bool = False, test_to: str = ""
 ) -> int:
     """Email new roles once a day. Does nothing when email secrets are not configured."""
-    from .emailer import build_email, due_today, email_configured, pending_jobs, send_email
+    from .emailer import build_email, due_today, email_configured, email_keys, pending_jobs, send_email
 
     # Kept in its own file so the hourly refresh and the daily email never edit the same file.
     state_path = root / "data" / "email_state.json"
@@ -178,11 +178,6 @@ def send_digest(
     if not state.get("last_email_sent") and metadata_path.exists():
         state["last_email_sent"] = json.loads(metadata_path.read_text(encoding="utf-8")).get("last_email_sent", "")
     last_sent = state.get("last_email_sent", "")
-    if mark_sent:
-        state["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
-        state_path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
-        print(f"Recorded email sent at {state['last_email_sent']}.")
-        return 0
     companies_path = root / "config" / "companies.json"
     excluded = load_excluded_urls(root / "config" / "excluded_postings.json")
     stored = [job for job in load_state(root / "data" / "jobs.json") if job.status == "active"]
@@ -192,7 +187,20 @@ def send_digest(
         for job in qualify_jobs(stored, load_companies(companies_path), load_blocklist(companies_path))
         if job.apply_url not in excluded
     ]
-    pending = pending_jobs(jobs, last_sent)
+    sent_keys = set(state.get("sent_keys", []))
+    pending = pending_jobs(jobs, last_sent, sent_keys)
+
+    def record_sent() -> None:
+        for job in pending:
+            sent_keys.update(email_keys(job))
+        state["sent_keys"] = sorted(sent_keys)
+        state["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
+        state_path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+
+    if mark_sent:
+        record_sent()
+        print(f"Recorded {len(pending)} roles as emailed at {state['last_email_sent']}.")
+        return 0
     subject, html_body, text_body = build_email(
         pending, greeting_name=os.environ.get("EMAIL_GREETING_NAME", "").strip(), welcome=not last_sent
     )
@@ -224,8 +232,7 @@ def send_digest(
         print("No new roles since the last email; skipping.")
         return 0
     send_email(subject, html_body, text_body)
-    state["last_email_sent"] = datetime.now(UTC).isoformat(timespec="seconds")
-    state_path.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+    record_sent()
     print(f"Sent '{subject}'.")
     return 0
 

@@ -162,8 +162,27 @@ def due_today(last_sent: str, now: datetime | None = None) -> bool:
     return previous.date() < current.date()
 
 
-def pending_jobs(jobs: list[Job], last_sent: str) -> list[Job]:
-    active = [job for job in jobs if job.status == "active"]
+def email_keys(job: Job) -> set[str]:
+    """Identifiers that mark a role as already emailed: its link, and its company plus title."""
+    from .normalize import canonical_url, normalize_name
+
+    keys = {f"title:{normalize_name(job.company)}|{normalize_name(job.title)}"}
+    if job.apply_url:
+        keys.add("url:" + canonical_url(job.apply_url).lower())
+    return keys
+
+
+def pending_jobs(jobs: list[Job], last_sent: str, sent_keys: set[str] | None = None) -> list[Job]:
+    from .normalize import normalize_name
+
+    # The same role often arrives from two sources; keep one, preferring the employer's own site.
+    unique: dict[tuple[str, str], Job] = {}
+    for job in sorted(jobs, key=lambda item: item.source not in {"Workday", "Greenhouse", "Lever", "Ashby", "Oracle"}):
+        if job.status == "active":
+            unique.setdefault((normalize_name(job.company), normalize_name(job.title)), job)
+    active = list(unique.values())
+    if sent_keys:
+        return [job for job in active if not (email_keys(job) & sent_keys)]
     if not last_sent:
         return active
     return [job for job in active if job.first_seen and job.first_seen > last_sent]

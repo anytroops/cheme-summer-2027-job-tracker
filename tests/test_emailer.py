@@ -42,3 +42,27 @@ class EmailTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SentKeyTests(unittest.TestCase):
+    def test_roles_already_emailed_are_not_resent_even_with_new_ids(self) -> None:
+        from tracker.emailer import email_keys
+
+        old = _job("Merck", "nyc", 1)
+        sent = email_keys(old)
+        same_role_new_link = _job("Merck", "nyc", 1)
+        same_role_new_link.apply_url = "https://other.example/Merck-role"
+        new_role = _job("Mondelez", "chicago", 2)
+        new_role.title = "R&D Intern"
+        new_role.apply_url = "https://mdlz.example/rd-intern"
+        self.assertEqual([j.company for j in pending_jobs([same_role_new_link, new_role], "", sent)], ["Mondelez"])
+
+    def test_duplicate_listings_collapse_to_employer_link(self) -> None:
+        listed = _job("Sanofi", "", 1)
+        listed.source = "Internships list (zapplyjobs)"
+        listed.apply_url = "https://zapply.jobs/x"
+        direct = _job("Sanofi", "", 1)
+        direct.source = "Workday"
+        direct.apply_url = "https://sanofi.wd3.myworkdayjobs.com/x"
+        result = pending_jobs([listed, direct], "")
+        self.assertEqual([j.apply_url for j in result], ["https://sanofi.wd3.myworkdayjobs.com/x"])

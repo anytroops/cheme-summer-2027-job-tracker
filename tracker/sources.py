@@ -512,7 +512,9 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
         note = f"filters unavailable ({type(exc).__name__})"
 
     # 2. Keyword search as a safety net (with the U.S. filter when the site offers one).
-    for term in board.get("searches", _DEFAULT_SEARCHES):
+    # When the internship category worked, one keyword search is enough as a safety net.
+    terms = board.get("searches") or (("intern",) if category_paths else _DEFAULT_SEARCHES)
+    for term in terms:
         _workday_pages(base, {}, term, postings)
     WORKDAY_NOTES[f"workday:{tenant}/{site}"] = f"{note}; {len(postings)} postings, {len(category_paths)} via category"
 
@@ -633,10 +635,10 @@ def fetch_all(config: dict[str, Any]) -> FetchResult:
             except Exception as exc:  # A single source should not erase known jobs.
                 errors.append(f"{source_id}: {type(exc).__name__}: {exc}")
 
-    # Workday sites run in three lanes (each lane one site at a time) next to the other sources.
     workday = [task for task in tasks if task[0].startswith("workday:")]
     others = [task for task in tasks if not task[0].startswith("workday:")]
-    lanes = [workday[index::3] for index in range(3)] + [others]
+    # One Workday lane: several at once got most sites to answer "429 Too Many Requests".
+    lanes = [workday, others]
     with ThreadPoolExecutor(max_workers=len(lanes)) as executor:
         for future in [executor.submit(run_group, lane) for lane in lanes]:
             future.result()
