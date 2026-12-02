@@ -166,7 +166,7 @@ def _reject_reason(job: Job) -> str:
 
 
 def send_digest(
-    root: Path, *, force: bool = False, preview: Path | None = None, mark_sent: bool = False
+    root: Path, *, force: bool = False, preview: Path | None = None, mark_sent: bool = False, test_to: str = ""
 ) -> int:
     """Email new roles once a day. Does nothing when email secrets are not configured."""
     from .emailer import build_email, due_today, email_configured, pending_jobs, send_email
@@ -205,6 +205,15 @@ def send_digest(
         (preview / "count.txt").write_text(str(len(pending)), encoding="utf-8")
         print(f"{len(pending)} roles pending. Wrote '{subject}' to {preview}/")
         return 0
+    if test_to:
+        # Test send: goes only to the given address and does not count as the daily email.
+        os.environ["EMAIL_TO"] = test_to
+        if not email_configured():
+            print("Email not configured (EMAIL_USERNAME, EMAIL_APP_PASSWORD); cannot send test.")
+            return 1
+        send_email(f"[Test] {subject}", html_body, text_body)
+        print(f"Sent test '{subject}' ({len(pending)} roles) to {test_to}.")
+        return 0
     if not email_configured():
         print("Email not configured (EMAIL_USERNAME, EMAIL_APP_PASSWORD, EMAIL_TO); skipping.")
         return 0
@@ -229,11 +238,14 @@ def main() -> None:
     parser.add_argument("--force", action="store_true", help="email: send now even if one was sent today")
     parser.add_argument("--preview", type=Path, help="email: write subject/html/text/count into this folder instead of sending")
     parser.add_argument("--mark-sent", action="store_true", help="email: record that the digest was sent now")
+    parser.add_argument("--test-to", default="", help="email: send a test copy to this address only")
     args = parser.parse_args()
     if args.command == "check-sources":
         raise SystemExit(check_sources(args.root.resolve()))
     if args.command == "email":
-        raise SystemExit(send_digest(args.root.resolve(), force=args.force, preview=args.preview, mark_sent=args.mark_sent))
+        raise SystemExit(send_digest(
+            args.root.resolve(), force=args.force, preview=args.preview, mark_sent=args.mark_sent, test_to=args.test_to
+        ))
     raise SystemExit(update(args.root.resolve(), fresh=args.fresh))
 
 

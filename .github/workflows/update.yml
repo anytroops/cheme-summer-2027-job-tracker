@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      test_email_to:
+        description: "Send a TEST email to this address only (leave empty for the normal run)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -28,6 +33,20 @@ jobs:
 
       - name: Refresh jobs
         run: python -m tracker.cli update
+
+      - name: Send daily email
+        env:
+          EMAIL_USERNAME: ${{ secrets.EMAIL_USERNAME }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_GREETING_NAME: ${{ secrets.EMAIL_GREETING_NAME }}
+          TEST_EMAIL_TO: ${{ inputs.test_email_to }}
+        run: |
+          if [[ -n "$TEST_EMAIL_TO" ]]; then
+            python -m tracker.cli email --test-to "$TEST_EMAIL_TO"
+          else
+            python -m tracker.cli email
+          fi
 
       - name: Commit material changes
         shell: bash
