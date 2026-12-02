@@ -13,7 +13,7 @@ from .models import Job
 from .normalize import ROLE_LABELS, short_location
 
 EASTERN = ZoneInfo("America/New_York")
-SEND_HOUR_ET = 8
+SEND_HOUR_ET = 6
 WELCOME_OTHER_LIMIT = 15
 
 _TIER_BADGE = {

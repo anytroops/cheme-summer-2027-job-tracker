@@ -232,7 +232,7 @@ def send_digest(
         print("Email not configured (EMAIL_USERNAME, EMAIL_APP_PASSWORD, EMAIL_TO); skipping.")
         return 0
     if not force and not due_today(last_sent):
-        print("Daily email already sent or not yet 8am Eastern; skipping.")
+        print("Daily email already sent or not yet 6am Eastern; skipping.")
         return 0
     if not pending:
         print("No new roles since the last email; skipping.")

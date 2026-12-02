@@ -12,7 +12,7 @@ def _job(company: str, area: str, tier: int, first_seen: str = "2026-12-02T10:00
 
 class EmailTests(unittest.TestCase):
     def test_sends_once_per_day_after_8am_eastern(self) -> None:
-        seven_am_et = datetime(2026, 12, 2, 12, 0, tzinfo=UTC)
+        seven_am_et = datetime(2026, 12, 2, 10, 0, tzinfo=UTC)  # 5am Eastern, before the cutoff
         nine_am_et = datetime(2026, 12, 2, 14, 0, tzinfo=UTC)
         self.assertFalse(due_today("", seven_am_et))
         self.assertTrue(due_today("", nine_am_et))
