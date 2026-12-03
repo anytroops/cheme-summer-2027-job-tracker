@@ -441,9 +441,17 @@ def _facet_values(facets: list[dict[str, Any]], parent: str = "") -> list[tuple[
     return flat
 
 
+WORKDAY_SITE_SECONDS = 120
+_DEADLINES: dict[str, float] = {}
+
+
+def _out_of_time(base: str) -> bool:
+    return time.monotonic() > _DEADLINES.get(base, float("inf"))
+
+
 def _workday_pages(base: str, facets: dict[str, list[str]], term: str, postings: dict[str, dict[str, Any]]) -> int:
     offset = total = retries = 0
-    while offset < 2000:
+    while offset < 2000 and not _out_of_time(base):
         payload = request_json(
             f"{base}/jobs",
             method="POST",
@@ -454,7 +462,7 @@ def _workday_pages(base: str, facets: dict[str, list[str]], term: str, postings:
         page = payload.get("jobPostings") or []
         # Workday only reports the total on the first page; later pages say 0.
         total = max(total, int(payload.get("total") or 0))
-        if not page and offset < total and retries < 3:
+        if not page and offset < total and retries < 2:
             # Throttled sites return an empty page instead of an error; wait and ask again.
             retries += 1
             time.sleep(8 * retries)
@@ -472,6 +480,8 @@ def _workday_pages(base: str, facets: dict[str, list[str]], term: str, postings:
 def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[Job]:
     host, tenant, site = board["host"], board["tenant"], board["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
+    # Each site gets a fixed time budget; a slow or throttling site keeps what it has so far.
+    _DEADLINES[base] = time.monotonic() + WORKDAY_SITE_SECONDS
     current_date = today or datetime.now(UTC).date()
     postings: dict[str, dict[str, Any]] = {}
     category_paths: set[str] = set()
@@ -526,6 +536,8 @@ def fetch_workday(board: dict[str, Any], *, today: date | None = None) -> list[J
     ]
 
     def detail(item: dict[str, Any]) -> dict[str, Any]:
+        if time.monotonic() > _DEADLINES.get(base, float("inf")) + 60:
+            return {}  # Out of time: keep the listing without its full description.
         try:
             info = request_json(f"{base}{item['externalPath']}", headers={"Accept": "application/json"})
         except Exception:
@@ -637,8 +649,8 @@ def fetch_all(config: dict[str, Any]) -> FetchResult:
 
     workday = [task for task in tasks if task[0].startswith("workday:")]
     others = [task for task in tasks if not task[0].startswith("workday:")]
-    # One Workday lane: several at once got most sites to answer "429 Too Many Requests".
-    lanes = [workday, others]
+    # Two Workday lanes, each with a per-site time budget, keep the whole run well under the limit.
+    lanes = [workday[0::2], workday[1::2], others]
     with ThreadPoolExecutor(max_workers=len(lanes)) as executor:
         for future in [executor.submit(run_group, lane) for lane in lanes]:
             future.result()

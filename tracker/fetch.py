@@ -31,9 +31,9 @@ def fetch_text(
                 return response.read().decode("utf-8", errors="replace")
         except urllib.error.HTTPError as exc:
             # Workday rate-limits bursts; wait and retry up to 4 times.
-            if exc.code == 429 and attempt < 4:
+            if exc.code == 429 and attempt < 2:
                 attempt += 1
-                time.sleep(6 * attempt)
+                time.sleep(4 * attempt)
                 continue
             raise
         except (urllib.error.URLError, TimeoutError) as exc:
