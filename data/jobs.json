@@ -273,10 +273,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0442dac16ea9f7e9"
@@ -1813,10 +1813,10 @@
       "tier": 2,
       "tier_reason": "Defense manufacturing and materials.",
       "area": "",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-02",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "1ccfc1a1192093ff"
@@ -1893,10 +1893,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "1e20c5f0021e95d6"
@@ -1953,10 +1953,10 @@
       "tier": 3,
       "tier_reason": "Contract manufacturing; industrial engineering internships.",
       "area": "",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "1f04bdaf79e1618f"
@@ -2033,10 +2033,10 @@
       "tier": 2,
       "tier_reason": "HQ in North Chicago IL; large intern program.",
       "area": "chicago",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2028e7abb455828a"
@@ -2213,10 +2213,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-01",
+      "posted_at": "2026-11-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "224ef24177ab0895"
@@ -2413,10 +2413,10 @@
       "tier": 1,
       "tier_reason": "Large medtech/nutrition employer headquartered at Abbott Park IL (Chicago area).",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "24c2d225108a9919"
@@ -2536,9 +2536,9 @@
       "posted_at": "2026-11-18",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-04T11:16:44+00:00",
-      "last_seen": "2026-12-04T11:16:44+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-05T22:07:31+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "25ca54390bfc1d7e"
     },
     {
@@ -2698,7 +2698,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "29538b1ed4b82075"
     },
     {
@@ -3098,7 +3098,7 @@
       "first_seen": "2026-12-05T13:39:29+00:00",
       "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "31cfebd652d23475"
     },
     {
@@ -3153,10 +3153,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-05T11:17:14+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "326de45a8fc908f1"
@@ -3433,10 +3433,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3835f27b2a129c1b"
@@ -3678,7 +3678,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-05T03:52:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "3bef408743bdf12f"
     },
     {
@@ -4058,7 +4058,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4405dfcc9600e4e3"
     },
     {
@@ -4233,10 +4233,10 @@
       "tier": 1,
       "tier_reason": "Large pharma/medtech intern and co-op program with many NJ roles.",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "497097d654cf84ec"
@@ -4400,26 +4400,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "4b7af0c53316428e"
-    },
-    {
-      "company": "Bloom Energy",
-      "title": "Manufacturing Engineering Intern",
-      "location": "Newark, Delaware",
-      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Fuel cells; materials and process roles.",
-      "area": "",
-      "posted_at": "2026-12-03",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-04T22:13:35+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "4b8749e28ade788c"
     },
     {
       "company": "OATEY",
@@ -4813,10 +4793,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "51ea19541d04eacc"
@@ -5117,8 +5097,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "58aa95a9b979e6ef"
     },
     {
@@ -6938,7 +6918,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "745c01c0e9f0f08f"
     },
     {
@@ -7582,6 +7562,26 @@
       "job_id": "7cda74de6fbb55f3"
     },
     {
+      "company": "Bloom Energy",
+      "title": "Manufacturing Engineering Intern",
+      "location": "Newark, Delaware",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Fuel cells; materials and process roles.",
+      "area": "",
+      "posted_at": "2026-12-03",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-05T22:07:31+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "7dfea4309c60c51f"
+    },
+    {
       "company": "TTM Technologies",
       "title": "Process Engineer Intern (Summer 2027)",
       "location": "Syracuse, NY",
@@ -7842,6 +7842,26 @@
       "job_id": "8281ae921afed1c1"
     },
     {
+      "company": "Bloom Energy",
+      "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp",
+      "location": "Fremont, California",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25381",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Fuel cells; materials and process roles.",
+      "area": "",
+      "posted_at": "2026-11-24",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-05T22:07:31+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "8362d8b5d4e3401e"
+    },
+    {
       "company": "Northrop Grumman",
       "title": "R10262860 2027 Global Supply Chain Intern - Linthicum MD",
       "location": "United States-Maryland-Linthicum",
@@ -7853,10 +7873,10 @@
       "tier": 2,
       "tier_reason": "Defense manufacturing and materials.",
       "area": "",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-02",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "8442108b5abcc98b"
@@ -9082,26 +9102,6 @@
       "job_id": "95375a445bbe9f17"
     },
     {
-      "company": "Skyworks Solutions",
-      "title": "Characterization Engineering Intern",
-      "location": "Greensboro, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444327600",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-25",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-04T22:13:35+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "954b13140f8a7f4b"
-    },
-    {
       "company": "FOX",
       "title": "Manufacturing Engineering Intern",
       "location": "US, MI, Coldwater",
@@ -9573,10 +9573,10 @@
       "tier": 2,
       "tier_reason": "Semiconductor process control.",
       "area": "",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-02",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-04T04:40:50+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9c3ccd3e31dc169d"
@@ -9773,10 +9773,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9ed46d6da1b42e6f"
@@ -9800,6 +9800,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "9f46df4c52908db9"
+    },
+    {
+      "company": "Bloom Energy",
+      "title": "Fuel Cell Stack Reliability Intern",
+      "location": "San Jose, California",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Fuel cells; materials and process roles.",
+      "area": "",
+      "posted_at": "2026-12-04",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-05T22:07:31+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "9f8a38233d14d52a"
     },
     {
       "company": "Saronic",
@@ -10138,7 +10158,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a6aed2cf284497aa"
     },
     {
@@ -10498,7 +10518,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-04T22:13:35+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "acd602b6a75cf90a"
     },
     {
@@ -10713,10 +10733,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ae536611ec543548"
@@ -10920,6 +10940,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "b0a3f894b484928d"
+    },
+    {
+      "company": "BAE Systems",
+      "title": "Supply Chain Intern III (Summer 2027), Greenlawn, NY",
+      "location": "Greenlawn, New York",
+      "apply_url": "https://zapply.jobs/l/d/phenom-bae-systems-131953BR?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-29",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-05T22:07:31+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b15e3ec342ee3dba"
     },
     {
       "company": "Wolfspeed",
@@ -11322,6 +11362,26 @@
       "job_id": "b800d9866f81c33e"
     },
     {
+      "company": "KLA",
+      "title": "Supply Chain Planning Intern",
+      "location": "Ann Arbor, MI",
+      "apply_url": "https://zapply.jobs/l/d/workday-kla-search-2643686?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 2,
+      "tier_reason": "Semiconductor process control.",
+      "area": "",
+      "posted_at": "2026-12-04",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-05T22:07:31+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b83667d05768cb51"
+    },
+    {
       "company": "BD",
       "title": "Molding Reliability Engineering Intern",
       "location": "Columbus (Molding Center), USA NE",
@@ -11400,26 +11460,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "b8bbf6ba69450eea"
-    },
-    {
-      "company": "Bloom Energy",
-      "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp",
-      "location": "Fremont, California",
-      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25383",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Fuel cells; materials and process roles.",
-      "area": "",
-      "posted_at": "2026-11-18",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-04T22:13:35+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "b92c3820ff6811a3"
     },
     {
       "company": "Mars",
@@ -11673,10 +11713,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-01",
+      "posted_at": "2026-11-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "bd117f3c4ee0403e"
@@ -11798,7 +11838,7 @@
       "first_seen": "2026-12-05T11:17:14+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "be8f61e640fd5679"
     },
     {
@@ -12013,10 +12053,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-01",
+      "posted_at": "2026-11-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "c12a5e3ed1733667"
@@ -12478,7 +12518,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "c6a544d6c8371496"
     },
     {
@@ -12773,10 +12813,10 @@
       "tier": 2,
       "tier_reason": "Defense manufacturing and materials.",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "cbc16886abc1e431"
@@ -13882,6 +13922,26 @@
       "job_id": "def7326158d7cb88"
     },
     {
+      "company": "Skyworks Solutions",
+      "title": "Characterization Engineering Intern",
+      "location": "Greensboro, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444641100",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-26",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-05T22:07:31+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "dfa4d10ecd58a7b0"
+    },
+    {
       "company": "RTX",
       "title": "Industrial Engineering Co-op (Summer/Fall 2027)",
       "location": "US-IA-CEDAR RAPIDS-121 ~ 350 Collins Rd…",
@@ -14402,26 +14462,6 @@
       "job_id": "e835c346a3349bcf"
     },
     {
-      "company": "Bloom Energy",
-      "title": "Fuel Cell Stack Reliability Intern",
-      "location": "San Jose, California",
-      "apply_url": "https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25611?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Fuel cells; materials and process roles.",
-      "area": "",
-      "posted_at": "2026-12-04",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-05T11:17:14+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "e84c47435cf977d8"
-    },
-    {
       "company": "Dow",
       "title": "Talent Pool for Campus Internship 2027 – Research & Development",
       "location": "Terneuzen (NLD); Erstein (FRA); Villers St Paul (FRA); Landskrona (SWE); Mozzanica (ITA); Correggio (ITA); Zwijndrecht (BEL); Lauterbourg (FRA); Barry (GBR); Seneffe (BEL)",
@@ -14773,10 +14813,10 @@
       "tier": 2,
       "tier_reason": "Defense manufacturing and materials.",
       "area": "",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-02",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "eea4f76ae00b69a5"
@@ -15318,7 +15358,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "fb5f9de3addc3579"
     },
     {
@@ -15438,7 +15478,7 @@
       "first_seen": "2026-12-05T11:17:14+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "fd0c07ae2ef33197"
     },
     {
@@ -15517,8 +15557,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T03:52:57+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "fde97041d4052acd"
     },
     {
@@ -15533,10 +15573,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "fe0ac903e6aa5f9f"
