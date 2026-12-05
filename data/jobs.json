@@ -53,10 +53,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "008da6f86ae343ec"
@@ -2253,10 +2253,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2297714917b49ff6"
@@ -2397,8 +2397,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-01T05:44:25+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "245d50880928de4b"
     },
     {
@@ -2613,10 +2613,10 @@
       "tier": 3,
       "tier_reason": "Contract drug manufacturer; Somerset NJ HQ.",
       "area": "",
-      "posted_at": "2026-11-10",
+      "posted_at": "2026-11-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "28529edafc876381"
@@ -2698,7 +2698,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "29538b1ed4b82075"
     },
     {
@@ -2913,10 +2913,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-17",
+      "posted_at": "2026-11-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2c664b3391693243"
@@ -3013,10 +3013,10 @@
       "tier": 2,
       "tier_reason": "Lab testing; many lab internships.",
       "area": "",
-      "posted_at": "2026-11-14",
+      "posted_at": "2026-11-13",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2faf79bce28ab628"
@@ -3080,6 +3080,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "31cf4d95e572e335"
+    },
+    {
+      "company": "Lockheed Martin",
+      "title": "Reliability Engineer Intern",
+      "location": "Orlando, FL",
+      "apply_url": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-04",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-05T13:39:29+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "31cfebd652d23475"
     },
     {
       "company": "Sanofi",
@@ -4173,10 +4193,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "4863711fdafd1227"
@@ -4197,8 +4217,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-04T22:13:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "488b95d759798e24"
     },
     {
@@ -4573,10 +4593,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "4e7060289488ec0c"
@@ -5098,7 +5118,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "58aa95a9b979e6ef"
     },
     {
@@ -5933,10 +5953,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "644371875a2f4a86"
@@ -6613,10 +6633,10 @@
       "tier": 1,
       "tier_reason": "Top biotech with large process development and manufacturing intern classes.",
       "area": "",
-      "posted_at": "2026-11-06",
+      "posted_at": "2026-11-05",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "6ecaa5220300bffd"
@@ -6918,7 +6938,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "745c01c0e9f0f08f"
     },
     {
@@ -8373,10 +8393,10 @@
       "tier": 3,
       "tier_reason": "Contract drug manufacturer; Somerset NJ HQ.",
       "area": "",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-11-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "8b979c16ae533e41"
@@ -8456,9 +8476,9 @@
       "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-04T04:40:50+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "8cb82a50e7def648"
     },
     {
@@ -9373,10 +9393,10 @@
       "tier": 2,
       "tier_reason": "Lab testing; many lab internships.",
       "area": "",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-11-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "99bf0d5b1b5509c8"
@@ -10013,10 +10033,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-11-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "a47afa0c28bcddc1"
@@ -10037,8 +10057,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-04T22:13:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a582032e8a2dcaf3"
     },
     {
@@ -11013,10 +11033,10 @@
       "tier": 1,
       "tier_reason": "Top biotech with large process development and manufacturing intern classes.",
       "area": "",
-      "posted_at": "2026-11-17",
+      "posted_at": "2026-11-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b2f608e67924fdd3"
@@ -11713,10 +11733,10 @@
       "tier": 1,
       "tier_reason": "Highly regarded biotech in Boston.",
       "area": "",
-      "posted_at": "2026-11-17",
+      "posted_at": "2026-11-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "be536c9a867a1e90"
@@ -11757,8 +11777,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-04T22:13:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "be78b28ea0967b38"
     },
     {
@@ -11778,7 +11798,7 @@
       "first_seen": "2026-12-05T11:17:14+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "be8f61e640fd5679"
     },
     {
@@ -12456,9 +12476,9 @@
       "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-04T04:40:50+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-05T13:39:29+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "c6a544d6c8371496"
     },
     {
@@ -13073,10 +13093,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-11-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "cfbcbc4864060647"
@@ -13753,10 +13773,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "dbce66e096c26f70"
@@ -15298,7 +15318,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "fb5f9de3addc3579"
     },
     {
@@ -15418,7 +15438,7 @@
       "first_seen": "2026-12-05T11:17:14+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "fd0c07ae2ef33197"
     },
     {
@@ -15498,7 +15518,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T03:52:57+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "fde97041d4052acd"
     },
     {
