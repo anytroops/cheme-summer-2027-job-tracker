@@ -53,10 +53,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "008da6f86ae343ec"
@@ -238,7 +238,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "035aa2147167776e"
     },
     {
@@ -298,7 +298,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "0442dac16ea9f7e9"
     },
     {
@@ -418,7 +418,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "066a14fae17d9fab"
     },
     {
@@ -598,7 +598,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "0852dfe3d06b9788"
     },
     {
@@ -1376,9 +1376,9 @@
       "posted_at": "2026-12-02",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-03T11:16:19+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T13:51:08+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "13e17f3f11f85c14"
     },
     {
@@ -1418,7 +1418,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "14cf1a0643d4eefc"
     },
     {
@@ -1878,7 +1878,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "1ccfc1a1192093ff"
     },
     {
@@ -1958,7 +1958,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "1e20c5f0021e95d6"
     },
     {
@@ -2018,7 +2018,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "1f04bdaf79e1618f"
     },
     {
@@ -2113,12 +2113,12 @@
       "tier": 2,
       "tier_reason": "Medtech manufacturing.",
       "area": "",
-      "posted_at": "2026-12-01",
+      "posted_at": "2026-11-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "203bfac7971aaf1e"
     },
     {
@@ -2138,7 +2138,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "204d409423bd4f39"
     },
     {
@@ -2278,7 +2278,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "224ef24177ab0895"
     },
     {
@@ -2313,12 +2313,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "2297714917b49ff6"
     },
     {
@@ -2478,7 +2478,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "24c2d225108a9919"
     },
     {
@@ -2598,7 +2598,7 @@
       "first_seen": "2026-12-04T11:16:44+00:00",
       "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "25ca54390bfc1d7e"
     },
     {
@@ -2673,10 +2673,10 @@
       "tier": 3,
       "tier_reason": "Contract drug manufacturer; Somerset NJ HQ.",
       "area": "",
-      "posted_at": "2026-11-10",
+      "posted_at": "2026-11-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "28529edafc876381"
@@ -2778,7 +2778,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "29538b1ed4b82075"
     },
     {
@@ -3013,10 +3013,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-17",
+      "posted_at": "2026-11-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2c664b3391693243"
@@ -3062,6 +3062,26 @@
       "job_id": "2d13d936d7c4a82b"
     },
     {
+      "company": "Intel",
+      "title": "GPU Compiler Engineering Intern",
+      "location": "Oregon Hillsboro",
+      "apply_url": "https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Semiconductor fabs hire many ChemE process interns.",
+      "area": "",
+      "posted_at": "2026-12-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T13:51:08+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2e605ed6bb05642b"
+    },
+    {
       "company": "Danaher",
       "title": "Research and Development Intern - Analytical Method Development",
       "location": "Fargo, ND",
@@ -3098,7 +3118,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "2e8b350678a1bf9d"
     },
     {
@@ -3118,7 +3138,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "2edaee5fd67d4a98"
     },
     {
@@ -3153,10 +3173,10 @@
       "tier": 2,
       "tier_reason": "Lab testing; many lab internships.",
       "area": "",
-      "posted_at": "2026-11-14",
+      "posted_at": "2026-11-13",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2faf79bce28ab628"
@@ -3218,7 +3238,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "31427f47a6b4d4cd"
     },
     {
@@ -3318,7 +3338,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "326de45a8fc908f1"
     },
     {
@@ -3813,12 +3833,12 @@
       "tier": 1,
       "tier_reason": "Lithography leader with process and engineering internships.",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "3be8fc0a2a6260cb"
     },
     {
@@ -3838,7 +3858,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3bef408743bdf12f"
     },
     {
@@ -4338,7 +4358,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "482579225e6d1360"
     },
     {
@@ -4353,12 +4373,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "4863711fdafd1227"
     },
     {
@@ -4458,7 +4478,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4a81320d4734f052"
     },
     {
@@ -4753,10 +4773,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "4e7060289488ec0c"
@@ -4838,7 +4858,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "503b5d151df1ca06"
     },
     {
@@ -4978,7 +4998,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "51ea19541d04eacc"
     },
     {
@@ -5578,7 +5598,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "5bbd43e5338bf1f1"
     },
     {
@@ -5698,7 +5718,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-04T22:13:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "5da0895cfa8069cb"
     },
     {
@@ -6153,10 +6173,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "644371875a2f4a86"
@@ -8138,7 +8158,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8442108b5abcc98b"
     },
     {
@@ -8693,10 +8713,10 @@
       "tier": 3,
       "tier_reason": "Contract drug manufacturer; Somerset NJ HQ.",
       "area": "",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-11-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "8b979c16ae533e41"
@@ -8777,8 +8797,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T13:39:29+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8cb82a50e7def648"
     },
     {
@@ -8800,6 +8820,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "8cdffaf947fb9b3d"
+    },
+    {
+      "company": "Eversource Energy",
+      "title": "2027 Summer: GIS Engineering Intern",
+      "location": "Berlin, CT",
+      "apply_url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032643?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 3,
+      "tier_reason": "Northeast utility.",
+      "area": "",
+      "posted_at": "2026-11-22",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T13:51:08+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "8ce516b87aa68d12"
     },
     {
       "company": "Carpenter Technology",
@@ -9058,7 +9098,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "8fc9638d01040e69"
     },
     {
@@ -9097,8 +9137,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8fffacd4117672d8"
     },
     {
@@ -9202,6 +9242,26 @@
       "job_id": "9175acb16fda94b3"
     },
     {
+      "company": "Schreiber Foods",
+      "title": "Manufacturing Engineer Intern (Summer 2027)",
+      "location": "Shippensburg, PA",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/Shippensburg-PA/Manufacturing-Engineer-Intern--Summer-2027-_R0037589",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-30",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T13:51:08+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "91d7d281330ae054"
+    },
+    {
       "company": "Magna",
       "title": "Supply Chain Intern",
       "location": "Northwood, OH",
@@ -9238,7 +9298,7 @@
       "first_seen": "2026-12-06T03:31:56+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "923fdc2fc4cc5968"
     },
     {
@@ -9693,10 +9753,10 @@
       "tier": 2,
       "tier_reason": "Lab testing; many lab internships.",
       "area": "",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-11-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "99bf0d5b1b5509c8"
@@ -10078,7 +10138,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "9ed46d6da1b42e6f"
     },
     {
@@ -10098,7 +10158,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "9f46df4c52908db9"
     },
     {
@@ -10353,10 +10413,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-11-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "a47afa0c28bcddc1"
@@ -10678,7 +10738,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-05T03:52:57+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a9abc8d178daef47"
     },
     {
@@ -10718,7 +10778,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a9fb364d4e66c4fa"
     },
     {
@@ -11258,7 +11318,7 @@
       "first_seen": "2026-12-05T22:07:31+00:00",
       "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b15e3ec342ee3dba"
     },
     {
@@ -11373,10 +11433,10 @@
       "tier": 1,
       "tier_reason": "Top biotech with large process development and manufacturing intern classes.",
       "area": "",
-      "posted_at": "2026-11-17",
+      "posted_at": "2026-11-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b2f608e67924fdd3"
@@ -11482,6 +11542,26 @@
       "job_id": "b4238585cd9738d7"
     },
     {
+      "company": "Eversource Energy",
+      "title": "2027 Summer: Asset Strategy and Regulatory Compliance, Engineering Intern",
+      "location": "Berlin, CT",
+      "apply_url": "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032638?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "quality",
+      "tier": 3,
+      "tier_reason": "Northeast utility.",
+      "area": "",
+      "posted_at": "2026-11-22",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T13:51:08+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b428857cdd425192"
+    },
+    {
       "company": "Kraft Heinz",
       "title": "Product Development - Salt & Sugar Intern",
       "location": "Nijmegen",
@@ -11560,6 +11640,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "b662ca3a0aee8182"
+    },
+    {
+      "company": "Schreiber Foods",
+      "title": "Reliability Engineering Intern",
+      "location": "West Bend, WI",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/West-Bend-WI/Reliability-Engineering-Intern_R0037525",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T13:51:08+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b671c9e03a4402db"
     },
     {
       "company": "Badger Meter",
@@ -11838,7 +11938,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ba7f37e82e051430"
     },
     {
@@ -12073,10 +12173,10 @@
       "tier": 1,
       "tier_reason": "Highly regarded biotech in Boston.",
       "area": "",
-      "posted_at": "2026-11-17",
+      "posted_at": "2026-11-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "be536c9a867a1e90"
@@ -12262,6 +12362,26 @@
       "job_id": "bf8cb22d8b570b98"
     },
     {
+      "company": "Schreiber Foods",
+      "title": "Manufacturing Engineer Co-op",
+      "location": "Carthage, MO",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/Carthage-MO/Manufacturing-Engineer-Co-op_R0037581",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T13:51:08+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "bfa7c29f6af602f9"
+    },
+    {
       "company": "Skyworks Solutions",
       "title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
       "location": "Cedar Rapids, IA, United States",
@@ -12357,8 +12477,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-05T22:07:31+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "c12a5e3ed1733667"
     },
     {
@@ -12658,7 +12778,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "c3f74a277418435c"
     },
     {
@@ -13138,7 +13258,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "cbc16886abc1e431"
     },
     {
@@ -13453,10 +13573,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-11-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "cfbcbc4864060647"
@@ -14133,10 +14253,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "dbce66e096c26f70"
@@ -14458,7 +14578,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e342e831b0ddd635"
     },
     {
@@ -14573,12 +14693,12 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "e5340d6c8ba6e3e1"
     },
     {
@@ -14800,6 +14920,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "e79b628cdb73e2f8"
+    },
+    {
+      "company": "Trane Technologies",
+      "title": "Logistics Intern",
+      "location": "Davidson, North Carolina",
+      "apply_url": "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-19889?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T13:51:08+00:00",
+      "last_seen": "2026-12-06T13:51:08+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "e807246e06538d47"
     },
     {
       "company": "Micron Technology",
@@ -15178,7 +15318,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "eea4f76ae00b69a5"
     },
     {
@@ -15578,7 +15718,7 @@
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f711b980f2fd17b7"
     },
     {
@@ -15898,7 +16038,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "fd12b6702d87bdb9"
     },
     {
@@ -15958,7 +16098,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "fde97041d4052acd"
     },
     {
@@ -16038,7 +16178,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "fe78110a002b5de9"
     },
     {
