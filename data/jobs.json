@@ -222,6 +222,26 @@
       "job_id": "0346d8ab5ed5af7f"
     },
     {
+      "company": "Schreiber Foods",
+      "title": "Quality Assurance Intern (Summer 2027)",
+      "location": "West Bend, WI",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/West-Bend-WI/Quality-Assurance-Intern--Summer-2027-_R0037333",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
+      "source_url": "",
+      "role": "quality",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
+      "area": "",
+      "posted_at": "2026-12-04",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "035aa2147167776e"
+    },
+    {
       "company": "Tapestry",
       "title": "Summer Global Supply Chain and Product Development Operations Internship",
       "location": "New York, New York, USA (Corporate Headquarters)",
@@ -278,7 +298,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "0442dac16ea9f7e9"
     },
     {
@@ -380,6 +400,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "05a788b742cc69f0"
+    },
+    {
+      "company": "Barry-Wehmiller",
+      "title": "Supply Chain Intern",
+      "location": "Green Bay, WI",
+      "apply_url": "https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023446?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "066a14fae17d9fab"
     },
     {
       "company": "First Citizens BancShares",
@@ -493,10 +533,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "07ed09c6176a5fff"
@@ -553,10 +593,10 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-05",
+      "posted_at": "2026-11-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0852dfe3d06b9788"
@@ -693,10 +733,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-11-20",
+      "posted_at": "2026-11-19",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0a7671ef491ec2de"
@@ -762,26 +802,6 @@
       "job_id": "0b836212b2db00e0"
     },
     {
-      "company": "Elanco",
-      "title": "Engineering Intern – Elwood, Kansas (Summer 2027)",
-      "location": "Elwood, KS",
-      "apply_url": "https://elanco.wd5.myworkdayjobs.com/External_Career/job/Elwood-KS/Engineering-Intern---Elwood--Kansas--Summer-2027-_R0026898",
-      "source": "Workday",
-      "source_id": "workday:elanco/External_Career",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Animal health pharma with R&D internships.",
-      "area": "",
-      "posted_at": "2026-08-20",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "0b90d182c6f0fbc2"
-    },
-    {
       "company": "AbbVie",
       "title": "2027 Tissue Materials Science Intern",
       "location": "Irvine, CA",
@@ -793,10 +813,10 @@
       "tier": 2,
       "tier_reason": "HQ in North Chicago IL; large intern program.",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0bc3520a97942fd4"
@@ -1123,26 +1143,6 @@
     },
     {
       "company": "Skyworks Solutions",
-      "title": "Device and Process Development Intern",
-      "location": "Richardson, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Device-and-Process-Development-Intern-TX-75080/1444550000",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-26",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-04T22:13:35+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "1098d8111958a386"
-    },
-    {
-      "company": "Skyworks Solutions",
       "title": "SAW R&D Intern",
       "location": "Apopka, United States",
       "apply_url": "https://careers.skyworksinc.com/job/Apopka-SAW-R&D-Intern-FL-32703/1444203700",
@@ -1242,6 +1242,26 @@
       "job_id": "12b0ea1292de13bf"
     },
     {
+      "company": "AlphaSights",
+      "title": "Talent Operations Intern, 2027",
+      "location": "New York",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-alphasights-8379982?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "nyc",
+      "posted_at": "2026-11-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "12d4dcbb0e7a2fc1"
+    },
+    {
       "company": "Northrop Grumman",
       "title": "2027 Industrial Engineering Internship - Baltimore MD",
       "location": "United States-Maryland-Baltimore",
@@ -1322,6 +1342,26 @@
       "job_id": "13aa97090f5b9129"
     },
     {
+      "company": "Elanco",
+      "title": "Manufacturing Scientist/Quality Control Chemist Intern – Clinton, Indiana (Summer 2027)",
+      "location": "Clinton, IN",
+      "apply_url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Clinton-IN/Manufacturing-Scientist-Quality-Control-Chemist-Intern---Clinton--Indiana--Summer-2027-_R0026870",
+      "source": "Workday",
+      "source_id": "workday:elanco/External_Career",
+      "source_url": "",
+      "role": "quality",
+      "tier": 2,
+      "tier_reason": "Animal health pharma with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "13c243bd5ab73142"
+    },
+    {
       "company": "GlobalFoundries",
       "title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
       "location": "USA - New York - Malta",
@@ -1360,6 +1400,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "1404357d4506fa9b"
+    },
+    {
+      "company": "Oshkosh Corporation",
+      "title": "Supply Chain Intern",
+      "location": "Spartanburg, South Carolina,...",
+      "apply_url": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R51076?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "14cf1a0643d4eefc"
     },
     {
       "company": "Commonwealth Fusion Systems",
@@ -1818,7 +1878,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "1ccfc1a1192093ff"
     },
     {
@@ -1853,10 +1913,10 @@
       "tier": 2,
       "tier_reason": "Lab testing; many lab internships.",
       "area": "",
-      "posted_at": "2026-12-01",
+      "posted_at": "2026-11-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "1d7d1f14210d85ae"
@@ -1898,7 +1958,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "1e20c5f0021e95d6"
     },
     {
@@ -1958,7 +2018,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "1f04bdaf79e1618f"
     },
     {
@@ -2058,7 +2118,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "203bfac7971aaf1e"
     },
     {
@@ -2073,10 +2133,10 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-05",
+      "posted_at": "2026-11-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "204d409423bd4f39"
@@ -2218,7 +2278,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "224ef24177ab0895"
     },
     {
@@ -2233,10 +2293,10 @@
       "tier": 1,
       "tier_reason": "Leading mRNA biotech; Norwood MA manufacturing and Princeton NJ roles.",
       "area": "",
-      "posted_at": "2026-11-21",
+      "posted_at": "2026-11-20",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "229679885b6f6da0"
@@ -2258,7 +2318,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "2297714917b49ff6"
     },
     {
@@ -2418,7 +2478,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "24c2d225108a9919"
     },
     {
@@ -2538,7 +2598,7 @@
       "first_seen": "2026-12-04T11:16:44+00:00",
       "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "25ca54390bfc1d7e"
     },
     {
@@ -2573,10 +2633,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Morristown NJ summer intern program.",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "27dc97e10001c802"
@@ -2620,6 +2680,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "28529edafc876381"
+    },
+    {
+      "company": "Thorlabs",
+      "title": "Summer 2027 Business Operations Internship",
+      "location": "Newton, New Jersey",
+      "apply_url": "https://zapply.jobs/l/d/workable-thorlabs-A99615DCF8?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "nyc",
+      "posted_at": "2026-11-22",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2880d233154caabb"
     },
     {
       "company": "Marathon Petroleum",
@@ -2698,7 +2778,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "29538b1ed4b82075"
     },
     {
@@ -2820,6 +2900,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "2b89c3300e3c403e"
+    },
+    {
+      "company": "Bloom Energy",
+      "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp",
+      "location": "Fremont, California",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25382",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Fuel cells; materials and process roles.",
+      "area": "",
+      "posted_at": "2026-11-25",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2bb9a87a1a3d1cbb"
     },
     {
       "company": "Entegris",
@@ -2982,6 +3082,46 @@
       "job_id": "2e71e72440cac0f4"
     },
     {
+      "company": "Oshkosh Corporation",
+      "title": "MRO Supply Chain Intern - Summer 2027",
+      "location": "Hagerstown, Maryland, United States",
+      "apply_url": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49938?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2e8b350678a1bf9d"
+    },
+    {
+      "company": "Lowe's",
+      "title": "Operations Intern – Undergrad Internship – Summer 2027 - Field",
+      "location": "Mooresville, NC (SSC) 1999",
+      "apply_url": "https://zapply.jobs/l/d/workday-lowes-lws-external-cs-JR-02681826?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2edaee5fd67d4a98"
+    },
+    {
       "company": "Entegris",
       "title": "Continuous Improvement Intern",
       "location": "Bloomington, MN",
@@ -3062,6 +3202,26 @@
       "job_id": "30aadf4d9816ada1"
     },
     {
+      "company": "Pinterest",
+      "title": "Strategy & Operations Intern 2027 (USA)",
+      "location": "San Francisco, CA, US",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-pinterest-8334878?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-08",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "31427f47a6b4d4cd"
+    },
+    {
       "company": "Olsson",
       "title": "Student Internship - Environmental Sciences",
       "location": "Denver, CO",
@@ -3097,8 +3257,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T13:39:29+00:00",
       "last_seen": "2026-12-05T13:39:29+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "31cfebd652d23475"
     },
     {
@@ -3113,10 +3273,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Morristown NJ summer intern program.",
       "area": "",
-      "posted_at": "2026-11-26",
+      "posted_at": "2026-11-25",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "31fb385d4b0dfae2"
@@ -3158,7 +3318,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "326de45a8fc908f1"
     },
     {
@@ -3496,9 +3656,9 @@
       "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-04T04:40:50+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "38c9864204a38c01"
     },
     {
@@ -3658,7 +3818,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "3be8fc0a2a6260cb"
     },
     {
@@ -3678,7 +3838,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "3bef408743bdf12f"
     },
     {
@@ -4037,8 +4197,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "4405dfcc9600e4e3"
     },
     {
@@ -4093,10 +4253,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-19",
+      "posted_at": "2026-11-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "45663849895007fe"
@@ -4162,6 +4322,26 @@
       "job_id": "47ddbaee54872c37"
     },
     {
+      "company": "Schreiber Foods",
+      "title": "Reliability Engineering Intern",
+      "location": "Richland Center, WI",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/Richland-Center-WI/Reliability-Engineering-Intern_R0037522",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "482579225e6d1360"
+    },
+    {
       "company": "Moog",
       "title": "Intern, EHS",
       "location": "Buffalo, NY",
@@ -4178,7 +4358,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4863711fdafd1227"
     },
     {
@@ -4213,10 +4393,10 @@
       "tier": 1,
       "tier_reason": "Large pharma/medtech intern and co-op program with many NJ roles.",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "497097d654cf84ec"
@@ -4260,6 +4440,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "4a04beb0ae5764be"
+    },
+    {
+      "company": "Crane Co.",
+      "title": "Supply Chain Intern",
+      "location": "Saddle Brook, New Jersey",
+      "apply_url": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR102597?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "nyc",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "4a81320d4734f052"
     },
     {
       "company": "Life Fitness",
@@ -4638,7 +4838,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "503b5d151df1ca06"
     },
     {
@@ -4778,7 +4978,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "51ea19541d04eacc"
     },
     {
@@ -4962,6 +5162,26 @@
       "job_id": "543a0edac6e47ee5"
     },
     {
+      "company": "Vertiv",
+      "title": "Manufacturing Engineering Intern (Summer 2027)",
+      "location": "Pelzer, SC, United States",
+      "apply_url": "https://zapply.jobs/l/d/oracle-vertiv-20279361?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-22",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "544ebfe789759107"
+    },
+    {
       "company": "Merck",
       "title": "2027 Future Talent Program - Global Supplier Management Group Tech Procurement - Co-op",
       "location": "USA - New Jersey - Rahway",
@@ -4993,10 +5213,10 @@
       "tier": 2,
       "tier_reason": "HQ in North Chicago IL; large intern program.",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "564c86a68016e018"
@@ -5073,10 +5293,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-11-19",
+      "posted_at": "2026-11-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "583469024fd44c39"
@@ -5113,10 +5333,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Morristown NJ summer intern program.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "59070c1ddc4f101f"
@@ -5356,9 +5576,9 @@
       "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-04T04:40:50+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "5bbd43e5338bf1f1"
     },
     {
@@ -5478,7 +5698,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-04T22:13:35+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "5da0895cfa8069cb"
     },
     {
@@ -6253,12 +6473,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "6911a48ed8a79791"
     },
     {
@@ -6353,10 +6573,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "6ad679843e8d2149"
@@ -6533,10 +6753,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-11-18",
+      "posted_at": "2026-11-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "6d48a50907e2955a"
@@ -6882,6 +7102,26 @@
       "job_id": "742d5e85e6118982"
     },
     {
+      "company": "Elanco",
+      "title": "Quality Assurance Intern – Clinton, Indiana (Summer 2027)",
+      "location": "Clinton, IN",
+      "apply_url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Clinton-IN/Quality-Assurance-Intern---Clinton--Indiana--Summer-2027-_R0026895",
+      "source": "Workday",
+      "source_id": "workday:elanco/External_Career",
+      "source_url": "",
+      "role": "quality",
+      "tier": 2,
+      "tier_reason": "Animal health pharma with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "743e997e6ddca06e"
+    },
+    {
       "company": "Otto Engineering Inc",
       "title": "Quality Engineering Intern - Summer 2027",
       "location": "Carpentersville, IL",
@@ -6953,10 +7193,10 @@
       "tier": 3,
       "tier_reason": "Contract drug manufacturer; Somerset NJ HQ.",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-01",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "74e1bc4ce73e703b"
@@ -7020,26 +7260,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "75a752a2614394f5"
-    },
-    {
-      "company": "Elanco",
-      "title": "Manufacturing Associate Intern – Elwood, Kansas (Summer 2027)",
-      "location": "Elwood, KS",
-      "apply_url": "https://elanco.wd5.myworkdayjobs.com/External_Career/job/Elwood-KS/Manufacturing-Associate-Intern---Elwood--Kansas--Summer-2027-_R0026899",
-      "source": "Workday",
-      "source_id": "workday:elanco/External_Career",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Animal health pharma with R&D internships.",
-      "area": "",
-      "posted_at": "2026-08-20",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "76075a8357debf99"
     },
     {
       "company": "Shield AI",
@@ -7462,6 +7682,26 @@
       "job_id": "7ad2a75d83c25cb9"
     },
     {
+      "company": "Lightmatter",
+      "title": "Supply Chain Internship - Summer 2027",
+      "location": "Mountain View, CA",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-lightmatter-5475089008?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "7aeb5eb278356680"
+    },
+    {
       "company": "Ammobia",
       "title": "Chemical R&D Internship (Winter / Summer / Co-op)",
       "location": "San Francisco, California",
@@ -7642,6 +7882,26 @@
       "job_id": "7e33676c1fbf74dc"
     },
     {
+      "company": "BorgWarner",
+      "title": "Supply Chain Intern",
+      "location": "Auburn Hills - Michigan - USA",
+      "apply_url": "https://zapply.jobs/l/d/workday-borgwarner-borgwarner-careers-R2026-3970?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-22",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "7e661d46c5cb1f8d"
+    },
+    {
       "company": "AstraZeneca",
       "title": "Cell Therapy Process Development Intern",
       "location": "Gaithersburg, MD",
@@ -7653,10 +7913,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-19",
+      "posted_at": "2026-11-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "7e742374c51e1121"
@@ -7773,10 +8033,10 @@
       "tier": 1,
       "tier_reason": "Top biotech with large process development and manufacturing intern classes.",
       "area": "",
-      "posted_at": "2026-11-26",
+      "posted_at": "2026-11-25",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "804bd738e8e06aa0"
@@ -7842,24 +8102,24 @@
       "job_id": "8281ae921afed1c1"
     },
     {
-      "company": "Bloom Energy",
-      "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp",
-      "location": "Fremont, California",
-      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25381",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
+      "company": "Schreiber Foods",
+      "title": "Quality Intern (Year-Round)",
+      "location": "Green Bay, WI",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/Green-Bay-WI/Quality-Intern--Year-Round-_R0037328",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
       "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Fuel cells; materials and process roles.",
+      "role": "quality",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-24",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-05T22:07:31+00:00",
-      "last_seen": "2026-12-05T22:07:31+00:00",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
-      "job_id": "8362d8b5d4e3401e"
+      "job_id": "83ee11370205d6c0"
     },
     {
       "company": "Northrop Grumman",
@@ -7878,7 +8138,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "8442108b5abcc98b"
     },
     {
@@ -8100,6 +8360,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "871b97443e932f29"
+    },
+    {
+      "company": "Impulse Space",
+      "title": "Manufacturing Engineering Intern (Summer 2027)",
+      "location": "Redondo Beach, California",
+      "apply_url": "https://zapply.jobs/l/d/pinpoint-impulsespace-565879?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "87324bb94572e123"
     },
     {
       "company": "Zurn Elkay Water Solutions",
@@ -8498,7 +8778,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T13:39:29+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8cb82a50e7def648"
     },
     {
@@ -8773,12 +9053,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-11-27",
+      "posted_at": "2026-11-29",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-04T14:13:06+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "8fc9638d01040e69"
     },
     {
@@ -8818,7 +9098,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8fffacd4117672d8"
     },
     {
@@ -8958,8 +9238,28 @@
       "first_seen": "2026-12-06T03:31:56+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "923fdc2fc4cc5968"
+    },
+    {
+      "company": "Schreiber Foods",
+      "title": "Process Engineer Intern (Summer 2027)",
+      "location": "Shippensburg, PA",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/Shippensburg-PA/Process-Engineer-Intern--Summer-2027-_R0037840",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-30",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "9295682cc7650bd9"
     },
     {
       "company": "Skyworks Solutions",
@@ -9282,26 +9582,6 @@
       "job_id": "97af79f32c37234a"
     },
     {
-      "company": "Elanco",
-      "title": "Quality Assurance Intern – Clinton, Indiana (Summer 2027)",
-      "location": "Clinton, IN",
-      "apply_url": "https://elanco.wd5.myworkdayjobs.com/External_Career/job/Clinton-IN/Quality-Assurance-Intern---Clinton--Indiana--Summer-2027-_R0026895",
-      "source": "Workday",
-      "source_id": "workday:elanco/External_Career",
-      "source_url": "",
-      "role": "quality",
-      "tier": 2,
-      "tier_reason": "Animal health pharma with R&D internships.",
-      "area": "",
-      "posted_at": "2026-08-21",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "97af991a8e4cf019"
-    },
-    {
       "company": "Lumbermen's",
       "title": "Industrial Engineer Internship",
       "location": "Byron Center, MI",
@@ -9573,10 +9853,10 @@
       "tier": 2,
       "tier_reason": "HQ in North Chicago IL; large intern program.",
       "area": "chicago",
-      "posted_at": "2026-11-18",
+      "posted_at": "2026-11-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9c2e3bb86020e02b"
@@ -9593,10 +9873,10 @@
       "tier": 2,
       "tier_reason": "Semiconductor process control.",
       "area": "",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-02",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9c3ccd3e31dc169d"
@@ -9798,7 +10078,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "9ed46d6da1b42e6f"
     },
     {
@@ -9813,10 +10093,10 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-05",
+      "posted_at": "2026-11-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9f46df4c52908db9"
@@ -10036,9 +10316,9 @@
       "posted_at": "",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-03T11:16:19+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "a3ff7ab8f22735ff"
     },
     {
@@ -10177,8 +10457,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a6aed2cf284497aa"
     },
     {
@@ -10398,7 +10678,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-05T03:52:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a9abc8d178daef47"
     },
     {
@@ -10433,10 +10713,10 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-05",
+      "posted_at": "2026-11-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "a9fb364d4e66c4fa"
@@ -10482,26 +10762,6 @@
       "job_id": "abf4d814ed3403b5"
     },
     {
-      "company": "Elanco",
-      "title": "Manufacturing Scientist/Quality Control Chemist Intern – Clinton, Indiana (Summer 2027)",
-      "location": "Clinton, IN",
-      "apply_url": "https://elanco.wd5.myworkdayjobs.com/External_Career/job/Clinton-IN/Manufacturing-Scientist-Quality-Control-Chemist-Intern---Clinton--Indiana--Summer-2027-_R0026870",
-      "source": "Workday",
-      "source_id": "workday:elanco/External_Career",
-      "source_url": "",
-      "role": "quality",
-      "tier": 2,
-      "tier_reason": "Animal health pharma with R&D internships.",
-      "area": "",
-      "posted_at": "2026-08-21",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "ac2de12bdf18ac65"
-    },
-    {
       "company": "Entegris",
       "title": "Research Scientist Intern - Summer 2027",
       "location": "Aurora, IL",
@@ -10536,9 +10796,9 @@
       "posted_at": "2026-12-02",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-04T22:13:35+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "acd602b6a75cf90a"
     },
     {
@@ -10620,6 +10880,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "ad736454d3d22b8c"
+    },
+    {
+      "company": "Anduril",
+      "title": "2027 Deployment Operations Intern",
+      "location": "Quincy, Massachusetts, United...",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-andurilindustries-5296825007?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-11-22",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "ad8aa8518e488a0d"
     },
     {
       "company": "Texas Instruments",
@@ -10913,12 +11193,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "b019e060104de668"
     },
     {
@@ -10942,6 +11222,26 @@
       "job_id": "b06bd46f76883bbb"
     },
     {
+      "company": "Impulse Space",
+      "title": "Supply Chain Intern (Summer 2027)",
+      "location": "Redondo Beach, California",
+      "apply_url": "https://zapply.jobs/l/d/pinpoint-impulsespace-569297?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b14fee2c5ab79af9"
+    },
+    {
       "company": "BAE Systems",
       "title": "Supply Chain Intern III (Summer 2027), Greenlawn, NY",
       "location": "Greenlawn, New York",
@@ -10958,7 +11258,7 @@
       "first_seen": "2026-12-05T22:07:31+00:00",
       "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "b15e3ec342ee3dba"
     },
     {
@@ -11373,10 +11673,10 @@
       "tier": 2,
       "tier_reason": "Semiconductor process control.",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T22:07:31+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b83667d05768cb51"
@@ -11533,12 +11833,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-29",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "ba7f37e82e051430"
     },
     {
@@ -11613,10 +11913,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "bb8a78470482fb66"
@@ -11873,10 +12173,10 @@
       "tier": 2,
       "tier_reason": "Plasma therapies biotech.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "bec2f2a9da68f466"
@@ -12058,7 +12358,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-05T22:07:31+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "c12a5e3ed1733667"
     },
     {
@@ -12133,12 +12433,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-11-27",
+      "posted_at": "2026-11-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-04T04:40:50+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "c1f5d60d41ddf4de"
     },
     {
@@ -12342,6 +12642,26 @@
       "job_id": "c3f638f0656ffe43"
     },
     {
+      "company": "ASML",
+      "title": "Internship - Electromechanical Engineer",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356069?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-11-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "c3f74a277418435c"
+    },
+    {
       "company": "Revelyst",
       "title": "IT AI Process Innovation Intern - Business Intelligence",
       "location": "Irvine, CA",
@@ -12516,9 +12836,9 @@
       "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-05T13:39:29+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "c6a544d6c8371496"
     },
     {
@@ -12536,9 +12856,9 @@
       "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-04T04:40:50+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "c6d7cd1b32dd41a8"
     },
     {
@@ -12818,7 +13138,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "cbc16886abc1e431"
     },
     {
@@ -13318,7 +13638,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "d2609481e8accde6"
     },
     {
@@ -13333,12 +13653,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "d2deb144cf8926d0"
     },
     {
@@ -13353,10 +13673,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-11-18",
+      "posted_at": "2026-11-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d2dfbb9c084c8d94"
@@ -14133,13 +14453,33 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-05",
+      "posted_at": "2026-11-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-05T03:52:57+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e342e831b0ddd635"
+    },
+    {
+      "company": "Elanco",
+      "title": "Manufacturing Associate Intern – Elwood, Kansas (Summer 2027)",
+      "location": "Elwood, KS",
+      "apply_url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Elwood-KS/Manufacturing-Associate-Intern---Elwood--Kansas--Summer-2027-_R0026899",
+      "source": "Workday",
+      "source_id": "workday:elanco/External_Career",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Animal health pharma with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "e3806e1e7cb434fc"
     },
     {
       "company": "Labcorp",
@@ -14173,10 +14513,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-18",
+      "posted_at": "2026-11-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e3aa298c2ab3a4b1"
@@ -14238,7 +14578,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e5340d6c8ba6e3e1"
     },
     {
@@ -14280,6 +14620,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "e5668b529feec1fe"
+    },
+    {
+      "company": "Elanco",
+      "title": "Engineering Intern – Elwood, Kansas (Summer 2027)",
+      "location": "Elwood, KS",
+      "apply_url": "https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Elwood-KS/Engineering-Intern---Elwood--Kansas--Summer-2027-_R0026898",
+      "source": "Workday",
+      "source_id": "workday:elanco/External_Career",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Animal health pharma with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "e5801d1c10aaa3ea"
     },
     {
       "company": "Leidos",
@@ -14818,7 +15178,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-06T03:31:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "eea4f76ae00b69a5"
     },
     {
@@ -14982,6 +15342,26 @@
       "job_id": "f18ad83f53fae977"
     },
     {
+      "company": "Skyworks Solutions",
+      "title": "Device and Process Development Intern",
+      "location": "Richardson, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Device-and-Process-Development-Intern-TX-75080/1445097000",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-27",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "f1c8b187dda0908a"
+    },
+    {
       "company": "Bloom Energy",
       "title": "Manufacturing Product Engineering Intern",
       "location": "Newark, Delaware",
@@ -15013,10 +15393,10 @@
       "tier": 1,
       "tier_reason": "Top pharma with US manufacturing and R&D internships.",
       "area": "",
-      "posted_at": "2026-11-19",
+      "posted_at": "2026-11-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f1f65173f612727a"
@@ -15182,6 +15562,26 @@
       "job_id": "f647d0a90cf22665"
     },
     {
+      "company": "Schreiber Foods",
+      "title": "Production Management Intern - Summer 2027",
+      "location": "Green Bay, WI",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/Green-Bay-WI/Production-Management-Intern---Summer-2027_R0037468",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
+      "area": "",
+      "posted_at": "2026-11-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-06T11:19:24+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "f711b980f2fd17b7"
+    },
+    {
       "company": "Vishay Intertechnology",
       "title": "Process Engineer Intern",
       "location": "Columbus, NE",
@@ -15333,10 +15733,10 @@
       "tier": 1,
       "tier_reason": "Top biotech with large process development and manufacturing intern classes.",
       "area": "",
-      "posted_at": "2026-11-18",
+      "posted_at": "2026-11-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "fb2e2b1cc5de3b23"
@@ -15498,7 +15898,7 @@
       "first_seen": "2026-12-04T04:40:50+00:00",
       "last_seen": "2026-12-05T11:17:14+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "fd12b6702d87bdb9"
     },
     {
@@ -15553,10 +15953,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-06T03:31:56+00:00",
+      "last_seen": "2026-12-06T11:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "fde97041d4052acd"
@@ -15638,7 +16038,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "fe78110a002b5de9"
     },
     {
