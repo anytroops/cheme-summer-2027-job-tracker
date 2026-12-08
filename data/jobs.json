@@ -533,10 +533,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-08T05:18:41+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "07ed09c6176a5fff"
@@ -1437,8 +1437,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-07T11:17:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "13e17f3f11f85c14"
     },
     {
@@ -2113,10 +2113,10 @@
       "tier": 3,
       "tier_reason": "Contract manufacturing; industrial engineering internships.",
       "area": "",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-08T05:18:41+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "1f04bdaf79e1618f"
@@ -2677,8 +2677,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-04T11:16:44+00:00",
       "last_seen": "2026-12-07T11:17:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "25ca54390bfc1d7e"
     },
     {
@@ -3080,6 +3080,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "2c664b3391693243"
+    },
+    {
+      "company": "Oshkosh Corporation",
+      "title": "Engineer Intern - Mechanical (Year Round)",
+      "location": "Clearwater, Florida, United States",
+      "apply_url": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52567?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-08T17:03:12+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2c95cf9ca3b33379"
     },
     {
       "company": "GlobalFoundries",
@@ -3578,7 +3598,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-08T05:18:41+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "344bd4c4af0ec97f"
     },
     {
@@ -3682,6 +3702,26 @@
       "job_id": "3611a1919c536f0e"
     },
     {
+      "company": "Base Power",
+      "title": "Supplier Industrialization Engineering Intern",
+      "location": "Austin, TX",
+      "apply_url": "https://zapply.jobs/l/d/ashby-base-power-aaf3b9dc-e691-44db-9281-fd9ddcbd07e9?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-08T17:03:12+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "36b110d7ba8903d6"
+    },
+    {
       "company": "Micron Technology",
       "title": "Intern - Advanced Packaging TD, Package Health",
       "location": "Boise, ID - Main Site",
@@ -3738,7 +3778,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-08T11:17:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "379d520aff08abd5"
     },
     {
@@ -4017,8 +4057,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-07T11:17:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "3be8fc0a2a6260cb"
     },
     {
@@ -4538,7 +4578,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-08T11:17:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "468838e85a065ad3"
     },
     {
@@ -4597,8 +4637,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-07T11:17:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "4863711fdafd1227"
     },
     {
@@ -4657,8 +4697,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-07T11:17:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "497097d654cf84ec"
     },
     {
@@ -4998,7 +5038,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-08T11:17:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4d913e125897093a"
     },
     {
@@ -5297,8 +5337,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "52e68ce5c8772552"
     },
     {
@@ -5993,10 +6033,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "",
-      "posted_at_is_estimated": false,
+      "posted_at": "2026-12-05",
+      "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-08T05:18:41+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "5da0895cfa8069cb"
@@ -6177,8 +6217,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "5ed35f4ee3a24c61"
     },
     {
@@ -6582,6 +6622,26 @@
       "job_id": "66411ea1ab3c25b4"
     },
     {
+      "company": "Intuitive",
+      "title": "Manufacturing Engineering Intern",
+      "location": "Blacksburg, VA",
+      "apply_url": "https://zapply.jobs/l/d/sr-Intuitive-744000166016920?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-08T17:03:12+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "6668272b9e2cc9bb"
+    },
+    {
       "company": "Schreiber Foods",
       "title": "Supply Chain Intern",
       "location": "Green Bay, WI",
@@ -6857,8 +6917,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-07T03:52:23+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "6911a48ed8a79791"
     },
     {
@@ -7020,6 +7080,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "6bc124488a861804"
+    },
+    {
+      "company": "Chemours",
+      "title": "Chemical Engineering Spring- Summer Co-op",
+      "location": "US - NJ - Deepwater",
+      "apply_url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 2,
+      "tier_reason": "Specialty chemicals; Delaware and NJ co-ops.",
+      "area": "nyc",
+      "posted_at": "2026-11-24",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-08T17:03:12+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "6bc4b3300f4242f4"
     },
     {
       "company": "Mondelez",
@@ -7620,6 +7700,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "74fa67ab0ba672b3"
+    },
+    {
+      "company": "Entegris",
+      "title": "Manufacturing Engineering Co-Op",
+      "location": "Hillsboro, OR",
+      "apply_url": "https://zapply.jobs/l/d/workday-entegris-entegriscareers-REQ-14480?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Semiconductor materials; process and chemistry internships.",
+      "area": "",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-08T17:03:12+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "7596dc95c0c21bc5"
     },
     {
       "company": "TTM Technologies",
@@ -8637,8 +8737,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-05T03:52:57+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "84f54b0b105adac8"
     },
     {
@@ -8757,8 +8857,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "87324bb94572e123"
     },
     {
@@ -9382,6 +9482,26 @@
       "job_id": "8e43415f406473be"
     },
     {
+      "company": "Entegris",
+      "title": "Research Associate Co-Op - ICPS",
+      "location": "Aurora, IL",
+      "apply_url": "https://zapply.jobs/l/d/workday-entegris-entegriscareers-REQ-14482?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 2,
+      "tier_reason": "Semiconductor materials; process and chemistry internships.",
+      "area": "chicago",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-08T17:03:12+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "8e8949a3f072e3f9"
+    },
+    {
       "company": "Marmon Holdings",
       "title": "Intern - Manufacturing Engineer",
       "location": "Bellows Falls, VT",
@@ -9477,8 +9597,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-07T15:52:04+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8fc9638d01040e69"
     },
     {
@@ -10473,10 +10593,10 @@
       "tier": 2,
       "tier_reason": "Medtech manufacturing.",
       "area": "",
-      "posted_at": "2026-12-08",
+      "posted_at": "2026-12-07",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-07T03:52:23+00:00",
-      "last_seen": "2026-12-08T05:18:41+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9d1ecd8697b5ec1b"
@@ -10817,8 +10937,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a3ff7ab8f22735ff"
     },
     {
@@ -11002,26 +11122,6 @@
       "job_id": "a75c4311566417d4"
     },
     {
-      "company": "Entegris",
-      "title": "Manufacturing Engineering Co-Op",
-      "location": "Hillsboro, OR",
-      "apply_url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Hillsboro-OR/Manufacturing-Engineering-Co-Op_REQ-14480",
-      "source": "Workday",
-      "source_id": "workday:entegris/EntegrisCareers",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Semiconductor materials; process and chemistry internships.",
-      "area": "",
-      "posted_at": "2026-09-10",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "a7ee0b91eee73f8f"
-    },
-    {
       "company": "Campbell's",
       "title": "Packaging Engineer Co-Op",
       "location": "USA - NJ - Camden",
@@ -11098,7 +11198,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-08T05:18:41+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a85f61c76d3426b6"
     },
     {
@@ -11377,8 +11477,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-07T03:52:23+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "ace1761fc7f744ef"
     },
     {
@@ -11733,10 +11833,10 @@
       "tier": 1,
       "tier_reason": "Highly regarded biotech in Boston.",
       "area": "",
-      "posted_at": "",
-      "posted_at_is_estimated": false,
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T05:18:41+00:00",
-      "last_seen": "2026-12-08T05:18:41+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "afa9f2204bab43cb"
@@ -11777,8 +11877,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-07T03:52:23+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b019e060104de668"
     },
     {
@@ -11817,8 +11917,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-06T11:19:24+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b14fee2c5ab79af9"
     },
     {
@@ -12478,7 +12578,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-08T11:17:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ba31f33d230fe78f"
     },
     {
@@ -12697,8 +12797,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-07T03:52:23+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "bd117f3c4ee0403e"
     },
     {
@@ -13053,10 +13153,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-08",
+      "posted_at": "2026-12-07",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-08T05:18:41+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "c12a5e3ed1733667"
@@ -13137,8 +13237,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-07T03:52:23+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "c1f5d60d41ddf4de"
     },
     {
@@ -13220,26 +13320,6 @@
       "status": "closed",
       "misses": 3,
       "job_id": "c330eb87a26321ae"
-    },
-    {
-      "company": "Entegris",
-      "title": "Research Associate Co-Op - ICPS",
-      "location": "Aurora, IL",
-      "apply_url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Aurora-IL/Research-Associate-Co-Op---ICPS_REQ-14482",
-      "source": "Workday",
-      "source_id": "workday:entegris/EntegrisCareers",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 2,
-      "tier_reason": "Semiconductor materials; process and chemistry internships.",
-      "area": "chicago",
-      "posted_at": "2026-11-09",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "c331f9b008b92aad"
     },
     {
       "company": "TTM Technologies",
@@ -14257,8 +14337,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-07T15:52:04+00:00",
       "last_seen": "2026-12-07T15:52:04+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d06859fc917d7900"
     },
     {
@@ -14417,8 +14497,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-07T03:52:23+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d2deb144cf8926d0"
     },
     {
@@ -15022,6 +15102,26 @@
       "job_id": "de6a11719939921e"
     },
     {
+      "company": "ABB",
+      "title": "Environmental Specialist Intern- Summer 2027",
+      "location": "Pinetops, North Carolina,...",
+      "apply_url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00049918?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "ehs_sustainability",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-08T17:03:12+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "de7b6aec97e89df6"
+    },
+    {
       "company": "Watts Water",
       "title": "Manufacturing Quality Intern, Summer 2027",
       "location": "Fort Myers, FL",
@@ -15040,6 +15140,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "def7326158d7cb88"
+    },
+    {
+      "company": "Baxter",
+      "title": "Intern, Pharma R&D",
+      "location": "Round Lake, Illinois",
+      "apply_url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214460?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 2,
+      "tier_reason": "Medtech headquartered in Deerfield IL (Chicago area).",
+      "area": "chicago",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-08T17:03:12+00:00",
+      "last_seen": "2026-12-08T17:03:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "df6215b522467a3b"
     },
     {
       "company": "Skyworks Solutions",
@@ -15080,26 +15200,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "e034e4247df4ac20"
-    },
-    {
-      "company": "Chemours",
-      "title": "Chemical Engineering Spring- Summer Co-op",
-      "location": "US - NJ - Deepwater",
-      "apply_url": "https://chemours.wd103.myworkdayjobs.com/en-US/Chemours/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223",
-      "source": "Workday",
-      "source_id": "workday:chemours/Chemours",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 2,
-      "tier_reason": "Specialty chemicals; Delaware and NJ co-ops.",
-      "area": "nyc",
-      "posted_at": "2026-11-23",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-08T11:17:58+00:00",
-      "last_seen": "2026-12-08T11:17:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "e07163a7b765bef7"
     },
     {
       "company": "GlobalFoundries",
@@ -15378,7 +15478,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-08T11:17:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e5340d6c8ba6e3e1"
     },
     {
@@ -15418,7 +15518,7 @@
       "first_seen": "2026-12-07T15:52:04+00:00",
       "last_seen": "2026-12-08T05:18:41+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e55b94d1eebbd854"
     },
     {
@@ -16197,8 +16297,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "f1f475eeafec4a99"
     },
     {
