@@ -1,5 +1,5 @@
 {
-  "last_material_update": "2026-12-08T17:03:12+00:00",
+  "last_material_update": "2026-12-09T02:55:35+00:00",
   "source_errors": [
     "workday:3m/Search: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:abbott/abbottcareers: HTTPError: HTTP Error 429: Too Many Requests",
