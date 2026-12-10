@@ -93,10 +93,10 @@
       "tier": 2,
       "tier_reason": "Medtech manufacturing.",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-10T07:07:20+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "00cfbef077c2e7b7"
@@ -613,10 +613,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-04",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "07ed09c6176a5fff"
@@ -1102,26 +1102,6 @@
       "job_id": "0e1ceb1f4165480e"
     },
     {
-      "company": "TTM Technologies",
-      "title": "Summer Chemical Engineering Internship",
-      "location": "Logan, UT",
-      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Logan-UT/Summer-Chemical-Engineering-Internship_R18652",
-      "source": "Workday",
-      "source_id": "workday:ttmtech/jobs",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 3,
-      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
-      "area": "",
-      "posted_at": "2026-10-21",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "0eb63af330e78941"
-    },
-    {
       "company": "Entegris",
       "title": "Procurement Solutions – Process Development Co-Op",
       "location": "Round Rock, TX",
@@ -1558,7 +1538,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "1354623a5fed1949"
     },
     {
@@ -2398,7 +2378,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-10T07:07:20+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "203bfac7971aaf1e"
     },
     {
@@ -2498,7 +2478,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-07T11:17:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "21d5ff65f29fc626"
     },
     {
@@ -2553,12 +2533,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-09T02:55:35+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "224ef24177ab0895"
     },
     {
@@ -2593,10 +2573,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2297714917b49ff6"
@@ -2633,10 +2613,10 @@
       "tier": 2,
       "tier_reason": "Medtech manufacturing.",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "237c4eb719ebaf26"
@@ -2858,7 +2838,7 @@
       "first_seen": "2026-12-09T17:08:48+00:00",
       "last_seen": "2026-12-09T17:08:48+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "258e0f062c6ff3e8"
     },
     {
@@ -2900,6 +2880,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "25ca54390bfc1d7e"
+    },
+    {
+      "company": "TTM Technologies",
+      "title": "Maintenance Intern",
+      "location": "Chippewa Falls, WI",
+      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Chippewa-Falls-WI/Maintenance-Intern_R15345",
+      "source": "Workday",
+      "source_id": "workday:ttmtech/jobs",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 3,
+      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
+      "area": "",
+      "posted_at": "2026-11-10",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-10T11:21:37+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2710eb8aed2104bf"
     },
     {
       "company": "Ingredion",
@@ -3038,7 +3038,7 @@
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-01T05:44:25+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "290bb1f04c2a131b"
     },
     {
@@ -3358,7 +3358,7 @@
       "first_seen": "2026-12-08T17:03:12+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "2c95cf9ca3b33379"
     },
     {
@@ -3753,10 +3753,10 @@
       "tier": 2,
       "tier_reason": "Energy manufacturing; Schenectady NY internships.",
       "area": "",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T05:18:41+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "32597a63beac0371"
@@ -3813,10 +3813,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-10T07:07:20+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "32f086974e8ef058"
@@ -3938,7 +3938,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3424fd4d8b8b66f2"
     },
     {
@@ -3998,7 +3998,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "34dc0d100949c090"
     },
     {
@@ -4202,6 +4202,26 @@
       "job_id": "38a826be06be0310"
     },
     {
+      "company": "TTM Technologies",
+      "title": "Engineering Co-op, Advanced Manufacturing Group",
+      "location": "Stafford Springs, CT",
+      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Stafford-Springs-CT/Engineering-Co-op--Advanced-Manufacturing-Group_R18243",
+      "source": "Workday",
+      "source_id": "workday:ttmtech/jobs",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 3,
+      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
+      "area": "",
+      "posted_at": "2026-11-10",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-10T11:21:37+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "38c6643880295a9c"
+    },
+    {
       "company": "Smiths Group",
       "title": "Customer Reliability Engineer Intern (PT)",
       "location": "Baton Rouge, LA",
@@ -4402,26 +4422,6 @@
       "job_id": "3bbbe35974854125"
     },
     {
-      "company": "ASML",
-      "title": "Internship - Mechatronics Engineer",
-      "location": "Wilton, CT, USA",
-      "apply_url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00356845?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 1,
-      "tier_reason": "Lithography leader with process and engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-04",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-07T11:17:58+00:00",
-      "status": "closed",
-      "misses": 3,
-      "job_id": "3be8fc0a2a6260cb"
-    },
-    {
       "company": "Hitachi",
       "title": "Supply Chain & Logistics Internship",
       "location": "Holland, Michigan, United States",
@@ -4437,8 +4437,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "3bef408743bdf12f"
     },
     {
@@ -4742,6 +4742,26 @@
       "job_id": "4330d05626a28cba"
     },
     {
+      "company": "ASML",
+      "title": "Internship - Mechatronics Engineer",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360554?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-09",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-10T11:21:37+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "437d64c27dde729d"
+    },
+    {
       "company": "RTX",
       "title": "Engineering Intern",
       "location": "East Hartford, CT",
@@ -4933,10 +4953,10 @@
       "tier": 2,
       "tier_reason": "Automotive manufacturing and battery engineering.",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "45f492108ca350d2"
@@ -5953,10 +5973,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "nyc",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "56289e62a998ce5c"
@@ -6138,7 +6158,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "59b0fe7498b1c425"
     },
     {
@@ -6773,10 +6793,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "606af6993bbf476a"
@@ -7022,26 +7042,6 @@
       "job_id": "62c25aac3d856596"
     },
     {
-      "company": "TTM Technologies",
-      "title": "Supply Chain Intern - Summer 2027",
-      "location": "Syracuse, NY",
-      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Supply-Chain-Intern---Summer-2027_R18107",
-      "source": "Workday",
-      "source_id": "workday:ttmtech/jobs",
-      "source_url": "",
-      "role": "supply_chain",
-      "tier": 3,
-      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
-      "area": "",
-      "posted_at": "2026-10-06",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "6371d10200dbf7a8"
-    },
-    {
       "company": "Solar Turbines",
       "title": "Internship – Power Generation Project Applications Engineer (PAE) Coordinator",
       "location": "San Diego, California",
@@ -7218,7 +7218,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "66899f413de16d74"
     },
     {
@@ -7558,7 +7558,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "69c0bb3f4ec9d3e3"
     },
     {
@@ -7978,7 +7978,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-10T07:07:20+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "6f6ee595071f59d2"
     },
     {
@@ -8058,7 +8058,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T17:08:48+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "718bd5e2d6014bfc"
     },
     {
@@ -8198,7 +8198,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-09T17:08:48+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "73d8fd7d148d75b7"
     },
     {
@@ -8602,26 +8602,6 @@
       "job_id": "782309dcb9d4bf11"
     },
     {
-      "company": "TTM Technologies",
-      "title": "Process Engineering Intern (Assembly) - Summer 2027",
-      "location": "Denver, CO",
-      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Denver-CO/Process-Engineering-Intern--Assembly----Summer-2027_R19396",
-      "source": "Workday",
-      "source_id": "workday:ttmtech/jobs",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 3,
-      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
-      "area": "",
-      "posted_at": "2026-12-01",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "789de970e8b65394"
-    },
-    {
       "company": "Vertiv",
       "title": "Engineering Intern - DC Power Systems (Summer 2027)",
       "location": "Lorain, OH, United States",
@@ -8757,8 +8737,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "798f377a334acd3a"
     },
     {
@@ -9553,10 +9533,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; New Brunswick and Princeton NJ sites.",
       "area": "nyc",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-10T07:07:20+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "86ab71729e8bb4f7"
@@ -9693,10 +9673,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "879ff7b0b1996fc9"
@@ -9818,7 +9798,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "89a3f88a26f5f3fc"
     },
     {
@@ -10277,8 +10257,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8e0bfbdbc174b973"
     },
     {
@@ -10337,8 +10317,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T17:03:12+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8e8949a3f072e3f9"
     },
     {
@@ -10602,6 +10582,26 @@
       "job_id": "91d7d281330ae054"
     },
     {
+      "company": "TTM Technologies",
+      "title": "Supply Chain Intern - Summer 2027",
+      "location": "Syracuse, NY",
+      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Syracuse-NY/Supply-Chain-Intern---Summer-2027_R18107",
+      "source": "Workday",
+      "source_id": "workday:ttmtech/jobs",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 3,
+      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
+      "area": "",
+      "posted_at": "2026-11-10",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-10T11:21:37+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "920edbc53ed79482"
+    },
+    {
       "company": "Magna",
       "title": "Supply Chain Intern",
       "location": "Northwood, OH",
@@ -10720,6 +10720,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "93423d3b5731bfcb"
+    },
+    {
+      "company": "TTM Technologies",
+      "title": "Process Engineering Intern (Assembly) - Summer 2027",
+      "location": "Denver, CO",
+      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Denver-CO/Process-Engineering-Intern--Assembly----Summer-2027_R19396",
+      "source": "Workday",
+      "source_id": "workday:ttmtech/jobs",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 3,
+      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
+      "area": "",
+      "posted_at": "2026-12-01",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-10T11:21:37+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "935859b61ac24b0c"
     },
     {
       "company": "ASML",
@@ -11222,26 +11242,6 @@
       "job_id": "99bf0d5b1b5509c8"
     },
     {
-      "company": "TTM Technologies",
-      "title": "Maintenance Intern",
-      "location": "Chippewa Falls, WI",
-      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Chippewa-Falls-WI/Maintenance-Intern_R15345",
-      "source": "Workday",
-      "source_id": "workday:ttmtech/jobs",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 3,
-      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
-      "area": "",
-      "posted_at": "2026-05-15",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "9ab5ab635fd4f98e"
-    },
-    {
       "company": "Vishay Intertechnology",
       "title": "R&D Engineer Intern",
       "location": "Columbus, NE",
@@ -11498,7 +11498,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-09T17:08:48+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "9d0ba4578ae5f30a"
     },
     {
@@ -11573,12 +11573,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-02",
+      "posted_at": "2026-12-03",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
-      "last_seen": "2026-12-09T02:55:35+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "9df4d6f122845d6c"
     },
     {
@@ -11597,8 +11597,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "9e2fdfde8d884dd0"
     },
     {
@@ -12258,7 +12258,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a9387a08cd5bb750"
     },
     {
@@ -12318,7 +12318,7 @@
       "first_seen": "2026-12-07T11:17:58+00:00",
       "last_seen": "2026-12-07T11:17:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a9e96c4965cb68df"
     },
     {
@@ -12353,10 +12353,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-09",
+      "posted_at": "2026-12-08",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T02:55:35+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "aa87d2c29838a4c2"
@@ -13138,7 +13138,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b3990ea19666ec1c"
     },
     {
@@ -13160,26 +13160,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "b416b82fd32d0ddc"
-    },
-    {
-      "company": "TTM Technologies",
-      "title": "Summer 2027 Engineering Intern",
-      "location": "San Diego, CA",
-      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/San-Diego-CA/Summer-2027-Engineering-Intern_R18261",
-      "source": "Workday",
-      "source_id": "workday:ttmtech/jobs",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 3,
-      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
-      "area": "",
-      "posted_at": "2026-10-07",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "b4238585cd9738d7"
     },
     {
       "company": "Eversource Energy",
@@ -13377,8 +13357,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b7a5d8e66142e027"
     },
     {
@@ -13737,8 +13717,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "bbc991ff2c65016a"
     },
     {
@@ -13840,6 +13820,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "bdc24ea91577bf38"
+    },
+    {
+      "company": "TTM Technologies",
+      "title": "Salem Engineering Internship Summer 2027",
+      "location": "Salem, NH",
+      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Salem-NH/Salem-Engineering-Internship-Summer-2027_R17571",
+      "source": "Workday",
+      "source_id": "workday:ttmtech/jobs",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 3,
+      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
+      "area": "",
+      "posted_at": "2026-11-10",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-10T11:21:37+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "bdcf422f12c09b0c"
     },
     {
       "company": "Marvell Technology",
@@ -14340,26 +14340,6 @@
       "status": "closed",
       "misses": 3,
       "job_id": "c330eb87a26321ae"
-    },
-    {
-      "company": "TTM Technologies",
-      "title": "Salem Engineering Internship Summer 2027",
-      "location": "Salem, NH",
-      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Salem-NH/Salem-Engineering-Internship-Summer-2027_R17571",
-      "source": "Workday",
-      "source_id": "workday:ttmtech/jobs",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 3,
-      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
-      "area": "",
-      "posted_at": "2026-09-15",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "c3795e7b16595c78"
     },
     {
       "company": "Enovation Controls",
@@ -14918,7 +14898,7 @@
       "first_seen": "2026-12-09T17:08:48+00:00",
       "last_seen": "2026-12-09T17:08:48+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "cb97bb435b21d92f"
     },
     {
@@ -14978,7 +14958,7 @@
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-01T05:44:25+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "cc174092deb42010"
     },
     {
@@ -15862,6 +15842,26 @@
       "job_id": "d8dce14fb96cae3f"
     },
     {
+      "company": "TTM Technologies",
+      "title": "Summer Chemical Engineering Internship",
+      "location": "Logan, UT",
+      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Logan-UT/Summer-Chemical-Engineering-Internship_R18652",
+      "source": "Workday",
+      "source_id": "workday:ttmtech/jobs",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 3,
+      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
+      "area": "",
+      "posted_at": "2026-11-10",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-10T11:21:37+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "d8ff5ddf06e5e4ed"
+    },
+    {
       "company": "Moderna",
       "title": "Co-Op, Facilities, Plant & Project Engineering",
       "location": "Norwood, Massachusetts, Drug...",
@@ -15877,8 +15877,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d90902ecfe93c787"
     },
     {
@@ -15973,10 +15973,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "db1a563ba826b5d4"
@@ -16058,7 +16058,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-09T17:08:48+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "db8edf777be03a8c"
     },
     {
@@ -16177,8 +16177,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T17:03:12+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "de7b6aec97e89df6"
     },
     {
@@ -16338,7 +16338,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e1a893b0e211aa1d"
     },
     {
@@ -17338,7 +17338,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "f1106bf79622beaa"
     },
     {
@@ -17513,10 +17513,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f3ca51d77bb7ca05"
@@ -17693,10 +17693,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-10T07:07:20+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f9e6ee1be1e420a8"
@@ -18140,6 +18140,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "febbaf410e4afa25"
+    },
+    {
+      "company": "TTM Technologies",
+      "title": "Summer 2027 Engineering Intern",
+      "location": "San Diego, CA",
+      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/San-Diego-CA/Summer-2027-Engineering-Intern_R18261",
+      "source": "Workday",
+      "source_id": "workday:ttmtech/jobs",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 3,
+      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
+      "area": "",
+      "posted_at": "2026-11-10",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-10T11:21:37+00:00",
+      "last_seen": "2026-12-10T11:21:37+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "ff789b2be6cf4ff3"
     },
     {
       "company": "ASML",
