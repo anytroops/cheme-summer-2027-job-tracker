@@ -2,26 +2,6 @@
   "schema_version": 1,
   "jobs": [
     {
-      "company": "Skyworks Solutions",
-      "title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
-      "location": "Newbury Park, CA, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Newbury-Park-Product-Engineering-SummerFall-Co-Op-%28Jun-Dec-2027%29-CA-91320/1456457100",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-12-07",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-11T11:15:51+00:00",
-      "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "0018c79305d34840"
-    },
-    {
       "company": "Arc",
       "title": "Manufacturing Engineering Intern",
       "location": "Torrance, CA",
@@ -177,8 +157,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-11T11:15:51+00:00",
       "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "01f90b215ec98848"
     },
     {
@@ -433,12 +413,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-11T11:15:51+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "0589e0d8f6a646cd"
     },
     {
@@ -1343,6 +1323,26 @@
     },
     {
       "company": "Skyworks Solutions",
+      "title": "Device and Process Development Intern",
+      "location": "Richardson, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Device-and-Process-Development-Intern-TX-75080/1444550000",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-26",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-13T01:27:25+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "1098d8111958a386"
+    },
+    {
+      "company": "Skyworks Solutions",
       "title": "SAW R&D Intern",
       "location": "Apopka, United States",
       "apply_url": "https://careers.skyworksinc.com/job/Apopka-SAW-R&D-Intern-FL-32703/1444203700",
@@ -1853,10 +1853,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-11T11:15:51+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "16ad491fdf2163fa"
@@ -2177,8 +2177,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
       "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "1c1d186ddcfa71e2"
     },
     {
@@ -2663,7 +2663,7 @@
     },
     {
       "company": "Stanley Black & Decker",
-      "title": "Engineering Intern, CAE and Materials – Summer 2027",
+      "title": "Engineering Intern, Materials – Summer 2027",
       "location": "Towson, MD, United States",
       "apply_url": "https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052586?s=gh-internships-2027",
       "source": "Internships list (zapplyjobs)",
@@ -2673,12 +2673,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-03",
+      "posted_at": "2026-12-13",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-10T11:21:37+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "2297714917b49ff6"
     },
     {
@@ -2953,10 +2953,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-11T11:15:51+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "255518479f81e382"
@@ -3018,7 +3018,7 @@
       "first_seen": "2026-12-04T11:16:44+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "25ca54390bfc1d7e"
     },
     {
@@ -3222,6 +3222,26 @@
       "job_id": "29538b1ed4b82075"
     },
     {
+      "company": "Tactile Medical",
+      "title": "Supply Chain Intern",
+      "location": "New Brighton, Minnesota",
+      "apply_url": "https://zapply.jobs/l/d/greenhouse-tactilemedical-4523825009?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-06",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-13T01:27:25+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "29af8b7ef40d08b4"
+    },
+    {
       "company": "Hewlett Packard",
       "title": "Quality Engineer Intern",
       "location": "Spring, TX",
@@ -3360,26 +3380,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "2b89c3300e3c403e"
-    },
-    {
-      "company": "Bloom Energy",
-      "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp",
-      "location": "Fremont, California",
-      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25382",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Fuel cells; materials and process roles.",
-      "area": "",
-      "posted_at": "2026-11-25",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-09T11:17:01+00:00",
-      "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "2bb9a87a1a3d1cbb"
     },
     {
       "company": "Entegris",
@@ -3597,8 +3597,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-06T13:51:08+00:00",
       "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "2e605ed6bb05642b"
     },
     {
@@ -3893,10 +3893,10 @@
       "tier": 2,
       "tier_reason": "Energy manufacturing; Schenectady NY internships.",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T05:18:41+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "32597a63beac0371"
@@ -4180,6 +4180,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "356acfe6b9a2e64f"
+    },
+    {
+      "company": "Skyworks Solutions",
+      "title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
+      "location": "Newbury Park, CA, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Newbury-Park-Product-Engineering-SummerFall-Co-Op-%28Jun-Dec-2027%29-CA-91320/1444693900",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-26",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-13T01:27:25+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "35f863eeb1e400e7"
     },
     {
       "company": "Texas Instruments",
@@ -4917,8 +4937,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "42e75dc2d8b55a6c"
     },
     {
@@ -5562,6 +5582,26 @@
       "job_id": "4b7af0c53316428e"
     },
     {
+      "company": "Bloom Energy",
+      "title": "Manufacturing Engineering Intern",
+      "location": "Newark, Delaware",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Fuel cells; materials and process roles.",
+      "area": "",
+      "posted_at": "2026-12-03",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-13T01:27:25+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "4b8749e28ade788c"
+    },
+    {
       "company": "OATEY",
       "title": "Engineering Intern, Manufacturing & Automation",
       "location": "Shakopee, MN (Manufacturing)",
@@ -5633,10 +5673,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "4cac02ead0117e8a"
@@ -5938,7 +5978,7 @@
       "first_seen": "2026-12-11T00:30:33+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "511844f08ea3b1d3"
     },
     {
@@ -6377,8 +6417,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
       "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "58a0ab56ad0c94a4"
     },
     {
@@ -6817,8 +6857,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "5da0895cfa8069cb"
     },
     {
@@ -7133,10 +7173,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "60db9c10f5a3ce48"
@@ -7217,8 +7257,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "61c765e9a0ab352b"
     },
     {
@@ -7637,8 +7677,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-05T03:52:57+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "67a887c1de22cd65"
     },
     {
@@ -7897,8 +7937,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
       "last_seen": "2026-12-11T16:41:54+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "69bfd8f830469a8b"
     },
     {
@@ -8358,7 +8398,7 @@
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "6f6ee595071f59d2"
     },
     {
@@ -8373,10 +8413,10 @@
       "tier": 2,
       "tier_reason": "Medtech headquartered in Deerfield IL (Chicago area).",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "6f6fc5c3640b13ec"
@@ -8853,10 +8893,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "766dc17c46b6349b"
@@ -9297,8 +9337,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-01T05:44:25+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "7afbac42b4bf0f5d"
     },
     {
@@ -9380,26 +9420,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "7cda74de6fbb55f3"
-    },
-    {
-      "company": "Bloom Energy",
-      "title": "Manufacturing Engineering Intern",
-      "location": "Newark, Delaware",
-      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Fuel cells; materials and process roles.",
-      "area": "",
-      "posted_at": "2026-12-04",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-09T11:17:01+00:00",
-      "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "7dfea4309c60c51f"
     },
     {
       "company": "TTM Technologies",
@@ -10093,10 +10113,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-09",
+      "posted_at": "2026-12-10",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "879ff7b0b1996fc9"
@@ -10973,10 +10993,10 @@
       "tier": 2,
       "tier_reason": "Well-paid manufacturing & engineering associate internships.",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "907b48b166b36031"
@@ -11402,26 +11422,6 @@
       "job_id": "95375a445bbe9f17"
     },
     {
-      "company": "Skyworks Solutions",
-      "title": "Characterization Engineering Intern",
-      "location": "Greensboro, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444327600",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-25",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-11T11:15:51+00:00",
-      "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "954b13140f8a7f4b"
-    },
-    {
       "company": "FOX",
       "title": "Manufacturing Engineering Intern",
       "location": "US, MI, Coldwater",
@@ -11553,10 +11553,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "96f8df5c90d121a9"
@@ -12296,9 +12296,9 @@
       "posted_at": "2026-12-01",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-09T02:55:35+00:00",
-      "last_seen": "2026-12-09T02:55:35+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "a0d77107f04ce773"
     },
     {
@@ -12317,8 +12317,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a107454f6b68b2f1"
     },
     {
@@ -12657,8 +12657,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a7ee0b91eee73f8f"
     },
     {
@@ -12997,8 +12997,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-08T05:18:41+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "ac5711de76c05cdf"
     },
     {
@@ -13056,9 +13056,9 @@
       "posted_at": "2026-12-02",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-06T11:19:24+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "acd602b6a75cf90a"
     },
     {
@@ -13293,10 +13293,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
-      "last_seen": "2026-12-07T03:52:23+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ae536611ec543548"
@@ -14033,10 +14033,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b81a567a4cec541c"
@@ -14053,10 +14053,10 @@
       "tier": 2,
       "tier_reason": "Semiconductor process control.",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T22:07:31+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b83667d05768cb51"
@@ -14117,8 +14117,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b8a6ac3da76294fb"
     },
     {
@@ -14436,9 +14436,9 @@
       "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "bcc67490ab81e454"
     },
     {
@@ -14500,6 +14500,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "bd117f3c4ee0403e"
+    },
+    {
+      "company": "Skyworks Solutions",
+      "title": "Process Engineering Intern",
+      "location": "Richardson, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1443841500",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-24",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-13T01:27:25+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "bdaa148884a32fab"
     },
     {
       "company": "GlobalFoundries",
@@ -15073,10 +15093,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-05",
+      "posted_at": "2026-12-06",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T04:40:50+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "c3ce1f09543313a4"
@@ -15562,6 +15582,26 @@
       "job_id": "ca794aa1d2e513af"
     },
     {
+      "company": "Bloom Energy",
+      "title": "Manufacturing Engineer Interns – Tool Installation & Equipment Ramp",
+      "location": "Fremont, California",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/Manufacturing-Engineer-Interns---Tool-Installation---Equipment-Ramp_JR-25379",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Fuel cells; materials and process roles.",
+      "area": "",
+      "posted_at": "2026-11-24",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-13T01:27:25+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "ca833b3196c1c589"
+    },
+    {
       "company": "RTX",
       "title": "Manufacturing Execution System (MES) Co-Op (Spring/Summer 2027)",
       "location": "US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd…",
@@ -15717,8 +15757,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
       "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "cc525bfdcfe441d1"
     },
     {
@@ -16337,8 +16377,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T11:15:51+00:00",
       "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d37a6644fee7f49f"
     },
     {
@@ -17042,6 +17082,26 @@
       "job_id": "df6215b522467a3b"
     },
     {
+      "company": "Skyworks Solutions",
+      "title": "Characterization Engineering Intern",
+      "location": "Greensboro, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444641100",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-26",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-13T01:27:25+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "dfa4d10ecd58a7b0"
+    },
+    {
       "company": "Crane Co.",
       "title": "Manufacturing Engineer Intern",
       "location": "West Caldwell, New Jersey",
@@ -17056,9 +17116,9 @@
       "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "dfe6051e945d7a05"
     },
     {
@@ -17113,10 +17173,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e095149a6b097e6b"
@@ -17473,10 +17533,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e673b8b283ed2a37"
@@ -17700,26 +17760,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "e881aa33ed539c2c"
-    },
-    {
-      "company": "Skyworks Solutions",
-      "title": "Process Engineering Intern",
-      "location": "Richardson, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1450515300",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-13",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "e891b88a72c2ffdb"
     },
     {
       "company": "Sherwin-Williams",
@@ -18262,26 +18302,6 @@
       "job_id": "f18ad83f53fae977"
     },
     {
-      "company": "Skyworks Solutions",
-      "title": "Device and Process Development Intern",
-      "location": "Richardson, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Device-and-Process-Development-Intern-TX-75080/1445097000",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-27",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-11T00:30:33+00:00",
-      "last_seen": "2026-12-11T00:30:33+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "f1c8b187dda0908a"
-    },
-    {
       "company": "Bloom Energy",
       "title": "Manufacturing Product Engineering Intern",
       "location": "Newark, Delaware",
@@ -18418,7 +18438,7 @@
       "first_seen": "2026-12-09T17:08:48+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f3ca51d77bb7ca05"
     },
     {
@@ -18673,10 +18693,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "fac730f7ca9392e9"
@@ -19053,10 +19073,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T11:17:43+00:00",
+      "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "fe7afccc9e23aca0"
