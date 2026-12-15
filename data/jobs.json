@@ -158,7 +158,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "01e1b541c81238ea"
     },
     {
@@ -473,10 +473,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0601634737fbf3a9"
@@ -642,26 +642,6 @@
       "job_id": "07ecbdb555c52108"
     },
     {
-      "company": "Oshkosh Corporation",
-      "title": "Advanced Manufacturing Intern",
-      "location": "McConnellsburg, Pennsylvania,...",
-      "apply_url": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49611?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 0,
-      "tier_reason": "",
-      "area": "",
-      "posted_at": "2026-12-04",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-11T11:15:51+00:00",
-      "status": "closed",
-      "misses": 3,
-      "job_id": "07ed09c6176a5fff"
-    },
-    {
       "company": "Mayo Clinic",
       "title": "Undergraduate Engineering Intern - Additive Manufacturing",
       "location": "Rochester, MN, United States",
@@ -698,7 +678,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "0836d1ea9aff4111"
     },
     {
@@ -722,6 +702,26 @@
       "job_id": "0852dfe3d06b9788"
     },
     {
+      "company": "Micron Technology",
+      "title": "Intern - HIG PSE Component Validation",
+      "location": "Boise, ID - Main Site",
+      "apply_url": "https://zapply.jobs/l/d/workday-micron-external-JR119814?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "quality",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "08571caed8f4b027"
+    },
+    {
       "company": "Planet",
       "title": "Intern, Space Operations - Collection Planning",
       "location": "San Francisco, CA",
@@ -737,8 +737,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "08d87e0ce9611f6b"
     },
     {
@@ -920,6 +920,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "0a7671ef491ec2de"
+    },
+    {
+      "company": "Thermo Fisher Scientific",
+      "title": "Manufacturing Engineering Co-op",
+      "location": "Marietta, Ohio, USA",
+      "apply_url": "https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01366628?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "0b0ac830d9ab5608"
     },
     {
       "company": "Analog Devices",
@@ -1133,12 +1153,12 @@
       "tier": 1,
       "tier_reason": "Future Talent Program; Rahway NJ chemical engineering R&D and manufacturing roles.",
       "area": "",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T05:18:41+00:00",
-      "last_seen": "2026-12-08T11:17:58+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "0e11bb8e4edd52b0"
     },
     {
@@ -1153,10 +1173,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "nyc",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0e1b571b7a66cc24"
@@ -1462,6 +1482,26 @@
       "job_id": "125f54b55ea32a9a"
     },
     {
+      "company": "Genentech",
+      "title": "2027 Summer Intern (Synthetic Molecule Process Chemistry)",
+      "location": "South San Francisco",
+      "apply_url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130991?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Top biotech; process development and manufacturing internships.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "12739f84ee9a2e03"
+    },
+    {
       "company": "Honeywell",
       "title": "Intern Strategic Sourcing Specialist",
       "location": "Charlotte, NC, United States",
@@ -1533,10 +1573,10 @@
       "tier": 2,
       "tier_reason": "HQ in North Chicago IL; large intern program.",
       "area": "chicago",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-14T05:55:59+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "12eccfca5e10eab0"
@@ -1922,6 +1962,46 @@
       "job_id": "172a27cc5a30c39b"
     },
     {
+      "company": "Boston Scientific",
+      "title": "Supplier Engineering Internship",
+      "location": "United States US-MN-Arden Hills",
+      "apply_url": "https://zapply.jobs/l/d/eightfold-bostonscientific-563602813620654?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "172e633bf9d00fef"
+    },
+    {
+      "company": "Baxter",
+      "title": "Intern, R&D",
+      "location": "Round Lake, Illinois",
+      "apply_url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-215117?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 2,
+      "tier_reason": "Medtech headquartered in Deerfield IL (Chicago area).",
+      "area": "chicago",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "1741a61a09983313"
+    },
+    {
       "company": "Marvell",
       "title": "Reliability Intern, BS - Summer 2027",
       "location": "Santa Clara, CA",
@@ -1978,7 +2058,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "17ddfd41bf755517"
     },
     {
@@ -2122,6 +2202,26 @@
       "job_id": "194031686a9d9a4c"
     },
     {
+      "company": "Merck",
+      "title": "2027 Future Talent Program - Value and Implementation Outcomes Research Oncology - Co-op",
+      "location": "New Jersey Rahway",
+      "apply_url": "https://zapply.jobs/l/d/workday-msd-searchjobs-R426937?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Future Talent Program; Rahway NJ chemical engineering R&D and manufacturing roles.",
+      "area": "nyc",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "197813102a3957a8"
+    },
+    {
       "company": "Analog Devices",
       "title": "Design Evaluation Engineer Intern - Summer 2027",
       "location": "Wilmington, MA",
@@ -2200,6 +2300,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "1bf76e806fb156a4"
+    },
+    {
+      "company": "WSP",
+      "title": "Environmental Intern",
+      "location": "Cary, NC, United States",
+      "apply_url": "https://zapply.jobs/l/d/oracle-wsp-TRCR_2026-25193?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "ehs_sustainability",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "1c16c9883174f178"
     },
     {
       "company": "Hitachi",
@@ -2338,7 +2458,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "1d61eef123ee90f7"
     },
     {
@@ -2613,10 +2733,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "206d5b7dfe9163b9"
@@ -2658,7 +2778,7 @@
       "first_seen": "2026-12-14T05:55:59+00:00",
       "last_seen": "2026-12-14T05:55:59+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "20a1d2220caeea8d"
     },
     {
@@ -2718,7 +2838,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-11T00:30:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "21d5ff65f29fc626"
     },
     {
@@ -2820,6 +2940,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "2297714917b49ff6"
+    },
+    {
+      "company": "NREL",
+      "title": "Post-Undergraduate Intern (Year-Round) Chemist",
+      "location": "Golden, CO",
+      "apply_url": "https://zapply.jobs/l/d/workday-nrel-nlr-R14699?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "232a4d57dcae158c"
     },
     {
       "company": "Varda Space",
@@ -3882,6 +4022,26 @@
       "job_id": "2faf79bce28ab628"
     },
     {
+      "company": "Daimler Truck",
+      "title": "Aftermarket Procurement Intern",
+      "location": "Portland, OR US",
+      "apply_url": "https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21103?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 2,
+      "tier_reason": "Truck manufacturing.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2feba346bec4d966"
+    },
+    {
       "company": "Medtronic",
       "title": "Associate Clinical Experience (ACE) Intern – Summer 2027",
       "location": "50 locationsState of Minnesota; State of Washington; State of South Dakota; State of Oklahoma; State of Utah; State of Rhode Island; State of Ohio; State of Massachusetts; State of Connecticut; State of Pennsylvania; State of Oregon; State of North Carolina; State of New Hampshire; State of Montana; State of Hawaii; State of Georgia; State of Colorado; State of North Dakota; State of New Mexico; State of Nebraska; State of Maryland; State of Kentucky; State of Kansas; State of Iowa; State of Indiana; State of Florida; State of California; State of Wyoming; State of Virginia; State of Tennessee; State of New York; State of Mississippi; State of Louisiana; State of Arkansas; State of South Carolina; State of New Jersey; State of Missouri; State of Idaho; State of Delaware; State of Arizona; State of Wisconsin; State of West Virginia; State of Vermont; State of Texas; State of Nevada; State of Michigan; State of Maine; State of Illinois; State of Alaska; State of Alabama",
@@ -4042,6 +4202,26 @@
       "job_id": "323e0a913ea4d5b7"
     },
     {
+      "company": "Genentech",
+      "title": "2027 Summer Intern - Biological Chemistry",
+      "location": "South San Francisco",
+      "apply_url": "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131702?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Top biotech; process development and manufacturing internships.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "324421e1b2b6fc59"
+    },
+    {
       "company": "GE Vernova",
       "title": "Americas Aero Services Operations Intern",
       "location": "Houston",
@@ -4118,7 +4298,7 @@
       "first_seen": "2026-12-10T07:07:20+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "32f086974e8ef058"
     },
     {
@@ -4133,10 +4313,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-10T07:07:20+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "330f275c9bf16d92"
@@ -4358,7 +4538,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "35bc6724c6eecfc9"
     },
     {
@@ -4433,10 +4613,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-12",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "36b8cbf2ef9fe605"
@@ -4773,10 +4953,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3afe7815740d82e3"
@@ -5082,6 +5262,26 @@
       "job_id": "4210b4f0cdef2577"
     },
     {
+      "company": "TransUnion",
+      "title": "Business Operations Internship - Summer 2027",
+      "location": "Chicago, Illinois",
+      "apply_url": "https://zapply.jobs/l/d/workday-transunion-transunion-19043782?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "chicago",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "4217b9072552b920"
+    },
+    {
       "company": "Atoms",
       "title": "Operations Intern",
       "location": "San Francisco, CA",
@@ -5093,10 +5293,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-12",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "421d2a5b357c2774"
@@ -5293,10 +5493,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-09",
+      "posted_at": "2026-12-08",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T02:55:35+00:00",
-      "last_seen": "2026-12-09T02:55:35+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "44b181d17d0d493e"
@@ -5537,8 +5737,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-10T07:07:20+00:00",
       "last_seen": "2026-12-10T07:07:20+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "48d9a3ca0512a404"
     },
     {
@@ -5578,7 +5778,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "492b9affc5f2f077"
     },
     {
@@ -5658,7 +5858,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4a26a102892cac1e"
     },
     {
@@ -5858,7 +6058,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-01T05:58:54+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "4c5c447a079efeac"
     },
     {
@@ -5897,8 +6097,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "4cac02ead0117e8a"
     },
     {
@@ -6037,8 +6237,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-01T05:58:54+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "4e85ff90e84b66e4"
     },
     {
@@ -6517,8 +6717,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-14T05:55:59+00:00",
       "last_seen": "2026-12-14T05:55:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "551fafbe79900732"
     },
     {
@@ -6557,8 +6757,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "55f84e133bdd07f6"
     },
     {
@@ -6978,7 +7178,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "5aa38a08e41b15d8"
     },
     {
@@ -7297,8 +7497,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "5e666b6e2b7cc1be"
     },
     {
@@ -7400,6 +7600,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "5f13fae338d76f7f"
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Reference Standard and Critical Reagents Scientist Co-Op",
+      "location": "New Brunswick - NJ - US",
+      "apply_url": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609598?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Top pharma; New Brunswick and Princeton NJ sites.",
+      "area": "nyc",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "5fc53b313f37e0ad"
     },
     {
       "company": "Veolia Environnement SA",
@@ -7553,10 +7773,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "61bbf4a3fe266b92"
@@ -7673,10 +7893,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "624d29505aff4dff"
@@ -7773,10 +7993,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-12",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "62ff2da4116ebcc8"
@@ -7913,10 +8133,10 @@
       "tier": 2,
       "tier_reason": "Life-science tools conglomerate (Cytiva, Pall, Beckman).",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "663256b7c6b39ec2"
@@ -7957,8 +8177,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T17:03:12+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "6668272b9e2cc9bb"
     },
     {
@@ -8238,7 +8458,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "68accc5a0a0240e0"
     },
     {
@@ -8298,7 +8518,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "6993b01a7c05fa5e"
     },
     {
@@ -8378,7 +8598,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "69e5796212e8b8a8"
     },
     {
@@ -8458,7 +8678,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "6b46c8f969ecc00b"
     },
     {
@@ -8817,8 +9037,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "6f6fc5c3640b13ec"
     },
     {
@@ -8880,6 +9100,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "70c9f0fa0d6e9fec"
+    },
+    {
+      "company": "Berkshire Hathaway Energy",
+      "title": "Intern - Manufacturing Technician (Clifton, KS)",
+      "location": "Clifton, KS, United States",
+      "apply_url": "https://zapply.jobs/l/d/oracle-berkshire-hathaway-energy-10006217?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "717368f9db9b1f49"
     },
     {
       "company": "General Motors",
@@ -9157,8 +9397,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T02:55:35+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "74cd3444faee496a"
     },
     {
@@ -9198,7 +9438,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "74f5a80f57bf60d4"
     },
     {
@@ -10102,6 +10342,26 @@
       "job_id": "8072ea9478def90c"
     },
     {
+      "company": "WSP",
+      "title": "Environmental Intern",
+      "location": "Windsor, CT, United States",
+      "apply_url": "https://zapply.jobs/l/d/oracle-wsp-TRCR_2026-25133?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "ehs_sustainability",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "813e6ca9f48274b4"
+    },
+    {
       "company": "TTM Technologies",
       "title": "Chemical Engineering Intern (Summer 2027)",
       "location": "Chippewa Falls, WI",
@@ -10120,6 +10380,46 @@
       "status": "active",
       "misses": 0,
       "job_id": "815bbb6c0339cdae"
+    },
+    {
+      "company": "ICF",
+      "title": "2027 Summer Intern, Program Operations (Atlanta, GA; South Carolina)",
+      "location": "Atlanta, GA",
+      "apply_url": "https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603472?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "81f3f3d68b8a0167"
+    },
+    {
+      "company": "Oshkosh Corporation",
+      "title": "Advanced Manufacturing Intern",
+      "location": "McConnellsburg, Pennsylvania,...",
+      "apply_url": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49614?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "81fec0db3d9f5e9f"
     },
     {
       "company": "GE Vernova",
@@ -10198,7 +10498,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "82efe5ab7a5a2fa9"
     },
     {
@@ -10218,7 +10518,7 @@
       "first_seen": "2026-12-11T00:30:33+00:00",
       "last_seen": "2026-12-11T00:30:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "83e0560134dc8fa7"
     },
     {
@@ -10417,8 +10717,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-14T05:55:59+00:00",
       "last_seen": "2026-12-14T05:55:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8625f4e8a93e4f9a"
     },
     {
@@ -11258,7 +11558,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8e43415f406473be"
     },
     {
@@ -11377,8 +11677,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8fa7a73b5778fb6e"
     },
     {
@@ -11517,8 +11817,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "907b48b166b36031"
     },
     {
@@ -11982,6 +12282,26 @@
       "job_id": "9559ca08bc87e8b3"
     },
     {
+      "company": "ASML",
+      "title": "Internship - Sequence Engineer",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360399?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "95648673a5c94506"
+    },
+    {
       "company": "GE Vernova",
       "title": "GE Vernova PCS Sourcing & Procurement Internship - Summer 2027",
       "location": "Findlay Township",
@@ -12097,8 +12417,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-11T16:41:54+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "96f8df5c90d121a9"
     },
     {
@@ -12153,10 +12473,10 @@
       "tier": 2,
       "tier_reason": "Semiconductor fabs.",
       "area": "",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-10",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T11:16:21+00:00",
-      "last_seen": "2026-12-15T11:16:21+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9754f438c903f1a4"
@@ -12398,7 +12718,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-08T05:18:41+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "9b272328bd02b57f"
     },
     {
@@ -12782,6 +13102,26 @@
       "job_id": "9f46df4c52908db9"
     },
     {
+      "company": "Ascension",
+      "title": "Supply Chain Field Operations Intern",
+      "location": "Detroit, MI",
+      "apply_url": "https://zapply.jobs/l/d/phenom-ascension-2026-465204?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "9f4e84df54df0d54"
+    },
+    {
       "company": "Bloom Energy",
       "title": "Fuel Cell Stack Reliability Intern",
       "location": "San Jose, California",
@@ -12918,7 +13258,7 @@
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a262ceb40ee6ea3e"
     },
     {
@@ -12933,10 +13273,10 @@
       "tier": 2,
       "tier_reason": "Semiconductor fabs.",
       "area": "",
-      "posted_at": "2026-12-12",
+      "posted_at": "2026-12-11",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "a297c6dbef504bff"
@@ -13362,26 +13702,6 @@
       "job_id": "a8fc44648485f2ab"
     },
     {
-      "company": "Baxter",
-      "title": "Intern, R&D",
-      "location": "Round Lake, Illinois",
-      "apply_url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214576?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 2,
-      "tier_reason": "Medtech headquartered in Deerfield IL (Chicago area).",
-      "area": "chicago",
-      "posted_at": "2026-12-08",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-09T02:55:35+00:00",
-      "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "closed",
-      "misses": 3,
-      "job_id": "a9387a08cd5bb750"
-    },
-    {
       "company": "Stratolaunch",
       "title": "Manufacturing (Systems) Engineering Intern Summer 2027",
       "location": "Mojave, California, United States",
@@ -13598,7 +13918,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "acd602b6a75cf90a"
     },
     {
@@ -13837,8 +14157,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-14T05:55:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "ae536611ec543548"
     },
     {
@@ -14102,6 +14422,26 @@
       "job_id": "b1cd13229b59443c"
     },
     {
+      "company": "Sherwin-Williams",
+      "title": "2027 Summer Engineering Co-Op - Garland, TX",
+      "location": "Garland, TX, United States",
+      "apply_url": "https://zapply.jobs/l/d/oracle-sherwin-williams-2625117?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Coatings leader; R&D and manufacturing internships.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b25147cdd7a24fd5"
+    },
+    {
       "company": "Copeland",
       "title": "Materials, Metallurgy, Chemistry & Polymer Engineering Internship Program (Spring & Summer 2027)",
       "location": "Sidney, OH, USA; St. Louis, MO, USA",
@@ -14242,6 +14582,26 @@
       "job_id": "b32d8de874a46da1"
     },
     {
+      "company": "Moderna",
+      "title": "2027 Co-Op, Technical Development",
+      "location": "Norwood, Massachusetts,...",
+      "apply_url": "https://zapply.jobs/l/d/workday-modernatx-m-tx-R20404?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Leading mRNA biotech; Norwood MA manufacturing and Princeton NJ roles.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b3481589efc2d735"
+    },
+    {
       "company": "Planate Management Group",
       "title": "IT Operations Intern (Orlando, FL)",
       "location": "Tampa, Florida",
@@ -14258,7 +14618,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b3743f6cdc313ece"
     },
     {
@@ -14402,6 +14762,26 @@
       "job_id": "b568cadca0d5a080"
     },
     {
+      "company": "Texas Instruments",
+      "title": "Applications Engineering Intern",
+      "location": "Dallas, TX, United States",
+      "apply_url": "https://zapply.jobs/l/d/oracle-texas-instruments-25017537?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Semiconductor fabs with process engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b57641bcfa6a525b"
+    },
+    {
       "company": "Draper",
       "title": "Simulation Engineer Intern",
       "location": "Cambridge, MA",
@@ -14458,7 +14838,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "b6fdcd91f39c9b5f"
     },
     {
@@ -14598,7 +14978,7 @@
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b81a567a4cec541c"
     },
     {
@@ -14617,8 +14997,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T22:07:31+00:00",
       "last_seen": "2026-12-14T05:55:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b83667d05768cb51"
     },
     {
@@ -14720,26 +15100,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "b94d5e9a0d14bb06"
-    },
-    {
-      "company": "Moderna",
-      "title": "2027 Co-Op, Technical Development",
-      "location": "Norwood, Massachusetts,...",
-      "apply_url": "https://zapply.jobs/l/d/workday-modernatx-m-tx-R20391?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 1,
-      "tier_reason": "Leading mRNA biotech; Norwood MA manufacturing and Princeton NJ roles.",
-      "area": "",
-      "posted_at": "2026-12-11",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
-      "job_id": "b957e9e942419129"
     },
     {
       "company": "Skydio",
@@ -15242,6 +15602,26 @@
       "job_id": "bec8c6686fc896d6"
     },
     {
+      "company": "AbbVie",
+      "title": "2027 Combination Product Development Lab and Verification Intern",
+      "location": "North Chicago, IL",
+      "apply_url": "https://zapply.jobs/l/d/sr-AbbVie-3743990017461776?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 2,
+      "tier_reason": "HQ in North Chicago IL; large intern program.",
+      "area": "chicago",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "beff5ac88461b2f0"
+    },
+    {
       "company": "Hitachi",
       "title": "Component Engineering Intern",
       "location": "Pittsburgh, PA",
@@ -15478,7 +15858,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "c1949107b5156435"
     },
     {
@@ -15722,6 +16102,26 @@
       "job_id": "c3f74a277418435c"
     },
     {
+      "company": "Northrop Grumman",
+      "title": "2027 Mechanical or Facilities Engineering Intern- Commerce CA",
+      "location": "United States-California-Commerce",
+      "apply_url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264189?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Defense manufacturing and materials.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "c40bf7ef7f22b9cf"
+    },
+    {
       "company": "Revelyst",
       "title": "IT AI Process Innovation Intern - Business Intelligence",
       "location": "Irvine, CA",
@@ -15737,8 +16137,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "c427eced1ee3d8d2"
     },
     {
@@ -15778,7 +16178,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "c4a8f75e7ed7a6c6"
     },
     {
@@ -16182,6 +16582,26 @@
       "job_id": "ca833b3196c1c589"
     },
     {
+      "company": "ASML",
+      "title": "Internship - Industrial Engineer / Supply Chain",
+      "location": "San Diego, CA, USA",
+      "apply_url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359463?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "supply_chain",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "cb26aeb2007fb9db"
+    },
+    {
       "company": "RTX",
       "title": "Manufacturing Execution System (MES) Co-Op (Spring/Summer 2027)",
       "location": "US-IA-CEDAR RAPIDS-105 ~ 400 Collins Rd…",
@@ -16338,7 +16758,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "cc2fdfbb8aa6b081"
     },
     {
@@ -16737,8 +17157,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d09228fb0fba1898"
     },
     {
@@ -16757,8 +17177,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-14T05:55:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d13204c8cca193b2"
     },
     {
@@ -16777,9 +17197,29 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-14T05:55:59+00:00",
       "last_seen": "2026-12-14T05:55:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d13846b5c0745a0f"
+    },
+    {
+      "company": "Baxter",
+      "title": "Intern - Advanced Surgery In-Market Innovations R&D",
+      "location": "Deerfield, Illinois",
+      "apply_url": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-215205?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 2,
+      "tier_reason": "Medtech headquartered in Deerfield IL (Chicago area).",
+      "area": "chicago",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "d155470c7d442615"
     },
     {
       "company": "CAS",
@@ -16902,6 +17342,26 @@
       "job_id": "d2609481e8accde6"
     },
     {
+      "company": "Philips",
+      "title": "Intern - R&D NPI Intern, Disposables – San Diego, CA – 2027",
+      "location": "San Diego, California, United...",
+      "apply_url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-590830?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 2,
+      "tier_reason": "Medtech manufacturing.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "d26f579070caf1ef"
+    },
+    {
       "company": "Arrive Logistics",
       "title": "Logistics Internship (Summer 2027)",
       "location": "St. Paul, MN",
@@ -16973,10 +17433,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-09",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-12T08:57:15+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d3286b87f773f8be"
@@ -17073,10 +17533,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d4cc7f4b57fadd0f"
@@ -17098,7 +17558,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "d4db7b3934ad42d1"
     },
     {
@@ -17438,7 +17898,7 @@
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-15T02:13:33+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "dad8962b6559c166"
     },
     {
@@ -18073,10 +18533,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e4e9d82580c7898a"
@@ -18237,8 +18697,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "e673b8b283ed2a37"
     },
     {
@@ -18437,8 +18897,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-10T07:07:20+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "e83c2fff513d9a1c"
     },
     {
@@ -18497,8 +18957,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-10T07:07:20+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "e8fa9e57de58f000"
     },
     {
@@ -18882,6 +19342,26 @@
       "job_id": "ef428d026f9009a4"
     },
     {
+      "company": "Motorola Solutions",
+      "title": "Upgrade Operations Engineering 2027 Intern",
+      "location": "Greater Chicago Area, More...",
+      "apply_url": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71544?s=gh-internships-2027",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "chicago",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-15T22:00:07+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "f02d1a71e798dd9c"
+    },
+    {
       "company": "Skyworks Solutions",
       "title": "Applications Engineering Intern",
       "location": "Richardson, United States",
@@ -18978,7 +19458,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-08T05:18:41+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f148a1363ef49d80"
     },
     {
@@ -19073,10 +19553,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
-      "last_seen": "2026-12-15T02:13:33+00:00",
+      "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f2137a806a9e1ca2"
@@ -19158,7 +19638,7 @@
       "first_seen": "2026-12-09T17:08:48+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f3ca51d77bb7ca05"
     },
     {
@@ -19797,8 +20277,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-14T05:55:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "fe7afccc9e23aca0"
     },
     {
