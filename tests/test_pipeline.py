@@ -68,3 +68,24 @@ class PipelineTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProfileTests(unittest.TestCase):
+    def test_keeps_rnd_and_process_manufacturing_drops_operations(self) -> None:
+        rules = [CompanyRule("Merck", 1, "reason", ())]
+        titles = {
+            "R&D Intern - Summer 2027": True,
+            "Process Engineering Intern": True,
+            "Manufacturing Engineering Intern": True,
+            "Quality Engineering Intern": True,
+            "Operations Intern": False,
+            "Supply Chain Intern": False,
+            "Procurement Co-op": False,
+            "EHS Summer Intern": False,
+            "Quality Assurance Analyst Intern": False,
+            "2027 Co-op QC Analytical & Bioassay Sciences": True,
+            "Continuous Improvement Intern": True,
+        }
+        raw = [_job(title, url=f"https://example.com/{i}") for i, title in enumerate(titles)]
+        kept = {job.title for job in qualify_jobs(raw, rules)}
+        self.assertEqual(kept, {title for title, keep in titles.items() if keep})

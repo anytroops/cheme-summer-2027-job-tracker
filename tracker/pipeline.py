@@ -10,6 +10,7 @@ from .normalize import (
     detect_area,
     is_blocked_company,
     is_summer_2027,
+    fits_profile,
     from_excluded_section,
     is_unpaid,
     plausible_unranked,
@@ -34,6 +35,8 @@ def qualify_jobs(
             continue
         role = classify_role(job.title, job.description)
         if role is None or not company.allows(role):
+            continue
+        if not fits_profile(role, job.title):
             continue
         if company.tier == 0 and not plausible_unranked(job.company, job.title, role):
             continue

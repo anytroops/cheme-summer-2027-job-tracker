@@ -12,7 +12,7 @@ from .config import CompanyRule
 ROLE_LABELS = {
     "process_engineering": "Process / Chemical Engineering",
     "rnd": "R&D / Product Development",
-    "manufacturing_operations": "Manufacturing / Operations",
+    "manufacturing_operations": "Manufacturing / Production",
     "quality": "Quality / Regulatory",
     "supply_chain": "Supply Chain / Procurement",
     "ehs_sustainability": "EHS / Sustainability",
@@ -336,3 +336,26 @@ _EXCLUDED_SECTION = re.compile(
 def from_excluded_section(source_id: str, description: str) -> bool:
     """Community lists group roles under headings; skip whole sections that are clearly not relevant."""
     return source_id.startswith("list:") and bool(_EXCLUDED_SECTION.search(plain_text(description)[:120]))
+
+
+# Ally's feedback (Dec 2026): her background fits R&D and process/manufacturing, not operations
+# or supply chain. These roles are dropped; manufacturing and quality titles must look like
+# hands-on engineering or production work rather than business operations.
+PROFILE_ROLES = frozenset({"process_engineering", "rnd", "manufacturing_operations", "quality", "general_engineering"})
+_MANUFACTURING_TITLE = re.compile(
+    r"manufactur|production|process|plant|engineer|reliability|equipment|packaging|technician|scale.?up|pilot|continuous improvement", re.I
+)
+_QUALITY_TITLE = re.compile(
+    r"engineer|process|manufactur|validation|\blab|analytical|bioassay|chemist|microbiolog|\bqc\b", re.I
+)
+
+
+def fits_profile(role: str, title: str) -> bool:
+    text = plain_text(title)
+    if role not in PROFILE_ROLES:
+        return False
+    if role == "manufacturing_operations":
+        return bool(_MANUFACTURING_TITLE.search(text))
+    if role == "quality":
+        return bool(_QUALITY_TITLE.search(text))
+    return True
