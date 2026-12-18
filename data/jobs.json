@@ -53,10 +53,10 @@
       "tier": 2,
       "tier_reason": "Medtech headquartered in Deerfield IL (Chicago area).",
       "area": "chicago",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0059bbe620aa2188"
@@ -160,6 +160,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "01008c2e59214e35"
+    },
+    {
+      "company": "Analog Devices",
+      "title": "Design Evaluation Engineering Intern",
+      "location": "US, MA, Wilmington",
+      "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs.",
+      "area": "",
+      "posted_at": "2026-12-12",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T11:16:39+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "010e5d6d1b27ad4a"
     },
     {
       "company": "Bloom Energy",
@@ -613,10 +633,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "07219b2e97f46b89"
@@ -1177,8 +1197,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "0d26789ce1d6f36d"
     },
     {
@@ -1453,10 +1473,10 @@
       "tier": 1,
       "tier_reason": "Top biotech with large process development and manufacturing intern classes.",
       "area": "",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0fd2973156f8b19f"
@@ -1660,26 +1680,6 @@
       "status": "closed",
       "misses": 3,
       "job_id": "12d4dcbb0e7a2fc1"
-    },
-    {
-      "company": "AbbVie",
-      "title": "2027 Technical Operations Intern - Drug Product Pilot Plant",
-      "location": "North Chicago, IL",
-      "apply_url": "https://zapply.jobs/l/d/sr-AbbVie-3743990017340236?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 2,
-      "tier_reason": "HQ in North Chicago IL; large intern program.",
-      "area": "chicago",
-      "posted_at": "2026-12-10",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-09T17:08:48+00:00",
-      "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
-      "job_id": "12eccfca5e10eab0"
     },
     {
       "company": "Northrop Grumman",
@@ -2377,8 +2377,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-16T10:04:23+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "1b9b2b1af60e0c94"
     },
     {
@@ -2757,8 +2757,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "1f72e95fe1d582a6"
     },
     {
@@ -3357,8 +3357,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "258a67662281cf1b"
     },
     {
@@ -3433,10 +3433,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "26abcee2c4e42c9b"
@@ -3453,10 +3453,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "26e008ee1cdaee78"
@@ -4182,6 +4182,26 @@
       "job_id": "2edaee5fd67d4a98"
     },
     {
+      "company": "AbbVie",
+      "title": "2027 Technical Operations Intern - Drug Product Pilot Plant",
+      "location": "North Chicago, IL",
+      "apply_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017340236",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 2,
+      "tier_reason": "HQ in North Chicago IL; large intern program.",
+      "area": "chicago",
+      "posted_at": "2026-12-11",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T11:16:39+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2f0194f2dbf090a5"
+    },
+    {
       "company": "Momentive",
       "title": "2027 CO-OP-Hardcoat Research and Development",
       "location": "US NY Waterford",
@@ -4817,8 +4837,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "36b8cbf2ef9fe605"
     },
     {
@@ -4918,7 +4938,7 @@
       "first_seen": "2026-12-16T20:08:35+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3850c2956607c32c"
     },
     {
@@ -5177,8 +5197,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-16T20:08:35+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "3a938bd57b266d90"
     },
     {
@@ -5457,8 +5477,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-16T20:08:35+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "40d5d9d24c03cd87"
     },
     {
@@ -5477,8 +5497,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "416e289d4ffa9198"
     },
     {
@@ -5697,8 +5717,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-16T10:04:23+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "43ddaf41541112d3"
     },
     {
@@ -8197,8 +8217,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "61ab5c93da6d8e57"
     },
     {
@@ -8397,8 +8417,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "62ff2da4116ebcc8"
     },
     {
@@ -9677,8 +9697,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T02:13:33+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "737f5eef90f399f9"
     },
     {
@@ -10117,8 +10137,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-16T20:08:35+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "76fab55608d387b2"
     },
     {
@@ -10418,7 +10438,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "79e3475e3522d914"
     },
     {
@@ -11277,8 +11297,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "866507ad8bfb279e"
     },
     {
@@ -11553,10 +11573,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "8974e10e4b2965b9"
@@ -11593,10 +11613,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "chicago",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "897e9a4f7ef6648f"
@@ -11617,8 +11637,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8980ed1a2b7a18fc"
     },
     {
@@ -12098,7 +12118,7 @@
       "first_seen": "2026-12-15T11:16:21+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8d93509cbcdc4327"
     },
     {
@@ -13482,26 +13502,6 @@
       "job_id": "9c3ccd3e31dc169d"
     },
     {
-      "company": "HPE",
-      "title": "HPE Labs - Quantum Computing Research Associate Intern",
-      "location": "Milpitas, California, United...",
-      "apply_url": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218730?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 0,
-      "tier_reason": "",
-      "area": "",
-      "posted_at": "2026-12-17",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-17T01:39:13+00:00",
-      "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 1,
-      "job_id": "9c983fc74bbc16ae"
-    },
-    {
       "company": "Analog Devices",
       "title": "Equipment Engineering Co-Op GFU (May-Dec)",
       "location": "US, OR, Beaverton",
@@ -13598,7 +13598,7 @@
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "9d3f01934e73f72a"
     },
     {
@@ -13942,26 +13942,6 @@
       "job_id": "a262ceb40ee6ea3e"
     },
     {
-      "company": "Analog Devices",
-      "title": "Design Evaluation Engineering Intern",
-      "location": "US, MA, Wilmington",
-      "apply_url": "https://zapply.jobs/l/d/workday-analogdevices-external-R267483?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs.",
-      "area": "",
-      "posted_at": "2026-12-12",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-12T08:57:15+00:00",
-      "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
-      "job_id": "a297c6dbef504bff"
-    },
-    {
       "company": "Skyworks Solutions",
       "title": "Product Engineering Summer/Fall Co-Op (June-Dec '27)",
       "location": "San Jose, CA, United States",
@@ -14202,6 +14182,26 @@
       "job_id": "a6dffd506e6b4a20"
     },
     {
+      "company": "General Atomics",
+      "title": "Intern - Materials Scientist",
+      "location": "San Diego, California",
+      "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238299",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-17",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T11:16:39+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "a6e01ace8d8265e7"
+    },
+    {
       "company": "Standard Aero",
       "title": "Engineering Intern (Metallurgical Engineering)",
       "location": "Dallas, TX, United States",
@@ -14377,8 +14377,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a8e53f04c4cb68d6"
     },
     {
@@ -14873,10 +14873,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ae7c510aa1184010"
@@ -15538,7 +15538,7 @@
       "first_seen": "2026-12-15T22:00:07+00:00",
       "last_seen": "2026-12-15T22:00:07+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b57641bcfa6a525b"
     },
     {
@@ -15618,7 +15618,7 @@
       "first_seen": "2026-12-16T10:04:23+00:00",
       "last_seen": "2026-12-16T10:04:23+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b71aa9fb3b03687f"
     },
     {
@@ -16418,7 +16418,7 @@
       "first_seen": "2026-12-18T05:07:15+00:00",
       "last_seen": "2026-12-18T05:07:15+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "bf2dc26aa1da3177"
     },
     {
@@ -16997,8 +16997,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-16T20:08:35+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "c54c82f71ec52f5f"
     },
     {
@@ -17397,8 +17397,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-16T20:08:35+00:00",
       "last_seen": "2026-12-16T20:08:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "cab556dd7a0d8a9d"
     },
     {
@@ -18577,8 +18577,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d697dcf895b909c7"
     },
     {
@@ -18953,10 +18953,10 @@
       "tier": 1,
       "tier_reason": "Future Talent Program; Rahway NJ chemical engineering R&D and manufacturing roles.",
       "area": "",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "dd20d165ef38d1d1"
@@ -19013,10 +19013,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-13",
+      "posted_at": "2026-12-12",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ddbef1e1cf386f85"
@@ -19833,10 +19833,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e83ff84bdffc6081"
@@ -20313,10 +20313,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f0246b31153eeff7"
@@ -20737,8 +20737,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "f7ec818068e76acc"
     },
     {
@@ -20853,10 +20853,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f9ebd8f8e056fd8e"
@@ -21182,6 +21182,26 @@
       "job_id": "fde97041d4052acd"
     },
     {
+      "company": "HPE",
+      "title": "HPE Labs - Quantum Computing Research Associate Intern",
+      "location": "Milpitas, California, United...",
+      "apply_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-17",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T11:16:39+00:00",
+      "last_seen": "2026-12-18T11:16:39+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "fdff65d7aeed683a"
+    },
+    {
       "company": "Formlabs",
       "title": "Technology Operations Intern (Summer 2027)",
       "location": "Somerville, MA",
@@ -21338,7 +21358,7 @@
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "ffa30bdff49556c9"
     },
     {
