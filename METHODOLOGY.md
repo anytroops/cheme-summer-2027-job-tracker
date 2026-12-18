@@ -28,7 +28,7 @@ Companies marked `"manual": true` are good fits whose career sites have no feed 
 
 ## Role types
 
-After feedback from Ally (Dec 2026), the tracker focuses on **R&D and process/manufacturing** roles. Supply chain, procurement, logistics, EHS and general operations roles are no longer included; quality roles are kept only when they are engineering, validation or lab work.
+After user feedback (Dec 2026), the tracker focuses on **R&D and process/manufacturing** roles. Supply chain, procurement, logistics, EHS and general operations roles are no longer included; quality roles are kept only when they are engineering, validation or lab work.
 
 A posting qualifies when its title is an internship or co-op and matches one of these functions:
 

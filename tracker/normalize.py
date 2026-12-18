@@ -338,7 +338,7 @@ def from_excluded_section(source_id: str, description: str) -> bool:
     return source_id.startswith("list:") and bool(_EXCLUDED_SECTION.search(plain_text(description)[:120]))
 
 
-# Ally's feedback (Dec 2026): her background fits R&D and process/manufacturing, not operations
+# User feedback (Dec 2026): the candidate's background fits R&D and process/manufacturing, not operations
 # or supply chain. These roles are dropped; manufacturing and quality titles must look like
 # hands-on engineering or production work rather than business operations.
 PROFILE_ROLES = frozenset({"process_engineering", "rnd", "manufacturing_operations", "quality", "general_engineering"})
