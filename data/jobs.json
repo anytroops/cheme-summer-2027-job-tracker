@@ -2,26 +2,6 @@
   "schema_version": 1,
   "jobs": [
     {
-      "company": "Skyworks Solutions",
-      "title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
-      "location": "Newbury Park, CA, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Newbury-Park-Product-Engineering-SummerFall-Co-Op-%28Jun-Dec-2027%29-CA-91320/1456457100",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-12-07",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "0018c79305d34840"
-    },
-    {
       "company": "Arc",
       "title": "Manufacturing Engineering Intern",
       "location": "Torrance, CA",
@@ -178,7 +158,7 @@
       "first_seen": "2026-12-18T11:16:39+00:00",
       "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "010e5d6d1b27ad4a"
     },
     {
@@ -1542,6 +1522,26 @@
       "job_id": "10e7e2d2702acb3d"
     },
     {
+      "company": "Crane Co.",
+      "title": "Manufacturing Engineer Intern",
+      "location": "Saddle Brook, New Jersey",
+      "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Manufacturing-Engineer-Intern_JR102570",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "nyc",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "1155b7dd05ba4df2"
+    },
+    {
       "company": "Baxter",
       "title": "Intern - Product Development Engineering",
       "location": "Round Lake, Illinois",
@@ -2662,26 +2662,6 @@
       "job_id": "1e42e4799b1d5b19"
     },
     {
-      "company": "ASML",
-      "title": "Internship - Manufacturing Engineer",
-      "location": "Wilton, CT, USA",
-      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360676",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 1,
-      "tier_reason": "Lithography leader with process and engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-11",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "1e7bc57e2a9c0a13"
-    },
-    {
       "company": "Jabil",
       "title": "Plastics Engineering Intern",
       "location": "Clinton, MA",
@@ -3418,7 +3398,7 @@
       "first_seen": "2026-12-04T11:16:44+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "25ca54390bfc1d7e"
     },
     {
@@ -3600,26 +3580,6 @@
       "status": "closed",
       "misses": 3,
       "job_id": "2880d233154caabb"
-    },
-    {
-      "company": "ASML",
-      "title": "Internship - Optical Alignment & Metrology Competency Engineer",
-      "location": "Wilton, CT, USA",
-      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship----Optical-Alignment---Metrology-Competency-Engineer_J-00358865",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 1,
-      "tier_reason": "Lithography leader with process and engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-08",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "28863200a7ff8cfd"
     },
     {
       "company": "Marathon Petroleum",
@@ -3842,26 +3802,6 @@
       "job_id": "2b89c3300e3c403e"
     },
     {
-      "company": "Skyworks Solutions",
-      "title": "Process Engineering Intern",
-      "location": "Richardson, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1443828100",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-24",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "2bafea2c46b1bfb2"
-    },
-    {
       "company": "Entegris",
       "title": "Analytical Chemist Intern",
       "location": "Danbury, CT",
@@ -4082,26 +4022,6 @@
       "job_id": "2dbaa21bb670d810"
     },
     {
-      "company": "GlobalFoundries",
-      "title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
-      "location": "USA - New York - Malta",
-      "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604617",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Semiconductor fab in Malta NY; process engineering internships suit ChemE.",
-      "area": "",
-      "posted_at": "2026-12-17",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "2dc304dac4987283"
-    },
-    {
       "company": "Intel",
       "title": "GPU Compiler Engineering Intern",
       "location": "Oregon Hillsboro",
@@ -4198,7 +4118,7 @@
       "first_seen": "2026-12-18T11:16:39+00:00",
       "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "2f0194f2dbf090a5"
     },
     {
@@ -4360,6 +4280,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "31427f47a6b4d4cd"
+    },
+    {
+      "company": "ASML",
+      "title": "Internship - Optical Alignment & Metrology Competency Engineer",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Optical-Alignment---Metrology-Competency-Engineer_J-00358860",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-07",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "314b3180df85ab8d"
     },
     {
       "company": "Olsson",
@@ -4782,6 +4722,26 @@
       "job_id": "35bc6724c6eecfc9"
     },
     {
+      "company": "Skyworks Solutions",
+      "title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
+      "location": "Newbury Park, CA, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Newbury-Park-Product-Engineering-SummerFall-Co-Op-%28Jun-Dec-2027%29-CA-91320/1444693900",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-26",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "35f863eeb1e400e7"
+    },
+    {
       "company": "Texas Instruments",
       "title": "Compute In-Memory System Engineer Intern",
       "location": "Dallas, TX, United States",
@@ -4902,6 +4862,26 @@
       "job_id": "379d520aff08abd5"
     },
     {
+      "company": "Ascension",
+      "title": "Clinical Intern",
+      "location": "Nashville, TN",
+      "apply_url": "https://jobs.ascension.org/us/en/job/AHEAHUUS38397EXTERNALENUS/Clinical-Intern",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "37e76a0256d950f2"
+    },
+    {
       "company": "Veolia Environnement SA",
       "title": "Plant Operations Intern-Water Technologies",
       "location": "Beach City, TX",
@@ -4937,8 +4917,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-16T20:08:35+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "3850c2956607c32c"
     },
     {
@@ -7733,10 +7713,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "5cf5e9e369d749e7"
@@ -8180,6 +8160,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "60db9c10f5a3ce48"
+    },
+    {
+      "company": "ASML",
+      "title": "Internship - Optical Engineer (Co-op)",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "615d7739048c6f78"
     },
     {
       "company": "Labcorp",
@@ -9282,6 +9282,26 @@
       "job_id": "6dd0ff7b132048fc"
     },
     {
+      "company": "Sherwin-Williams",
+      "title": "2027 Summer Engineering Co-Op - Moline, IL",
+      "location": "Moline, IL, United States",
+      "apply_url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625167",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Coatings leader; R&D and manufacturing internships.",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "6dddb041b59f85ee"
+    },
+    {
       "company": "Kraft Heinz",
       "title": "Supply Planning Intern",
       "location": "Balıkesir-Susurluk",
@@ -9982,26 +10002,6 @@
       "job_id": "76075a8357debf99"
     },
     {
-      "company": "Ascension",
-      "title": "Clinical Intern",
-      "location": "Nashville, TN",
-      "apply_url": "https://zapply.jobs/l/d/phenom-ascension-38397?s=gh-internships-2027",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 0,
-      "tier_reason": "",
-      "area": "",
-      "posted_at": "2026-12-16",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-16T10:04:23+00:00",
-      "last_seen": "2026-12-16T10:04:23+00:00",
-      "status": "closed",
-      "misses": 3,
-      "job_id": "76618904a1c85775"
-    },
-    {
       "company": "Shield AI",
       "title": "Component Engineer Co-op",
       "location": "Seattle, WA",
@@ -10438,7 +10438,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "79e3475e3522d914"
     },
     {
@@ -10640,26 +10640,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "7cda74de6fbb55f3"
-    },
-    {
-      "company": "Dow",
-      "title": "Local College Co-op: Research & Development",
-      "location": "Freeport (TX, USA)",
-      "apply_url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070433",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 1,
-      "tier_reason": "Benchmark chemical-industry process engineering program.",
-      "area": "",
-      "posted_at": "2026-12-09",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-18T05:07:15+00:00",
-      "last_seen": "2026-12-18T05:07:15+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "7d41d44ef703da09"
     },
     {
       "company": "TTM Technologies",
@@ -10900,26 +10880,6 @@
       "status": "closed",
       "misses": 3,
       "job_id": "8072ea9478def90c"
-    },
-    {
-      "company": "KLA",
-      "title": "Product Development Engineering intern",
-      "location": "Milpitas, CA",
-      "apply_url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 2,
-      "tier_reason": "Semiconductor process control.",
-      "area": "",
-      "posted_at": "2026-12-18",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "80fcb7dc79b37c60"
     },
     {
       "company": "WSP",
@@ -11922,6 +11882,26 @@
       "job_id": "8c265d6ee993ed39"
     },
     {
+      "company": "Merck",
+      "title": "2027 Future Talent Program – Regulated Bioanalytical Sciences – Intern",
+      "location": "USA - Pennsylvania - Lower...",
+      "apply_url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---Lower-Gwynedd-Township-Spring-House/XMLNAME-2027-Future-Talent-Program---Regulated-Bioanalytical-Sciences---Intern_R412941",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Future Talent Program; Rahway NJ chemical engineering R&D and manufacturing roles.",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "8c34059537223129"
+    },
+    {
       "company": "Intel",
       "title": "Manufacturing Engineering Undergraduate Intern",
       "location": "Oregon Hillsboro",
@@ -12117,8 +12097,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-15T11:16:21+00:00",
       "last_seen": "2026-12-15T11:16:21+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8d93509cbcdc4327"
     },
     {
@@ -12922,6 +12902,26 @@
       "job_id": "95375a445bbe9f17"
     },
     {
+      "company": "Skyworks Solutions",
+      "title": "Characterization Engineering Intern",
+      "location": "Greensboro, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444327600",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-25",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "954b13140f8a7f4b"
+    },
+    {
       "company": "FOX",
       "title": "Manufacturing Engineering Intern",
       "location": "US, MI, Coldwater",
@@ -13597,8 +13597,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "9d3f01934e73f72a"
     },
     {
@@ -13620,6 +13620,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "9d6bd435608c30c2"
+    },
+    {
+      "company": "Amgen",
+      "title": "Undergrad Co-op – Manufacturing Continuous Improvement and Capacity Planning",
+      "location": "California - Thousand Oaks",
+      "apply_url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 1,
+      "tier_reason": "Top biotech with large process development and manufacturing intern classes.",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "9dd43419e802d478"
     },
     {
       "company": "General Motors",
@@ -14198,7 +14218,7 @@
       "first_seen": "2026-12-18T11:16:39+00:00",
       "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a6e01ace8d8265e7"
     },
     {
@@ -15202,6 +15222,26 @@
       "job_id": "b2877f754045747a"
     },
     {
+      "company": "Dow",
+      "title": "Local College Co-op: Research & Development",
+      "location": "Freeport (TX, USA)",
+      "apply_url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070347",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Benchmark chemical-industry process engineering program.",
+      "area": "",
+      "posted_at": "2026-12-04",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b2afae6667172461"
+    },
+    {
       "company": "Infineon Technologies",
       "title": "Internship - Calibration Equipment Engineering",
       "location": "Leominster, MA",
@@ -15537,8 +15577,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-15T22:00:07+00:00",
       "last_seen": "2026-12-15T22:00:07+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b57641bcfa6a525b"
     },
     {
@@ -15616,9 +15656,9 @@
       "posted_at": "2026-12-11",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-16T10:04:23+00:00",
-      "last_seen": "2026-12-16T10:04:23+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "b71aa9fb3b03687f"
     },
     {
@@ -15922,6 +15962,26 @@
       "job_id": "b979b971b0d9aec9"
     },
     {
+      "company": "ASML",
+      "title": "Internship - Manufacturing Engineer",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360678",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-10",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b99beb0b3c468be5"
+    },
+    {
       "company": "Northrop Grumman",
       "title": "2027 Environmental Health and Safety Engineer Intern - Sunnyvale CA",
       "location": "United States-California-Sunnyvale",
@@ -16093,10 +16153,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-14",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-18T06:49:01+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "bc53d7f85a7dbf59"
@@ -16417,8 +16477,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T05:07:15+00:00",
       "last_seen": "2026-12-18T05:07:15+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "bf2dc26aa1da3177"
     },
     {
@@ -17378,8 +17438,28 @@
       "first_seen": "2026-12-13T01:27:25+00:00",
       "last_seen": "2026-12-13T01:27:25+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ca833b3196c1c589"
+    },
+    {
+      "company": "GlobalFoundries",
+      "title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
+      "location": "USA - New York - Malta",
+      "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604613",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Semiconductor fab in Malta NY; process engineering internships suit ChemE.",
+      "area": "",
+      "posted_at": "2026-12-16",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "caac5715fb04f108"
     },
     {
       "company": "Micron",
@@ -18582,6 +18662,26 @@
       "job_id": "d697dcf895b909c7"
     },
     {
+      "company": "Skyworks Solutions",
+      "title": "Process Engineering Intern",
+      "location": "Richardson, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1444236100",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-25",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "d6a264b339983040"
+    },
+    {
       "company": "Boston Scientific",
       "title": "Process Development Intern - Arden Hills, MN",
       "location": "United States N/A",
@@ -18600,6 +18700,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "d77dc0b597ff8e18"
+    },
+    {
+      "company": "KLA",
+      "title": "Product Development Engineering Intern",
+      "location": "Milpitas, CA",
+      "apply_url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2642439-1",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 2,
+      "tier_reason": "Semiconductor process control.",
+      "area": "",
+      "posted_at": "2026-11-20",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "d77e622ad358cafe"
     },
     {
       "company": "Labcorp",
@@ -18760,6 +18880,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "dad8962b6559c166"
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Summer 2027 Intern, Cell Therapy Drug Product Process Development",
+      "location": "Seattle 400 Dexter - WA - US",
+      "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 1,
+      "tier_reason": "Top pharma; New Brunswick and Princeton NJ sites.",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "dae65ed8f459a6b7"
     },
     {
       "company": "AeroVironment",
@@ -19018,7 +19158,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ddbef1e1cf386f85"
     },
     {
@@ -19100,26 +19240,6 @@
       "status": "closed",
       "misses": 3,
       "job_id": "df6215b522467a3b"
-    },
-    {
-      "company": "Skyworks Solutions",
-      "title": "Characterization Engineering Intern",
-      "location": "Greensboro, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444641100",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-26",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-18T05:07:15+00:00",
-      "last_seen": "2026-12-18T05:07:15+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "dfa4d10ecd58a7b0"
     },
     {
       "company": "Crane Co.",
@@ -20140,6 +20260,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "ec50389b846adb7c"
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Upstream Weekend Bioprocess Associate Co-Op (Part-Time)",
+      "location": "Devens - MA - US",
+      "apply_url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 1,
+      "tier_reason": "Top pharma; New Brunswick and Princeton NJ sites.",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-18T18:19:24+00:00",
+      "last_seen": "2026-12-18T18:19:24+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "ec58b3d2f4cffaf8"
     },
     {
       "company": "Honeywell",
@@ -21198,7 +21338,7 @@
       "first_seen": "2026-12-18T11:16:39+00:00",
       "last_seen": "2026-12-18T11:16:39+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "fdff65d7aeed683a"
     },
     {
@@ -21357,8 +21497,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "ffa30bdff49556c9"
     },
     {
@@ -21398,7 +21538,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ffbc771f22dbe13c"
     },
     {

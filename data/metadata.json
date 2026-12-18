@@ -1,5 +1,5 @@
 {
-  "last_material_update": "2026-12-18T11:16:39+00:00",
+  "last_material_update": "2026-12-18T18:19:24+00:00",
   "source_errors": [
     "list:biotech: HTTPError: HTTP Error 404: Not Found",
     "workday:3m/Search: HTTPError: HTTP Error 429: Too Many Requests",
