@@ -1,5 +1,5 @@
 {
-  "last_material_update": "2026-12-19T11:16:14+00:00",
+  "last_material_update": "2026-12-19T17:51:17+00:00",
   "source_errors": [
     "list:biotech: HTTPError: HTTP Error 404: Not Found",
     "workday:3m/Search: HTTPError: HTTP Error 429: Too Many Requests",
@@ -30,7 +30,6 @@
     "workday:iff/IFF_Careers: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:ingredion/IngredionCareers: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:jj/JJ: HTTPError: HTTP Error 429: Too Many Requests",
-    "workday:lilly/CMP: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:mars/External: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:mdlz/External: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:momentive/MC: HTTPError: HTTP Error 429: Too Many Requests",
