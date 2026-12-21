@@ -38,7 +38,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-21T07:28:43+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "0059bbe620aa2188"
     },
     {
@@ -393,10 +393,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-19T06:26:48+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "03f80e0be1635089"
@@ -673,10 +673,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "07219b2e97f46b89"
@@ -1278,7 +1278,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-01T05:58:54+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "0df8e440f82941de"
     },
     {
@@ -1878,7 +1878,7 @@
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "13e0a00b1342721a"
     },
     {
@@ -2178,7 +2178,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-19T17:51:17+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "17ddfd41bf755517"
     },
     {
@@ -2938,7 +2938,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-16T10:04:23+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "21d5ff65f29fc626"
     },
     {
@@ -3453,10 +3453,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "26abcee2c4e42c9b"
@@ -3473,10 +3473,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "26e008ee1cdaee78"
@@ -4938,7 +4938,7 @@
       "first_seen": "2026-12-20T11:18:53+00:00",
       "last_seen": "2026-12-20T11:18:53+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "37e76a0256d950f2"
     },
     {
@@ -8498,7 +8498,7 @@
       "first_seen": "2026-12-19T17:51:17+00:00",
       "last_seen": "2026-12-20T17:58:28+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "63eb52a7c7f97f97"
     },
     {
@@ -11613,10 +11613,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "882e6f2017474774"
@@ -11717,8 +11717,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-20T06:34:14+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8974e10e4b2965b9"
     },
     {
@@ -11753,10 +11753,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "chicago",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "897e9a4f7ef6648f"
@@ -12093,10 +12093,10 @@
       "tier": 1,
       "tier_reason": "Future Talent Program; Rahway NJ chemical engineering R&D and manufacturing roles.",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T18:19:24+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "8c34059537223129"
@@ -12416,9 +12416,9 @@
       "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-20T06:34:14+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-21T11:17:12+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "8eca548cb6c5eabe"
     },
     {
@@ -13833,10 +13833,10 @@
       "tier": 1,
       "tier_reason": "Top biotech with large process development and manufacturing intern classes.",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T18:19:24+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9dd43419e802d478"
@@ -14158,7 +14158,7 @@
       "first_seen": "2026-12-12T08:57:15+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a262ceb40ee6ea3e"
     },
     {
@@ -14858,7 +14858,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-19T17:51:17+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "acd602b6a75cf90a"
     },
     {
@@ -15113,10 +15113,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ae7c510aa1184010"
@@ -16978,7 +16978,7 @@
       "first_seen": "2026-12-18T05:07:15+00:00",
       "last_seen": "2026-12-20T17:58:28+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "c29e34b75166b708"
     },
     {
@@ -18973,10 +18973,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-19T06:26:48+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d90e5d0b6f269a1c"
@@ -19073,10 +19073,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; New Brunswick and Princeton NJ sites.",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T18:19:24+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "dae65ed8f459a6b7"
@@ -19958,7 +19958,7 @@
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-01T05:44:25+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "e6bcf8dfc1a857b1"
     },
     {
@@ -20453,10 +20453,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; New Brunswick and Princeton NJ sites.",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T18:19:24+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ec58b3d2f4cffaf8"
@@ -20633,10 +20633,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f0246b31153eeff7"
@@ -21173,10 +21173,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-21T07:28:43+00:00",
+      "last_seen": "2026-12-21T11:17:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f9ebd8f8e056fd8e"
