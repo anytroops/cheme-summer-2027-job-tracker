@@ -393,10 +393,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-19T06:26:48+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "03f80e0be1635089"
@@ -437,8 +437,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-19T06:26:48+00:00",
       "last_seen": "2026-12-19T06:26:48+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "04fb4b1958bfe949"
     },
     {
@@ -673,10 +673,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "07219b2e97f46b89"
@@ -1373,10 +1373,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0eb840c427a37254"
@@ -2917,8 +2917,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "208aa9174496ec84"
     },
     {
@@ -3533,10 +3533,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-15",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "26e008ee1cdaee78"
@@ -4958,7 +4958,7 @@
       "first_seen": "2026-12-20T11:18:53+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "37e76a0256d950f2"
     },
     {
@@ -6157,8 +6157,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-16T10:04:23+00:00",
       "last_seen": "2026-12-16T10:04:23+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "48f46f74e8714057"
     },
     {
@@ -7217,8 +7217,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "543a0edac6e47ee5"
     },
     {
@@ -7853,10 +7853,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "5cf5e9e369d749e7"
@@ -8697,8 +8697,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "650a91b22c5af160"
     },
     {
@@ -9158,7 +9158,7 @@
       "first_seen": "2026-12-19T06:26:48+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "69b76b5f9fa4085d"
     },
     {
@@ -9318,7 +9318,7 @@
       "first_seen": "2026-12-19T06:26:48+00:00",
       "last_seen": "2026-12-20T06:34:14+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "6b9fbc493a55ff7a"
     },
     {
@@ -10833,10 +10833,10 @@
       "tier": 2,
       "tier_reason": "Medtech headquartered in Deerfield IL (Chicago area).",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "7b05775572eec1d2"
@@ -11653,10 +11653,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T07:45:59+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "87093c2963937b39"
@@ -11773,10 +11773,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "882e6f2017474774"
@@ -11913,10 +11913,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "chicago",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "897e9a4f7ef6648f"
@@ -12218,7 +12218,7 @@
       "first_seen": "2026-12-19T06:26:48+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8bef4f10ad76d778"
     },
     {
@@ -12277,8 +12277,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T18:19:24+00:00",
       "last_seen": "2026-12-21T11:17:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8c34059537223129"
     },
     {
@@ -12597,8 +12597,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-21T11:17:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8eca548cb6c5eabe"
     },
     {
@@ -12758,7 +12758,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-12T08:57:15+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8fe0e10a21bdacea"
     },
     {
@@ -13373,10 +13373,10 @@
       "tier": 2,
       "tier_reason": "Semiconductor fabs.",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "95a13084f487ad7d"
@@ -13658,7 +13658,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "9985546dc7697c22"
     },
     {
@@ -14037,8 +14037,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T18:19:24+00:00",
       "last_seen": "2026-12-21T11:17:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "9dd43419e802d478"
     },
     {
@@ -14298,7 +14298,7 @@
       "first_seen": "2026-12-15T11:16:21+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a0d77107f04ce773"
     },
     {
@@ -14360,6 +14360,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "a23970a1c505fc98"
+    },
+    {
+      "company": "Micron Technology",
+      "title": "Intern - Industrial Engineer (SIC)",
+      "location": "Manassas, VA - Fab 6",
+      "apply_url": "https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Intern---Industrial-Engineer--SIC-_JR121173",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-22",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "a24fa07a273904f2"
     },
     {
       "company": "KLA",
@@ -14658,7 +14678,7 @@
       "first_seen": "2026-12-19T06:26:48+00:00",
       "last_seen": "2026-12-19T06:26:48+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a7081805855414f6"
     },
     {
@@ -15033,10 +15053,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ac1e548e7bf1cb35"
@@ -15358,7 +15378,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-22T07:45:59+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ae7c510aa1184010"
     },
     {
@@ -15777,8 +15797,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b32d8de874a46da1"
     },
     {
@@ -16273,10 +16293,10 @@
       "tier": 2,
       "tier_reason": "Medtech; Franklin Lakes NJ summer internship program.",
       "area": "",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b81d8453caf0b6bb"
@@ -16617,8 +16637,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-21T07:28:43+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "bc53d7f85a7dbf59"
     },
     {
@@ -17113,10 +17133,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "c11fa2ad9f689c09"
@@ -17720,6 +17740,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "c7754b80cba138ae"
+    },
+    {
+      "company": "Micron Technology",
+      "title": "Equipment Engineer Intern - VMEC",
+      "location": "Manassas, VA - Fab 6",
+      "apply_url": "https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---SHPE_JR114740",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-21",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "c81f184cd16eca3e"
     },
     {
       "company": "BorgWarner",
@@ -19357,8 +19397,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T18:19:24+00:00",
       "last_seen": "2026-12-21T11:17:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "dae65ed8f459a6b7"
     },
     {
@@ -19678,7 +19718,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "deb8c6aa13cb6150"
     },
     {
@@ -20053,10 +20093,10 @@
       "tier": 2,
       "tier_reason": "Medtech headquartered in Deerfield IL (Chicago area).",
       "area": "chicago",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e487c1956310b5bc"
@@ -20797,8 +20837,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T18:19:24+00:00",
       "last_seen": "2026-12-21T11:17:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "ec58b3d2f4cffaf8"
     },
     {
@@ -20837,8 +20877,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "ed05e8a912b437e0"
     },
     {
@@ -20973,10 +21013,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f0246b31153eeff7"
@@ -21293,10 +21333,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T07:45:59+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f3dd7d709fe025d2"
@@ -21433,10 +21473,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f7697e781adebdd5"
@@ -21458,7 +21498,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "f7b38c672a3d7f35"
     },
     {
@@ -21593,10 +21633,10 @@
       "tier": 3,
       "tier_reason": "Northeast utility.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f9ebd8f8e056fd8e"
