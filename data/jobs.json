@@ -413,10 +413,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-19T06:26:48+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "03f80e0be1635089"
@@ -696,9 +696,9 @@
       "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "07219b2e97f46b89"
     },
     {
@@ -1393,10 +1393,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0eb840c427a37254"
@@ -1633,10 +1633,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-23T07:28:41+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "111cfeaa2bca3547"
@@ -1953,10 +1953,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-23T07:28:41+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "1391aa3c47170732"
@@ -3618,7 +3618,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "26abcee2c4e42c9b"
     },
     {
@@ -4516,9 +4516,9 @@
       "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "3195cd675709106d"
     },
     {
@@ -6338,7 +6338,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-22T07:45:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "4958960605e72a1a"
     },
     {
@@ -6878,7 +6878,7 @@
       "first_seen": "2026-12-23T07:28:41+00:00",
       "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4fc4528e93608a5a"
     },
     {
@@ -6893,10 +6893,10 @@
       "tier": 2,
       "tier_reason": "Automotive manufacturing and battery engineering.",
       "area": "",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "4ff7cf7a2532a3a3"
@@ -8757,8 +8757,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-19T17:51:17+00:00",
       "last_seen": "2026-12-22T07:45:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "63eb52a7c7f97f97"
     },
     {
@@ -9437,8 +9437,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-10T07:07:20+00:00",
       "last_seen": "2026-12-10T07:07:20+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "6b2b256cf539e15d"
     },
     {
@@ -10993,10 +10993,10 @@
       "tier": 2,
       "tier_reason": "Automotive manufacturing and battery engineering.",
       "area": "",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "7b01a87c5836b8ae"
@@ -11018,7 +11018,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "7b05775572eec1d2"
     },
     {
@@ -11818,7 +11818,7 @@
       "first_seen": "2026-12-22T07:45:59+00:00",
       "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "87093c2963937b39"
     },
     {
@@ -12073,10 +12073,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "chicago",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "897e9a4f7ef6648f"
@@ -12758,7 +12758,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-22T20:07:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8eca548cb6c5eabe"
     },
     {
@@ -14537,8 +14537,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a23970a1c505fc98"
     },
     {
@@ -14558,7 +14558,7 @@
       "first_seen": "2026-12-22T11:18:18+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a24fa07a273904f2"
     },
     {
@@ -14878,7 +14878,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a731c6d26b40f553"
     },
     {
@@ -15233,10 +15233,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ac1e548e7bf1cb35"
@@ -15553,10 +15553,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-23T07:28:41+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ae54559bda847d60"
@@ -15578,7 +15578,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ae7c510aa1184010"
     },
     {
@@ -15938,7 +15938,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-19T17:51:17+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b2d88924c115d8c3"
     },
     {
@@ -16237,8 +16237,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-16T10:04:23+00:00",
       "last_seen": "2026-12-16T10:04:23+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b50aab3531ca2237"
     },
     {
@@ -17357,8 +17357,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "c11fa2ad9f689c09"
     },
     {
@@ -17496,9 +17496,9 @@
       "posted_at": "2026-12-17",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-18T05:07:15+00:00",
-      "last_seen": "2026-12-21T21:52:19+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "c29e34b75166b708"
     },
     {
@@ -18017,8 +18017,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T11:18:18+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "c81f184cd16eca3e"
     },
     {
@@ -20098,7 +20098,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-22T20:07:56+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "e042a77a26a40710"
     },
     {
@@ -20378,7 +20378,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "e487c1956310b5bc"
     },
     {
@@ -21296,9 +21296,9 @@
       "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "f0246b31153eeff7"
     },
     {
@@ -21613,10 +21613,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T07:45:59+00:00",
-      "last_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f3dd7d709fe025d2"
@@ -21758,7 +21758,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f7697e781adebdd5"
     },
     {
@@ -21916,9 +21916,9 @@
       "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T11:17:09+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "f9ebd8f8e056fd8e"
     },
     {
