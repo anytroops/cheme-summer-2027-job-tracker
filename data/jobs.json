@@ -413,10 +413,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-19",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-19T06:26:48+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "03f80e0be1635089"
@@ -698,7 +698,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "07219b2e97f46b89"
     },
     {
@@ -1393,10 +1393,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-21",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0eb840c427a37254"
@@ -1622,6 +1622,26 @@
       "job_id": "10e7e2d2702acb3d"
     },
     {
+      "company": "Aerospace Corporation",
+      "title": "2027 Operations and Manufacturing Process Undergraduate Intern",
+      "location": "El Segundo, CA",
+      "apply_url": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Operations-and-Manufacturing-Process-Undergraduate-Intern_R017569",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "111cfeaa2bca3547"
+    },
+    {
       "company": "Crane Co.",
       "title": "Manufacturing Engineer Intern",
       "location": "Saddle Brook, New Jersey",
@@ -1700,6 +1720,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "120013430daf3a8e"
+    },
+    {
+      "company": "Tesla",
+      "title": "Internship, Process Engineer, Dry Etch, Terafab (Summer 2027)",
+      "location": "AUSTIN, TX, United States",
+      "apply_url": "https://www.tesla.com/careers/search/job/293107",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "125d90dc836b83c7"
     },
     {
       "company": "REGENT",
@@ -1900,6 +1940,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "1354623a5fed1949"
+    },
+    {
+      "company": "Thermo Fisher Scientific",
+      "title": "Manufacturing Engineer Co-Op",
+      "location": "Marietta Ohio",
+      "apply_url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Marietta-Ohio-USA/Manufacturing-Engineer-Co-Op_R-01380393-1",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "1391aa3c47170732"
     },
     {
       "company": "Bristol Myers Squibb",
@@ -3553,10 +3613,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "26abcee2c4e42c9b"
@@ -3573,10 +3633,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "26e008ee1cdaee78"
@@ -3720,6 +3780,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "2880d233154caabb"
+    },
+    {
+      "company": "ASML",
+      "title": "Internship - Optical Alignment & Metrology Competency Engineer",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship----Optical-Alignment---Metrology-Competency-Engineer_J-00358865",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "28863200a7ff8cfd"
     },
     {
       "company": "Marathon Petroleum",
@@ -3942,26 +4022,6 @@
       "job_id": "2b89c3300e3c403e"
     },
     {
-      "company": "Skyworks Solutions",
-      "title": "Process Engineering Intern",
-      "location": "Richardson, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1443828100",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-24",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "2bafea2c46b1bfb2"
-    },
-    {
       "company": "Entegris",
       "title": "Analytical Chemist Intern",
       "location": "Danbury, CT",
@@ -4180,26 +4240,6 @@
       "status": "closed",
       "misses": 3,
       "job_id": "2dbaa21bb670d810"
-    },
-    {
-      "company": "GlobalFoundries",
-      "title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
-      "location": "USA - New York - Malta",
-      "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604617",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Semiconductor fab in Malta NY; process engineering internships suit ChemE.",
-      "area": "",
-      "posted_at": "2026-12-16",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "2dc304dac4987283"
     },
     {
       "company": "Intel",
@@ -4462,26 +4502,6 @@
       "job_id": "31427f47a6b4d4cd"
     },
     {
-      "company": "ASML",
-      "title": "Internship - Optical Alignment & Metrology Competency Engineer",
-      "location": "Wilton, CT, USA",
-      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Optical-Alignment---Metrology-Competency-Engineer_J-00358860",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 1,
-      "tier_reason": "Lithography leader with process and engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-08",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-22T07:45:59+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "314b3180df85ab8d"
-    },
-    {
       "company": "General Motors",
       "title": "2027 Summer Intern – Manufacturing Tool and Die",
       "location": "Kansas City, Kansas, United...",
@@ -4498,7 +4518,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-22T20:07:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "3195cd675709106d"
     },
     {
@@ -5453,10 +5473,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-21",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3d9e8513087e0917"
@@ -6318,7 +6338,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-22T07:45:59+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4958960605e72a1a"
     },
     {
@@ -6540,6 +6560,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "4b7af0c53316428e"
+    },
+    {
+      "company": "Bloom Energy",
+      "title": "Manufacturing Engineering Intern",
+      "location": "Newark, Delaware",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Fuel cells; materials and process roles.",
+      "area": "",
+      "posted_at": "2026-12-04",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "4b8749e28ade788c"
     },
     {
       "company": "OATEY",
@@ -6813,13 +6853,33 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "4fb7eeb9ae234bfd"
+    },
+    {
+      "company": "General Motors",
+      "title": "2027 Summer Intern – Manufacturing Industrial Engineer",
+      "location": "Spring Hill, Tennessee, United...",
+      "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Spring-Hill-Tennessee-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Industrial-Engineer-_JR-202619456",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Automotive manufacturing and battery engineering.",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "4fc4528e93608a5a"
     },
     {
       "company": "General Motors",
@@ -6833,10 +6893,10 @@
       "tier": 2,
       "tier_reason": "Automotive manufacturing and battery engineering.",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "4ff7cf7a2532a3a3"
@@ -7213,10 +7273,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T07:45:59+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "539f2fcc5707b31a"
@@ -7933,10 +7993,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "5cf5e9e369d749e7"
@@ -8013,10 +8073,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "5d9b2e19bc11c51d"
@@ -8698,7 +8758,7 @@
       "first_seen": "2026-12-19T17:51:17+00:00",
       "last_seen": "2026-12-22T07:45:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "63eb52a7c7f97f97"
     },
     {
@@ -9378,7 +9438,7 @@
       "first_seen": "2026-12-10T07:07:20+00:00",
       "last_seen": "2026-12-10T07:07:20+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "6b2b256cf539e15d"
     },
     {
@@ -10933,10 +10993,10 @@
       "tier": 2,
       "tier_reason": "Automotive manufacturing and battery engineering.",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "7b01a87c5836b8ae"
@@ -10958,7 +11018,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "7b05775572eec1d2"
     },
     {
@@ -11040,26 +11100,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "7cda74de6fbb55f3"
-    },
-    {
-      "company": "Bloom Energy",
-      "title": "Manufacturing Engineering Intern",
-      "location": "Newark, Delaware",
-      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 2,
-      "tier_reason": "Fuel cells; materials and process roles.",
-      "area": "",
-      "posted_at": "2026-12-03",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "7dfea4309c60c51f"
     },
     {
       "company": "TTM Technologies",
@@ -11773,10 +11813,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-21",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T07:45:59+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "87093c2963937b39"
@@ -11893,10 +11933,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "882e6f2017474774"
@@ -12033,10 +12073,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "chicago",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "897e9a4f7ef6648f"
@@ -12718,7 +12758,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-22T20:07:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "8eca548cb6c5eabe"
     },
     {
@@ -13402,26 +13442,6 @@
       "job_id": "95375a445bbe9f17"
     },
     {
-      "company": "Skyworks Solutions",
-      "title": "Characterization Engineering Intern",
-      "location": "Greensboro, United States",
-      "apply_url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444327600",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Semiconductor fabs with process and quality internships.",
-      "area": "",
-      "posted_at": "2026-11-25",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "954b13140f8a7f4b"
-    },
-    {
       "company": "FOX",
       "title": "Manufacturing Engineering Intern",
       "location": "US, MI, Coldwater",
@@ -13680,6 +13700,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "97af991a8e4cf019"
+    },
+    {
+      "company": "ASML",
+      "title": "Internship - Process Engineer ( Optical Cleaning and Contamination Control)",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Process-Engineer---Optical-Cleaning-and-Contamination-Control-_J-00361356",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "97c7346b8749bca1"
     },
     {
       "company": "Lumbermen's",
@@ -14498,7 +14538,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a23970a1c505fc98"
     },
     {
@@ -14518,7 +14558,7 @@
       "first_seen": "2026-12-22T11:18:18+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a24fa07a273904f2"
     },
     {
@@ -14838,7 +14878,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-18T06:49:01+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a731c6d26b40f553"
     },
     {
@@ -15193,10 +15233,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-21",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ac1e548e7bf1cb35"
@@ -15503,6 +15543,26 @@
     },
     {
       "company": "Marmon Holdings",
+      "title": "Production Intern",
+      "location": "Charlottesville, VA",
+      "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Charlottesville-VA/Production-Intern_JR0000047700",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "ae54559bda847d60"
+    },
+    {
+      "company": "Marmon Holdings",
       "title": "Process Engineering Intern",
       "location": "Mt. Pleasant, TX",
       "apply_url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Mt-Pleasant-TX/Process-Engineering-Intern_JR0000047380",
@@ -15513,10 +15573,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-15",
+      "posted_at": "2026-12-16",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ae7c510aa1184010"
@@ -15878,7 +15938,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-19T17:51:17+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "b2d88924c115d8c3"
     },
     {
@@ -16178,7 +16238,7 @@
       "first_seen": "2026-12-16T10:04:23+00:00",
       "last_seen": "2026-12-16T10:04:23+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b50aab3531ca2237"
     },
     {
@@ -16453,10 +16513,10 @@
       "tier": 2,
       "tier_reason": "Medtech; Franklin Lakes NJ summer internship program.",
       "area": "",
-      "posted_at": "2026-12-17",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b81d8453caf0b6bb"
@@ -16882,6 +16942,26 @@
       "job_id": "bd117f3c4ee0403e"
     },
     {
+      "company": "Skyworks Solutions",
+      "title": "Process Engineering Intern",
+      "location": "Richardson, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Richardson-Process-Engineering-Intern-TX-75080/1443841500",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-24",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "bdaa148884a32fab"
+    },
+    {
       "company": "TTM Technologies",
       "title": "Salem Engineering Internship Summer 2027",
       "location": "Salem, NH",
@@ -17278,7 +17358,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "c11fa2ad9f689c09"
     },
     {
@@ -17300,6 +17380,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "c12a5e3ed1733667"
+    },
+    {
+      "company": "Bloom Energy",
+      "title": "Stack Engineering Intern",
+      "location": "San Jose, California",
+      "apply_url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Fuel cells; materials and process roles.",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "c176c1eb854f5731"
     },
     {
       "company": "Entegris",
@@ -17398,7 +17498,7 @@
       "first_seen": "2026-12-18T05:07:15+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "c29e34b75166b708"
     },
     {
@@ -17862,6 +17962,26 @@
       "job_id": "c724e0a49c2fc249"
     },
     {
+      "company": "Tesla",
+      "title": "Internship, Process Engineer, Wet Etch, Terafab (Summer 2027)",
+      "location": "AUSTIN, TX, United States",
+      "apply_url": "https://www.tesla.com/careers/search/job/293108",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "c76a9e00134d82fa"
+    },
+    {
       "company": "Bristol Myers Squibb",
       "title": "Oncology Research Co-op (Undergraduate or Graduate)",
       "location": "Cambridge Crossing - MA - US",
@@ -17898,7 +18018,7 @@
       "first_seen": "2026-12-22T11:18:18+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "c81f184cd16eca3e"
     },
     {
@@ -18100,6 +18220,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "ca833b3196c1c589"
+    },
+    {
+      "company": "GlobalFoundries",
+      "title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
+      "location": "USA - New York - Malta",
+      "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604613",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 2,
+      "tier_reason": "Semiconductor fab in Malta NY; process engineering internships suit ChemE.",
+      "area": "",
+      "posted_at": "2026-12-17",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "caac5715fb04f108"
     },
     {
       "company": "Micron",
@@ -19282,6 +19422,26 @@
       "job_id": "d697dcf895b909c7"
     },
     {
+      "company": "Micron",
+      "title": "Intern - System Engineer, HBM",
+      "location": "Boise, ID - Main Site",
+      "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Memory fabs with process engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "d6caa38af576363b"
+    },
+    {
       "company": "Boston Scientific",
       "title": "Process Development Intern - Arden Hills, MN",
       "location": "United States N/A",
@@ -19862,6 +20022,26 @@
       "job_id": "df6215b522467a3b"
     },
     {
+      "company": "Skyworks Solutions",
+      "title": "Characterization Engineering Intern",
+      "location": "Greensboro, United States",
+      "apply_url": "https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444641100",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Semiconductor fabs with process and quality internships.",
+      "area": "",
+      "posted_at": "2026-11-26",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "dfa4d10ecd58a7b0"
+    },
+    {
       "company": "Crane Co.",
       "title": "Manufacturing Engineer Intern",
       "location": "West Caldwell, New Jersey",
@@ -19918,7 +20098,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-22T20:07:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e042a77a26a40710"
     },
     {
@@ -20198,7 +20378,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e487c1956310b5bc"
     },
     {
@@ -20613,10 +20793,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-16",
+      "posted_at": "2026-12-17",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e83ff84bdffc6081"
@@ -21118,7 +21298,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "f0246b31153eeff7"
     },
     {
@@ -21433,12 +21613,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-21",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T07:45:59+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "f3dd7d709fe025d2"
     },
     {
@@ -21573,10 +21753,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-21",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-22T11:18:18+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f7697e781adebdd5"
@@ -21738,7 +21918,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-22T11:18:18+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "f9ebd8f8e056fd8e"
     },
     {
@@ -22180,6 +22360,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "fe78110a002b5de9"
+    },
+    {
+      "company": "ASML",
+      "title": "Internship - Process Engineer (Optical Coating)",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Process-Engineer--Optical-Coating-_J-00360178",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-23T07:28:41+00:00",
+      "last_seen": "2026-12-23T07:28:41+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "fe79e2469a163833"
     },
     {
       "company": "Ashland",
