@@ -696,9 +696,9 @@
       "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "07219b2e97f46b89"
     },
     {
@@ -1138,7 +1138,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-04T22:13:35+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "0b73d0b7198b7f4b"
     },
     {
@@ -1633,12 +1633,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-23T07:28:41+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "111cfeaa2bca3547"
     },
     {
@@ -2177,8 +2177,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-24T07:39:01+00:00",
       "last_seen": "2026-12-24T07:39:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "1670bbb7e8f35ed2"
     },
     {
@@ -2860,26 +2860,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "1e42e4799b1d5b19"
-    },
-    {
-      "company": "ASML",
-      "title": "Internship - Manufacturing Engineer",
-      "location": "Wilton, CT, USA",
-      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360676",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "manufacturing_operations",
-      "tier": 1,
-      "tier_reason": "Lithography leader with process and engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-11",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-24T07:39:01+00:00",
-      "last_seen": "2026-12-24T07:39:01+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "1e7bc57e2a9c0a13"
     },
     {
       "company": "Jabil",
@@ -3782,26 +3762,6 @@
       "job_id": "2880d233154caabb"
     },
     {
-      "company": "ASML",
-      "title": "Internship - Optical Alignment & Metrology Competency Engineer",
-      "location": "Wilton, CT, USA",
-      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship----Optical-Alignment---Metrology-Competency-Engineer_J-00358865",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 1,
-      "tier_reason": "Lithography leader with process and engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-08",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-25T07:52:50+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "28863200a7ff8cfd"
-    },
-    {
       "company": "Marathon Petroleum",
       "title": "Intern/Co-op - Midstream Natural Gas and NGL Services Chemical/Mechanical/Civil/Petroleum/Electrical Engineering (Summer 2027)",
       "location": "Canonsburg, Pennsylvania; Houston, Texas; Oklahoma City, Oklahoma; Washington, Pennsylvania; Kingfisher, Oklahoma; West Union, West Virginia; Jewett, Ohio; Tulsa, Oklahoma; Cadiz, Ohio; Denver, Colorado; Midland, Texas; Bulger, Pennsylvania; San Antonio, Texas",
@@ -4358,7 +4318,7 @@
       "first_seen": "2026-12-07T15:52:04+00:00",
       "last_seen": "2026-12-07T15:52:04+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "2f78d988f407c314"
     },
     {
@@ -4458,7 +4418,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "30aadf4d9816ada1"
     },
     {
@@ -4502,6 +4462,26 @@
       "job_id": "31427f47a6b4d4cd"
     },
     {
+      "company": "ASML",
+      "title": "Internship - Optical Alignment & Metrology Competency Engineer",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Optical-Alignment---Metrology-Competency-Engineer_J-00358860",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-07",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-25T19:31:59+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "314b3180df85ab8d"
+    },
+    {
       "company": "General Motors",
       "title": "2027 Summer Intern – Manufacturing Tool and Die",
       "location": "Kansas City, Kansas, United...",
@@ -4518,7 +4498,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-25T07:52:50+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "3195cd675709106d"
     },
     {
@@ -5513,10 +5493,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3d9e8513087e0917"
@@ -6137,8 +6117,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-24T07:39:01+00:00",
       "last_seen": "2026-12-24T07:39:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "4664a355e4a7d0df"
     },
     {
@@ -6878,7 +6858,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-25T11:17:05+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4fb7eeb9ae234bfd"
     },
     {
@@ -6918,7 +6898,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-25T07:52:50+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "4ff7cf7a2532a3a3"
     },
     {
@@ -7198,7 +7178,7 @@
       "first_seen": "2026-12-13T14:48:55+00:00",
       "last_seen": "2026-12-13T14:48:55+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "522bb860c2273b8f"
     },
     {
@@ -8113,12 +8093,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-22",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-24T07:39:01+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-25T19:31:59+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "5d9b2e19bc11c51d"
     },
     {
@@ -8798,7 +8778,7 @@
       "first_seen": "2026-12-19T17:51:17+00:00",
       "last_seen": "2026-12-24T07:39:01+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "63eb52a7c7f97f97"
     },
     {
@@ -10658,7 +10638,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-25T11:17:05+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "77682f7e6b92f13e"
     },
     {
@@ -10818,7 +10798,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "7917229c2837df97"
     },
     {
@@ -11038,7 +11018,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-25T07:52:50+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "7b01a87c5836b8ae"
     },
     {
@@ -11140,6 +11120,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "7cda74de6fbb55f3"
+    },
+    {
+      "company": "Dow",
+      "title": "Local College Co-op: Research & Development",
+      "location": "Freeport (TX, USA)",
+      "apply_url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070433",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Benchmark chemical-industry process engineering program.",
+      "area": "",
+      "posted_at": "2026-12-09",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-25T19:31:59+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "7d41d44ef703da09"
     },
     {
       "company": "Bloom Energy",
@@ -11676,9 +11676,9 @@
       "posted_at": "2026-12-04",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-04T11:16:44+00:00",
-      "last_seen": "2026-12-04T11:16:44+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "8499dcfe936a1a7e"
     },
     {
@@ -12138,7 +12138,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-25T07:52:50+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "897e9a4f7ef6648f"
     },
     {
@@ -13598,7 +13598,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-22T20:07:56+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "95a13084f487ad7d"
     },
     {
@@ -14536,9 +14536,9 @@
       "posted_at": "2026-12-09",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-15T11:16:21+00:00",
-      "last_seen": "2026-12-22T20:07:56+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-25T19:31:59+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "a0d77107f04ce773"
     },
     {
@@ -15018,7 +15018,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a81ba151dab12464"
     },
     {
@@ -15293,10 +15293,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ac1e548e7bf1cb35"
@@ -15356,9 +15356,9 @@
       "posted_at": "2026-12-02",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-03T11:16:19+00:00",
-      "last_seen": "2026-12-24T07:39:01+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "acd602b6a75cf90a"
     },
     {
@@ -15982,26 +15982,6 @@
       "job_id": "b2877f754045747a"
     },
     {
-      "company": "Dow",
-      "title": "Local College Co-op: Research & Development",
-      "location": "Freeport (TX, USA)",
-      "apply_url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070347",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 1,
-      "tier_reason": "Benchmark chemical-industry process engineering program.",
-      "area": "",
-      "posted_at": "2026-12-05",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-25T07:52:50+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "b2afae6667172461"
-    },
-    {
       "company": "Infineon Technologies",
       "title": "Internship - Calibration Equipment Engineering",
       "location": "Leominster, MA",
@@ -16260,6 +16240,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "b4494740034247f1"
+    },
+    {
+      "company": "ASML",
+      "title": "Internship - Process Engineer (Metrology, Inspection, and QC)",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00359632",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-25T19:31:59+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b473d102a5e8cb81"
     },
     {
       "company": "Merck",
@@ -16740,6 +16740,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "b979b971b0d9aec9"
+    },
+    {
+      "company": "ASML",
+      "title": "Internship - Manufacturing Engineer",
+      "location": "Wilton, CT, USA",
+      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360678",
+      "source": "ChemE list (NathanYKo/Chem-e)",
+      "source_id": "list:cheme",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 1,
+      "tier_reason": "Lithography leader with process and engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-10",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-25T19:31:59+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b99beb0b3c468be5"
     },
     {
       "company": "Northrop Grumman",
@@ -17333,10 +17353,10 @@
       "tier": 3,
       "tier_reason": "Silicones maker with many process/production intern openings, including Niskayuna NY.",
       "area": "",
-      "posted_at": "2026-11-13",
+      "posted_at": "2026-11-25",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-13T14:48:55+00:00",
-      "last_seen": "2026-12-13T14:48:55+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "bfd0eaa1625da205"
@@ -18097,8 +18117,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-24T07:39:01+00:00",
       "last_seen": "2026-12-24T07:39:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "c7e8204a2697199d"
     },
     {
@@ -18838,7 +18858,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ceea5ae09d7f8be3"
     },
     {
@@ -20062,6 +20082,26 @@
       "job_id": "dd53ab9d5c3bfed6"
     },
     {
+      "company": "Takeda",
+      "title": "Process Data Engineer Intern",
+      "location": "Lexington, MA",
+      "apply_url": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752",
+      "source": "Simplify/Pitt CSC",
+      "source_id": "simplify-summer-2027",
+      "source_url": "https://simplify.jobs/p/aca06bb4-a1c1-4bf1-8bb9-51d7cf8787b3?utm_source=GHList",
+      "role": "general_engineering",
+      "tier": 1,
+      "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
+      "area": "",
+      "posted_at": "2026-12-16",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-25T19:31:59+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "dd72441596f7c47d"
+    },
+    {
       "company": "Stanley Black & Decker",
       "title": "Engineering Intern, Materials – Summer 2027",
       "location": "Towson, MD, United States",
@@ -21138,7 +21178,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e9a733a102db81a0"
     },
     {
@@ -21362,26 +21402,6 @@
       "job_id": "ed2cbccda82fb98a"
     },
     {
-      "company": "ASML",
-      "title": "Internship - Process Engineer (Metrology, Inspection, and QC)",
-      "location": "Wilton, CT, USA",
-      "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00360201",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 1,
-      "tier_reason": "Lithography leader with process and engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-19",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-25T07:52:50+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "edd96453d4b43116"
-    },
-    {
       "company": "Neogen",
       "title": "Engineering Internship - Engineering Equipment & Metrology Improvement Intern",
       "location": "Lexington, KY",
@@ -21496,9 +21516,9 @@
       "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "f0246b31153eeff7"
     },
     {
@@ -22116,9 +22136,9 @@
       "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-25T07:52:50+00:00",
+      "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "f9ebd8f8e056fd8e"
     },
     {
