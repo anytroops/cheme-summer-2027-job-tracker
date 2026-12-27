@@ -238,7 +238,7 @@
       "first_seen": "2026-12-23T19:48:47+00:00",
       "last_seen": "2026-12-27T07:29:20+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "0220a5185cbed957"
     },
     {
@@ -1393,10 +1393,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-27T07:29:20+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0eb840c427a37254"
@@ -1638,7 +1638,7 @@
       "first_seen": "2026-12-23T07:28:41+00:00",
       "last_seen": "2026-12-27T07:29:20+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "111cfeaa2bca3547"
     },
     {
@@ -1957,8 +1957,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-23T07:28:41+00:00",
       "last_seen": "2026-12-26T11:17:47+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "1391aa3c47170732"
     },
     {
@@ -2816,9 +2816,9 @@
       "posted_at": "2026-12-02",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-07T15:52:04+00:00",
-      "last_seen": "2026-12-20T11:18:53+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "1d3a5a78ca35d828"
     },
     {
@@ -4553,10 +4553,10 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-26T07:25:59+00:00",
-      "last_seen": "2026-12-26T07:25:59+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3134ebf9e0a784d9"
@@ -4597,8 +4597,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-26T07:25:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "3195cd675709106d"
     },
     {
@@ -4713,10 +4713,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-24T19:44:40+00:00",
-      "last_seen": "2026-12-27T07:29:20+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3258acd648309ece"
@@ -6293,10 +6293,10 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-26",
+      "posted_at": "2026-11-27",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-06T11:19:24+00:00",
-      "last_seen": "2026-12-26T07:25:59+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "482579225e6d1360"
@@ -6977,8 +6977,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-26T11:17:47+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "4fb7eeb9ae234bfd"
     },
     {
@@ -7017,8 +7017,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-26T07:25:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "4ff7cf7a2532a3a3"
     },
     {
@@ -7413,12 +7413,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-19",
+      "posted_at": "2026-12-20",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-26T07:25:59+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "539f2fcc5707b31a"
     },
     {
@@ -8217,8 +8217,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-26T07:25:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "5d9b2e19bc11c51d"
     },
     {
@@ -9726,8 +9726,8 @@
       "title": "Process Engineer Co-op 2027 (May-Dec)",
       "location": "North Kansas City, MO",
       "apply_url": "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/North-Kansas-City-MO/Process-Engineer-Co-op-2027--May-Dec-_Req-40188-1",
-      "source": "Workday",
-      "source_id": "workday:ingredion/IngredionCareers",
+      "source": "Engineering list (Tracker05)",
+      "source_id": "list:mechanical",
       "source_url": "",
       "role": "process_engineering",
       "tier": 2,
@@ -9736,7 +9736,7 @@
       "posted_at": "2026-10-08",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-27T07:29:20+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "6cdc72901157872c"
@@ -11137,8 +11137,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-26T07:25:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "7b01a87c5836b8ae"
     },
     {
@@ -12137,8 +12137,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-07T03:52:23+00:00",
       "last_seen": "2026-12-20T11:18:53+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "88a89db961ce5ff1"
     },
     {
@@ -12218,7 +12218,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-26T07:25:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "897e9a4f7ef6648f"
     },
     {
@@ -13258,7 +13258,7 @@
       "first_seen": "2026-12-06T13:51:08+00:00",
       "last_seen": "2026-12-20T11:18:53+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "91d7d281330ae054"
     },
     {
@@ -13357,8 +13357,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-06T11:19:24+00:00",
       "last_seen": "2026-12-20T11:18:53+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "9295682cc7650bd9"
     },
     {
@@ -14462,6 +14462,26 @@
       "job_id": "9e3b8011c23dc415"
     },
     {
+      "company": "Schreiber Foods",
+      "title": "Manufacturing Engineer Intern (Summer 2027)",
+      "location": "Grand Rapids, MI",
+      "apply_url": "https://schreiberfoods.wd115.myworkdayjobs.com/en-US/Schreiber_Careers/job/Grand-Rapids-MI/Manufacturing-Engineer-Intern--Summer-2027-_R0039026",
+      "source": "Workday",
+      "source_id": "workday:schreiberfoods/Schreiber_Careers",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 3,
+      "tier_reason": "Dairy manufacturer with R&D internships.",
+      "area": "",
+      "posted_at": "2026-12-22",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-27T11:18:27+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "9e72ea17333ebe2f"
+    },
+    {
       "company": "Granite Construction",
       "title": "Intern - Design Engineer",
       "location": "Vista, California",
@@ -14533,10 +14553,10 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-26",
+      "posted_at": "2026-11-27",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-26T07:25:59+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9f46df4c52908db9"
@@ -15258,7 +15278,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-26T07:25:59+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "a9abc8d178daef47"
     },
     {
@@ -15293,12 +15313,12 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-20",
+      "posted_at": "2026-11-27",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-05T03:52:57+00:00",
-      "last_seen": "2026-12-20T11:18:53+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "a9fb364d4e66c4fa"
     },
     {
@@ -15393,10 +15413,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-27T07:29:20+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ac1e548e7bf1cb35"
@@ -15458,7 +15478,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-25T19:31:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "acd602b6a75cf90a"
     },
     {
@@ -17718,7 +17738,7 @@
       "first_seen": "2026-12-18T05:07:15+00:00",
       "last_seen": "2026-12-26T18:17:22+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "c29e34b75166b708"
     },
     {
@@ -20578,7 +20598,7 @@
       "first_seen": "2026-12-05T03:52:57+00:00",
       "last_seen": "2026-12-26T07:25:59+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e342e831b0ddd635"
     },
     {
@@ -21098,7 +21118,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-27T07:29:20+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e83ff84bdffc6081"
     },
     {
@@ -21933,10 +21953,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T07:45:59+00:00",
-      "last_seen": "2026-12-27T07:29:20+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f3dd7d709fe025d2"
@@ -22033,12 +22053,12 @@
       "tier": 3,
       "tier_reason": "Dairy manufacturer with R&D internships.",
       "area": "",
-      "posted_at": "2026-11-21",
+      "posted_at": "2026-11-27",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-06T11:19:24+00:00",
-      "last_seen": "2026-12-21T21:52:19+00:00",
+      "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "f711b980f2fd17b7"
     },
     {
