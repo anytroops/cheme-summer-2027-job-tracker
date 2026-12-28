@@ -118,7 +118,7 @@
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "008da6f86ae343ec"
     },
     {
@@ -818,7 +818,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "058817af1169139c"
     },
     {
@@ -1798,7 +1798,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "0a7671ef491ec2de"
     },
     {
@@ -1998,7 +1998,7 @@
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "0bc3520a97942fd4"
     },
     {
@@ -2060,6 +2060,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "0cc285a43bc46fc6"
+    },
+    {
+      "company": "GE HealthCare",
+      "title": "Advanced Manufacturing Engineering, Co-op",
+      "location": "Florence, SC",
+      "apply_url": "https://coawp.com/go/366913f7-d248-4b67-940d-fa027c42c6ac?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-20",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "0ce4b6b7180bb36a"
     },
     {
       "company": "Genentech",
@@ -2654,9 +2674,9 @@
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "chicago",
       "posted_at": "2026-12-23",
-      "posted_at_is_estimated": true,
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "117496af45f2e152"
@@ -3262,6 +3282,26 @@
       "job_id": "1592d36bb3635f1d"
     },
     {
+      "company": "Bristol Myers Squibb",
+      "title": "Computational Chemistry – Molecular Design, Intern",
+      "location": "San Diego, CA",
+      "apply_url": "https://coawp.com/go/2c6ab287-354b-4a87-abd2-db20f4b85333?from=github-us-science-health",
+      "source": "Science list (coawp)",
+      "source_id": "list:coawp-science",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Top pharma; New Brunswick and Princeton NJ sites.",
+      "area": "",
+      "posted_at": "2026-12-08",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "15a8f000dde1608f"
+    },
+    {
       "company": "ASML",
       "title": "Internship - G2M & Mechanical Competency Engineer",
       "location": "Wilton, CT, USA",
@@ -3778,7 +3818,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "1853841099856e7a"
     },
     {
@@ -4058,7 +4098,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "1bbe475d5d40bf3d"
     },
     {
@@ -4398,7 +4438,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "1d7d1f14210d85ae"
     },
     {
@@ -5026,17 +5066,17 @@
       "title": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
       "location": "South San Francisco",
       "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
+      "source": "Biotech undergrad list (AugustineVu)",
+      "source_id": "list:biotech-undergrad",
       "source_url": "",
       "role": "rnd",
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-21",
-      "posted_at_is_estimated": true,
+      "posted_at": "",
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "21d59f7ce7750594"
@@ -5238,7 +5278,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "229679885b6f6da0"
     },
     {
@@ -6058,7 +6098,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "28529edafc876381"
     },
     {
@@ -6240,6 +6280,26 @@
       "status": "active",
       "misses": 1,
       "job_id": "29f19c4a74038df9"
+    },
+    {
+      "company": "Jabil",
+      "title": "Engineering, Intern",
+      "location": "Claremont, NH",
+      "apply_url": "https://coawp.com/go/9cbd6d22-795c-4d0e-b96c-6bbe0a1caec0?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 3,
+      "tier_reason": "Contract manufacturing; industrial engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "2a0decfe606127c9"
     },
     {
       "company": "General Motors",
@@ -6838,7 +6898,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "2e71e72440cac0f4"
     },
     {
@@ -6957,8 +7017,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-07T15:52:04+00:00",
       "last_seen": "2026-12-07T15:52:04+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "2f78d988f407c314"
     },
     {
@@ -6998,7 +7058,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "2faf79bce28ab628"
     },
     {
@@ -7338,7 +7398,7 @@
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "323e0a913ea4d5b7"
     },
     {
@@ -7662,6 +7722,26 @@
       "job_id": "3424fd4d8b8b66f2"
     },
     {
+      "company": "Chevron",
+      "title": "2026-2027 Earth Science Intern",
+      "location": "Houston, Texas, United States of America",
+      "apply_url": "https://chevron.wd5.myworkdayjobs.com/en-US/University/job/Houston-Texas-United-States-of-America/XMLNAME-2026-2027-Earth-Science-Intern_R000072409",
+      "source": "Workday",
+      "source_id": "workday:chevron/University",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Top energy employer; high pay for chemical/facilities engineering interns.",
+      "area": "",
+      "posted_at": "2026-11-28",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "3427c77ae391e779"
+    },
+    {
       "company": "AstraZeneca",
       "title": "Summer 2027 Engineering & Facilities Operations Project Support Intern",
       "location": "US - Cambridge Kendall SQ - MA",
@@ -7680,26 +7760,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "34299b36346e4523"
-    },
-    {
-      "company": "Genentech",
-      "title": "2027 Summer Intern - AI Biology & Translation (AIBT)",
-      "location": "South San Francisco",
-      "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130835-1",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "rnd",
-      "tier": 1,
-      "tier_reason": "Top biotech; process development and manufacturing internships.",
-      "area": "",
-      "posted_at": "2026-12-28",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "3431aae4ab6eb558"
     },
     {
       "company": "Daimler Truck",
@@ -7858,7 +7918,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "356acfe6b9a2e64f"
     },
     {
@@ -9218,7 +9278,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3f6ff46e0b3d15cd"
     },
     {
@@ -9260,6 +9320,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "40196eebf587029d"
+    },
+    {
+      "company": "Philips",
+      "title": "Intern/Co-op - Regulatory Affairs - San Diego, CA - Summer 2027",
+      "location": "San Diego, CA",
+      "apply_url": "https://sawell.app/jobs/intern-co-op-regulatory-affairs-san-diego-ca-summer-2027-at-philips-cj_ac9b2007d3e15339910c7c6e96cee53785544e2c",
+      "source": "US internships (SawellApp)",
+      "source_id": "list:sawell",
+      "source_url": "",
+      "role": "quality",
+      "tier": 2,
+      "tier_reason": "Medtech manufacturing.",
+      "area": "",
+      "posted_at": "2026-12-24",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "4025c982806b4a2b"
     },
     {
       "company": "Mars",
@@ -9858,7 +9938,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "45663849895007fe"
     },
     {
@@ -11598,7 +11678,7 @@
       "first_seen": "2026-12-13T14:48:55+00:00",
       "last_seen": "2026-12-13T14:48:55+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "522bb860c2273b8f"
     },
     {
@@ -12218,7 +12298,7 @@
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "564c86a68016e018"
     },
     {
@@ -12358,7 +12438,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "57df261669dbdc15"
     },
     {
@@ -12438,7 +12518,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "583469024fd44c39"
     },
     {
@@ -12518,7 +12598,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "597b37320379f49c"
     },
     {
@@ -13018,7 +13098,7 @@
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "5d1ae6312e798705"
     },
     {
@@ -13393,10 +13473,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-11",
-      "posted_at_is_estimated": true,
+      "posted_at": "2026-12-10",
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "5f1f2379f0d95be6"
@@ -13738,7 +13818,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "619b28ab431c9b8e"
     },
     {
@@ -13900,6 +13980,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "61fc05e0d87596bc"
+    },
+    {
+      "company": "Corsair",
+      "title": "Process Engineering, Intern",
+      "location": "Los Angeles, CA",
+      "apply_url": "https://coawp.com/go/a613a85d-6a45-4b46-8880-f9244dfb4a13?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-18",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "623e55b9467aedee"
     },
     {
       "company": "Fortive",
@@ -14300,6 +14400,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "6696fbfe05e2fa77"
+    },
+    {
+      "company": "StandardAero",
+      "title": "Engineering – Process Engineering, Co-op",
+      "location": "Dallas, TX",
+      "apply_url": "https://coawp.com/go/80d896b7-49da-4536-b890-1f70bdd870be?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-17",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "6699513af96154f3"
     },
     {
       "company": "Ingredion",
@@ -14938,7 +15058,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "6af4e5e0e6938994"
     },
     {
@@ -15218,7 +15338,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "6d48a50907e2955a"
     },
     {
@@ -15878,7 +15998,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "7319b278451382ea"
     },
     {
@@ -16218,7 +16338,7 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "74e1bc4ce73e703b"
     },
     {
@@ -16340,6 +16460,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "755604849bcb1c42"
+    },
+    {
+      "company": "Genentech",
+      "title": "2027 Summer Intern - AI Biology & Translation (AIBT)",
+      "location": "South San Francisco",
+      "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Translation---AI-for-Biology-Translation--AIBT-_202612-131456",
+      "source": "Biotech undergrad list (AugustineVu)",
+      "source_id": "list:biotech-undergrad",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Top biotech; process development and manufacturing internships.",
+      "area": "",
+      "posted_at": "",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "758f490e4801a59a"
     },
     {
       "company": "Moog",
@@ -16678,7 +16818,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "770d1b7d2d8a3099"
     },
     {
@@ -16742,6 +16882,26 @@
       "job_id": "773e9aa72d1bb09a"
     },
     {
+      "company": "ABB",
+      "title": "Lean Challenge Manufacturing, Intern",
+      "location": "Selmer, TN",
+      "apply_url": "https://coawp.com/go/7f55d358-a07c-48f2-bba6-347dec6ccbee?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "77440c431ad7a734"
+    },
+    {
       "company": "Skyworks Solutions",
       "title": "Applications Engineering Intern",
       "location": "Greensboro, United States",
@@ -16760,26 +16920,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "7760c87820e44aa2"
-    },
-    {
-      "company": "Jabil",
-      "title": "Engineering Intern",
-      "location": "Claremont, NH",
-      "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/Engineering-Intern_J2472167",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 3,
-      "tier_reason": "Contract manufacturing; industrial engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-21",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-28T08:19:22+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "77682f7e6b92f13e"
     },
     {
       "company": "Cummins",
@@ -17098,8 +17238,28 @@
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "7982601ee6ef341d"
+    },
+    {
+      "company": "Eversource Energy",
+      "title": "Engineering – Asset Management, Intern",
+      "location": "Hartford, CT",
+      "apply_url": "https://coawp.com/go/7a8c45f3-9191-4a38-8923-5ea00e322e17?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 3,
+      "tier_reason": "Northeast utility.",
+      "area": "",
+      "posted_at": "2026-12-15",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "7989371ea4147e6c"
     },
     {
       "company": "ASML",
@@ -18756,9 +18916,9 @@
       "posted_at": "2026-11-13",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "87542a589d28db4a"
     },
     {
@@ -19138,7 +19298,7 @@
       "first_seen": "2026-12-22T07:45:59+00:00",
       "last_seen": "2026-12-22T07:45:59+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "89d1320eaea1eefc"
     },
     {
@@ -19282,6 +19442,26 @@
       "job_id": "8a784699d3cf1874"
     },
     {
+      "company": "CACI International Inc",
+      "title": "Optical Coating Engineering Intern - Summer 2027",
+      "location": "Danbury, CT",
+      "apply_url": "https://sawell.app/jobs/optical-coating-engineering-intern-summer-2027-at-caci-international-inc-cj_b26716ee5a46b418d913c95a331bbc835b4c74dc",
+      "source": "US internships (SawellApp)",
+      "source_id": "list:sawell",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-24",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "8aa53e45f1bdaf1e"
+    },
+    {
       "company": "Nordstrom",
       "title": "Supply Chain Operations Industrial Engineer - Corporate Internship - Summer 2027 - Riverside, CA",
       "location": "Riverside, CA",
@@ -19418,7 +19598,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "8b979c16ae533e41"
     },
     {
@@ -19440,6 +19620,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "8bb280ef2851ba7b"
+    },
+    {
+      "company": "VAST",
+      "title": "Space Food Systems, Intern",
+      "location": "Long Beach, CA",
+      "apply_url": "https://coawp.com/go/06f57b41-96a0-4d49-b598-d366de91d59a?from=github-us-science-health",
+      "source": "Science list (coawp)",
+      "source_id": "list:coawp-science",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "8be55c4f89d539a3"
     },
     {
       "company": "Vertex",
@@ -20783,20 +20983,20 @@
     },
     {
       "company": "Genentech",
-      "title": "2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development...",
+      "title": "2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development Sciences",
       "location": "South San Francisco",
       "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-133190",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
+      "source": "Biotech undergrad list (AugustineVu)",
+      "source_id": "list:biotech-undergrad",
       "source_url": "",
       "role": "rnd",
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-24",
-      "posted_at_is_estimated": true,
+      "posted_at": "",
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "93b251ad7d64b89c"
@@ -21718,7 +21918,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "99bf0d5b1b5509c8"
     },
     {
@@ -21778,7 +21978,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "9ac10975281d9290"
     },
     {
@@ -21794,9 +21994,9 @@
       "tier_reason": "",
       "area": "",
       "posted_at": "2026-12-26",
-      "posted_at_is_estimated": true,
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9ad2d64a0d52403f"
@@ -22994,9 +23194,9 @@
       "tier_reason": "",
       "area": "",
       "posted_at": "2026-12-07",
-      "posted_at_is_estimated": true,
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "a2577788e50295dd"
@@ -23098,7 +23298,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a327decd329bdb54"
     },
     {
@@ -23717,8 +23917,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a81ba151dab12464"
     },
     {
@@ -24438,7 +24638,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "adcd171d48fcc87d"
     },
     {
@@ -25198,7 +25398,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-23T19:48:47+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b2d88924c115d8c3"
     },
     {
@@ -25258,7 +25458,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b2f608e67924fdd3"
     },
     {
@@ -26078,7 +26278,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b8524d49958a5b29"
     },
     {
@@ -26120,6 +26320,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "b866547fecf44102"
+    },
+    {
+      "company": "ABB",
+      "title": "Manufacturing Engineering, Intern",
+      "location": "Jonesboro, AR",
+      "apply_url": "https://coawp.com/go/b8cd944c-a891-4d91-85d6-d01d07964bd5?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-13",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "b8932b905ca31e85"
     },
     {
       "company": "Entegris",
@@ -26838,7 +27058,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "be536c9a867a1e90"
     },
     {
@@ -26938,7 +27158,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "bec2f2a9da68f466"
     },
     {
@@ -27073,10 +27293,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-28",
-      "posted_at_is_estimated": true,
+      "posted_at": "2026-12-27",
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "bf9891bd178c510b"
@@ -27113,10 +27333,10 @@
       "tier": 3,
       "tier_reason": "Silicones maker with many process/production intern openings, including Niskayuna NY.",
       "area": "",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-28",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-13T14:48:55+00:00",
-      "last_seen": "2026-12-25T19:31:59+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "bfd0eaa1625da205"
@@ -27498,7 +27718,7 @@
       "first_seen": "2026-12-18T05:07:15+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "c29e34b75166b708"
     },
     {
@@ -28380,6 +28600,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "c86e77ad6db4c134"
+    },
+    {
+      "company": "Crane",
+      "title": "Industrial Engineering, Intern",
+      "location": "Lynnwood, WA",
+      "apply_url": "https://coawp.com/go/452ab5d6-8824-4868-abeb-6d99a28c6309?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-20",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "c873837076e83223"
     },
     {
       "company": "Jabil",
@@ -29878,7 +30118,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "d2dfbb9c084c8d94"
     },
     {
@@ -29898,7 +30138,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "d2ee3ab48244dee9"
     },
     {
@@ -29978,7 +30218,7 @@
       "first_seen": "2026-12-09T11:17:01+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "d3ed37a627892342"
     },
     {
@@ -30120,6 +30360,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "d4cc7f4b57fadd0f"
+    },
+    {
+      "company": "Stantec",
+      "title": "Sustainability – Buildings, Intern",
+      "location": "Denver, CO",
+      "apply_url": "https://coawp.com/go/0cf78f3c-cd8c-471a-870e-07b121b44e35?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "ehs_sustainability",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "d4d326c112858ff2"
     },
     {
       "company": "New York ISO",
@@ -30286,17 +30546,17 @@
       "title": "Summer Research Intern - Analytical Chemistry (Mass Spectrometry)",
       "location": "South San Francisco",
       "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Research-Intern---Analytical-Chemistry--Mass-Spectrometry-_202612-133068",
-      "source": "Internships list (zapplyjobs)",
-      "source_id": "list:zapply",
+      "source": "Biotech undergrad list (AugustineVu)",
+      "source_id": "list:biotech-undergrad",
       "source_url": "",
       "role": "rnd",
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-23",
-      "posted_at_is_estimated": true,
+      "posted_at": "",
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d5b1032a43b157c3"
@@ -30374,9 +30634,9 @@
       "tier_reason": "",
       "area": "",
       "posted_at": "2026-12-28",
-      "posted_at_is_estimated": true,
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d65c9080611020d6"
@@ -30558,7 +30818,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "d77eb5cfc2f5e503"
     },
     {
@@ -30738,7 +30998,7 @@
       "first_seen": "2026-12-08T11:17:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "d9cb9fc2dc24622e"
     },
     {
@@ -30838,7 +31098,7 @@
       "first_seen": "2026-12-24T19:44:40+00:00",
       "last_seen": "2026-12-24T19:44:40+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "da923340bf900405"
     },
     {
@@ -31058,7 +31318,7 @@
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "dbce66e096c26f70"
     },
     {
@@ -31118,7 +31378,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "dccd94f05a9094fd"
     },
     {
@@ -32018,7 +32278,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "e3a415b39db08115"
     },
     {
@@ -32922,6 +33182,26 @@
       "job_id": "e9a733a102db81a0"
     },
     {
+      "company": "Schweitzer Engineering Laboratories",
+      "title": "Engineering, Intern",
+      "location": "Lakewood, CO",
+      "apply_url": "https://coawp.com/go/9427252f-c7a2-4b9f-a173-8c8833a2d355?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-20",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "e9b2c5b8f0db16a7"
+    },
+    {
       "company": "Lumentum",
       "title": "Internship - Field Application Engineer",
       "location": "USA - CA - San Jose (Ridder)",
@@ -33773,10 +34053,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-24",
-      "posted_at_is_estimated": true,
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f2d947ea6084e745"
@@ -35194,9 +35474,9 @@
       "tier_reason": "",
       "area": "",
       "posted_at": "2026-12-26",
-      "posted_at_is_estimated": true,
+      "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ff46564e64ac1443"
