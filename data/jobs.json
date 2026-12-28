@@ -117,8 +117,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "008da6f86ae343ec"
     },
     {
@@ -818,7 +818,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "058817af1169139c"
     },
     {
@@ -1797,8 +1797,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "0a7671ef491ec2de"
     },
     {
@@ -1997,8 +1997,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "0bc3520a97942fd4"
     },
     {
@@ -2078,7 +2078,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "0ce4b6b7180bb36a"
     },
     {
@@ -2617,8 +2617,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-23T07:28:41+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "111cfeaa2bca3547"
     },
     {
@@ -2678,7 +2678,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "117496af45f2e152"
     },
     {
@@ -3298,7 +3298,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "15a8f000dde1608f"
     },
     {
@@ -3817,8 +3817,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "1853841099856e7a"
     },
     {
@@ -4097,8 +4097,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "1bbe475d5d40bf3d"
     },
     {
@@ -4258,7 +4258,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "1ca7d48e89886bee"
     },
     {
@@ -4437,8 +4437,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "1d7d1f14210d85ae"
     },
     {
@@ -5066,17 +5066,17 @@
       "title": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
       "location": "South San Francisco",
       "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986",
-      "source": "Biotech undergrad list (AugustineVu)",
-      "source_id": "list:biotech-undergrad",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
       "source_url": "",
       "role": "rnd",
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "",
-      "posted_at_is_estimated": false,
+      "posted_at": "2026-12-21",
+      "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "21d59f7ce7750594"
@@ -5277,8 +5277,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "229679885b6f6da0"
     },
     {
@@ -5498,7 +5498,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "240a9c8655b47680"
     },
     {
@@ -6097,8 +6097,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "28529edafc876381"
     },
     {
@@ -6280,26 +6280,6 @@
       "status": "active",
       "misses": 1,
       "job_id": "29f19c4a74038df9"
-    },
-    {
-      "company": "Jabil",
-      "title": "Engineering, Intern",
-      "location": "Claremont, NH",
-      "apply_url": "https://coawp.com/go/9cbd6d22-795c-4d0e-b96c-6bbe0a1caec0?from=github-us-engineering",
-      "source": "Engineering list (coawp)",
-      "source_id": "list:coawp-engineering",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 3,
-      "tier_reason": "Contract manufacturing; industrial engineering internships.",
-      "area": "",
-      "posted_at": "2026-12-15",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-28T19:46:28+00:00",
-      "last_seen": "2026-12-28T19:46:28+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "2a0decfe606127c9"
     },
     {
       "company": "General Motors",
@@ -6897,8 +6877,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "2e71e72440cac0f4"
     },
     {
@@ -7057,8 +7037,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "2faf79bce28ab628"
     },
     {
@@ -7397,8 +7377,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "323e0a913ea4d5b7"
     },
     {
@@ -7917,8 +7897,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "356acfe6b9a2e64f"
     },
     {
@@ -8662,6 +8642,26 @@
       "job_id": "3a938bd57b266d90"
     },
     {
+      "company": "Takeda",
+      "title": "2027 Summer Internship Program: Manufacturing Science AI/ML Intern",
+      "location": "Round Lake, IL",
+      "apply_url": "https://sawell.app/jobs/2027-summer-internship-program-manufacturing-science-ai-ml-intern-at-takeda-cj_cf2554e308e1cbdb0f13ca07e852e23bdaccf1bd",
+      "source": "US internships (SawellApp)",
+      "source_id": "list:sawell",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 1,
+      "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
+      "area": "chicago",
+      "posted_at": "2026-12-24",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T23:36:12+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "3acdd1a87f559b5d"
+    },
+    {
       "company": "Avery Dennison",
       "title": "Environmental Health & Safety Intern - Summer 2027",
       "location": "Mentor, OH",
@@ -8878,7 +8878,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "3c703a064021315f"
     },
     {
@@ -9277,8 +9277,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "3f6ff46e0b3d15cd"
     },
     {
@@ -9286,17 +9286,17 @@
       "title": "2027 Summer Intern – Single-Cell Epigenomics and Multiomics",
       "location": "South San Francisco",
       "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Single-Cell-Epigenomics-and-Multiomics_202612-132454",
-      "source": "Biotech undergrad list (AugustineVu)",
-      "source_id": "list:biotech-undergrad",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
       "source_url": "",
       "role": "rnd",
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "",
-      "posted_at_is_estimated": false,
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3fd78707bfd6d03d"
@@ -9440,6 +9440,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "40e5ebe8758913c4"
+    },
+    {
+      "company": "SOCOTEC Global",
+      "title": "Laboratory Technician, Co-op",
+      "location": "New York",
+      "apply_url": "https://coawp.com/go/eafee3e7-d841-48e0-8fd8-885ba711fad0?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "nyc",
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T23:36:12+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "4124a9471dd94a84"
     },
     {
       "company": "AbbVie",
@@ -9762,6 +9782,26 @@
       "job_id": "43a6eb66639aaddb"
     },
     {
+      "company": "Genentech",
+      "title": "2027 Summer Intern - Drug Metabolism and Pharmacokinetics",
+      "location": "South San Francisco",
+      "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Drug-Metabolism-and-Pharmacokinetics_202612-132936",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Top biotech; process development and manufacturing internships.",
+      "area": "",
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T23:36:12+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "43aa77d6a22a8cd1"
+    },
+    {
       "company": "Takeda",
       "title": "MSAT Lab Scientist, Intern",
       "location": "Los Angeles, CA",
@@ -9862,6 +9902,26 @@
       "job_id": "4438d762001920a0"
     },
     {
+      "company": "Morton Salt",
+      "title": "Engineering, Co-op",
+      "location": "Louisiana",
+      "apply_url": "https://coawp.com/go/a13acaf5-3936-4004-b2d3-13d5bc58d0cc?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 3,
+      "tier_reason": "Salt producer headquartered in Chicago.",
+      "area": "",
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-28T23:36:12+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "4448b0f0e5d0775a"
+    },
+    {
       "company": "Ralliant",
       "title": "Hardware Verification Engineer Co-op",
       "location": "Solon, OH",
@@ -9937,8 +9997,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "45663849895007fe"
     },
     {
@@ -11642,26 +11702,6 @@
       "job_id": "51ea19541d04eacc"
     },
     {
-      "company": "Conagra Brands",
-      "title": "Engineering Internship",
-      "location": "Russellville, Arkansas",
-      "apply_url": "https://conagrabrands.wd1.myworkdayjobs.com/en-US/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859",
-      "source": "Workday",
-      "source_id": "workday:conagrabrands/Careers_US",
-      "source_url": "",
-      "role": "general_engineering",
-      "tier": 2,
-      "tier_reason": "Chicago-headquartered; R&D internships in Chicago.",
-      "area": "",
-      "posted_at": "2026-11-25",
-      "posted_at_is_estimated": true,
-      "first_seen": "2026-12-07T11:17:58+00:00",
-      "last_seen": "2026-12-07T11:17:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "51f8db5a912f9d24"
-    },
-    {
       "company": "Momentive",
       "title": "Summer 2027 Intern - Logistics Optimization",
       "location": "US NY Niskayuna",
@@ -11720,6 +11760,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "5283597670ce67c8"
+    },
+    {
+      "company": "Smiths Group",
+      "title": "Customer Reliability Engineer Intern (PT)",
+      "location": "Port Arthur, TX",
+      "apply_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000169175189",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T23:36:12+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "52a3a7f68dfc1118"
     },
     {
       "company": "Revolution Medicines",
@@ -12058,7 +12118,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "54dad949ec80fcd3"
     },
     {
@@ -12297,8 +12357,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "564c86a68016e018"
     },
     {
@@ -12437,8 +12497,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "57df261669dbdc15"
     },
     {
@@ -12517,8 +12577,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "583469024fd44c39"
     },
     {
@@ -12597,8 +12657,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "597b37320379f49c"
     },
     {
@@ -13058,7 +13118,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "5cf5e9e369d749e7"
     },
     {
@@ -13097,8 +13157,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-04T22:13:35+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "5d1ae6312e798705"
     },
     {
@@ -13178,7 +13238,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-28T11:16:20+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "5d9b2e19bc11c51d"
     },
     {
@@ -13817,8 +13877,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "619b28ab431c9b8e"
     },
     {
@@ -13998,7 +14058,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "623e55b9467aedee"
     },
     {
@@ -14418,7 +14478,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "6699513af96154f3"
     },
     {
@@ -15058,7 +15118,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "6af4e5e0e6938994"
     },
     {
@@ -15337,8 +15397,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "6d48a50907e2955a"
     },
     {
@@ -15997,8 +16057,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "7319b278451382ea"
     },
     {
@@ -16337,8 +16397,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "74e1bc4ce73e703b"
     },
     {
@@ -16817,8 +16877,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "770d1b7d2d8a3099"
     },
     {
@@ -16920,6 +16980,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "7760c87820e44aa2"
+    },
+    {
+      "company": "Jabil",
+      "title": "Engineering Intern",
+      "location": "Claremont, NH",
+      "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/Engineering-Intern_J2472167",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 3,
+      "tier_reason": "Contract manufacturing; industrial engineering internships.",
+      "area": "",
+      "posted_at": "2026-12-21",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T23:36:12+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "77682f7e6b92f13e"
     },
     {
       "company": "Cummins",
@@ -17237,8 +17317,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-02T02:48:12+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "7982601ee6ef341d"
     },
     {
@@ -17258,7 +17338,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "7989371ea4147e6c"
     },
     {
@@ -17780,26 +17860,6 @@
       "status": "active",
       "misses": 0,
       "job_id": "7d63df8d9afbd6e0"
-    },
-    {
-      "company": "TTM Technologies",
-      "title": "Process Engineer Intern (Summer 2027)",
-      "location": "Syracuse, NY",
-      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Process-Engineer-Intern--Summer-2027-_R18102",
-      "source": "Workday",
-      "source_id": "workday:ttmtech/jobs",
-      "source_url": "",
-      "role": "process_engineering",
-      "tier": 3,
-      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
-      "area": "",
-      "posted_at": "2026-09-21",
-      "posted_at_is_estimated": false,
-      "first_seen": "2026-12-01T19:44:58+00:00",
-      "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 0,
-      "job_id": "7e0592b3fefb1320"
     },
     {
       "company": "onsemi",
@@ -19218,7 +19278,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "897e9a4f7ef6648f"
     },
     {
@@ -19297,8 +19357,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-22T07:45:59+00:00",
       "last_seen": "2026-12-22T07:45:59+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "89d1320eaea1eefc"
     },
     {
@@ -19458,7 +19518,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "8aa53e45f1bdaf1e"
     },
     {
@@ -19597,8 +19657,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "8b979c16ae533e41"
     },
     {
@@ -19638,7 +19698,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "8be55c4f89d539a3"
     },
     {
@@ -21917,8 +21977,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "99bf0d5b1b5509c8"
     },
     {
@@ -21977,8 +22037,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-02T02:48:12+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "9ac10975281d9290"
     },
     {
@@ -23297,8 +23357,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a327decd329bdb54"
     },
     {
@@ -23840,6 +23900,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "a75c4311566417d4"
+    },
+    {
+      "company": "TTM Technologies",
+      "title": "Process Engineer Intern (Summer 2027)",
+      "location": "Syracuse, NY",
+      "apply_url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Process-Engineer-Intern--Summer-2027-_R19852",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "process_engineering",
+      "tier": 3,
+      "tier_reason": "Electronics manufacturer with process engineering internships in NY (Syracuse, Farmingdale).",
+      "area": "",
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T23:36:12+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "a7c8960fd30a8117"
     },
     {
       "company": "Entegris",
@@ -24637,8 +24717,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "adcd171d48fcc87d"
     },
     {
@@ -25397,8 +25477,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-23T19:48:47+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b2d88924c115d8c3"
     },
     {
@@ -25457,8 +25537,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b2f608e67924fdd3"
     },
     {
@@ -25778,7 +25858,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "b524c7bc37f7e198"
     },
     {
@@ -26277,8 +26357,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b8524d49958a5b29"
     },
     {
@@ -26338,7 +26418,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "b8932b905ca31e85"
     },
     {
@@ -27057,8 +27137,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "be536c9a867a1e90"
     },
     {
@@ -27157,8 +27237,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "bec2f2a9da68f466"
     },
     {
@@ -27638,7 +27718,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "c20e4a72d18d529e"
     },
     {
@@ -27706,8 +27786,8 @@
       "title": "US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)",
       "location": "USA - Vermont - Essex Junction",
       "apply_url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656",
-      "source": "ChemE list (NathanYKo/Chem-e)",
-      "source_id": "list:cheme",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
       "source_url": "",
       "role": "manufacturing_operations",
       "tier": 2,
@@ -27716,9 +27796,9 @@
       "posted_at": "2026-12-17",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-18T05:07:15+00:00",
-      "last_seen": "2026-12-28T08:19:22+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "c29e34b75166b708"
     },
     {
@@ -28618,7 +28698,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "c873837076e83223"
     },
     {
@@ -29133,10 +29213,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "cc6e16b7a9c4c898"
@@ -29160,6 +29240,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "cc7b80062d34e41e"
+    },
+    {
+      "company": "Conagra Brands",
+      "title": "Engineering Internship",
+      "location": "Russellville, Arkansas",
+      "apply_url": "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Chicago-headquartered; R&D internships in Chicago.",
+      "area": "",
+      "posted_at": "2026-12-28",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-28T23:36:12+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "cc8577d3b338281c"
     },
     {
       "company": "Samsung Semiconductor",
@@ -30117,8 +30217,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d2dfbb9c084c8d94"
     },
     {
@@ -30137,8 +30237,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d2ee3ab48244dee9"
     },
     {
@@ -30217,8 +30317,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-09T11:17:01+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d3ed37a627892342"
     },
     {
@@ -30378,7 +30478,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "d4d326c112858ff2"
     },
     {
@@ -30546,17 +30646,17 @@
       "title": "Summer Research Intern - Analytical Chemistry (Mass Spectrometry)",
       "location": "South San Francisco",
       "apply_url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Research-Intern---Analytical-Chemistry--Mass-Spectrometry-_202612-133068",
-      "source": "Biotech undergrad list (AugustineVu)",
-      "source_id": "list:biotech-undergrad",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
       "source_url": "",
       "role": "rnd",
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "",
-      "posted_at_is_estimated": false,
+      "posted_at": "2026-12-23",
+      "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:46:28+00:00",
+      "last_seen": "2026-12-28T23:36:12+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d5b1032a43b157c3"
@@ -30817,8 +30917,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d77eb5cfc2f5e503"
     },
     {
@@ -30997,8 +31097,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-08T11:17:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d9cb9fc2dc24622e"
     },
     {
@@ -31097,8 +31197,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-24T19:44:40+00:00",
       "last_seen": "2026-12-24T19:44:40+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "da923340bf900405"
     },
     {
@@ -31317,8 +31417,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T05:44:25+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "dbce66e096c26f70"
     },
     {
@@ -31377,8 +31477,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "dccd94f05a9094fd"
     },
     {
@@ -32158,7 +32258,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e2cd0550343c16c0"
     },
     {
@@ -32277,8 +32377,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-09T02:55:35+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "e3a415b39db08115"
     },
     {
@@ -33198,7 +33298,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "e9b2c5b8f0db16a7"
     },
     {
@@ -33718,7 +33818,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f0246b31153eeff7"
     },
     {
@@ -34058,7 +34158,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:46:28+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f2d947ea6084e745"
     },
     {
@@ -34737,8 +34837,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "f9ebd8f8e056fd8e"
     },
     {
