@@ -3,7 +3,7 @@ import io
 import json
 import unittest
 
-from tracker.applied import is_applied, load_applied, loose_key
+from tracker.applied import is_applied, load_applied, loose_key, parse_applied_csv, sheet_csv_url
 from tracker.models import Job
 from tracker.pipeline import qualify_jobs
 
@@ -45,6 +45,13 @@ class AppliedTests(unittest.TestCase):
         with contextlib.redirect_stdout(output):
             self.assertEqual(load_applied("Contoso, Secret Role"), [])
         self.assertNotIn("Contoso", output.getvalue())
+
+    def test_reads_a_google_sheet_link(self) -> None:
+        self.assertEqual(sheet_csv_url("https://docs.google.com/spreadsheets/d/abc_1-2/edit?gid=77#gid=77"),
+                         "https://docs.google.com/spreadsheets/d/abc_1-2/export?format=csv&gid=77")
+        text = "Company,Stage,Role,Location\nContoso,Applied,\"Engineer, Coatings\",0\n,Applied,,0\n"
+        self.assertEqual(parse_applied_csv(text), [_row("Contoso", "Engineer, Coatings")])
+        self.assertEqual(parse_applied_csv("<html>Sign in</html>"), [])
 
     def test_aggregator_copy_of_a_direct_listing_is_dropped(self) -> None:
         self.assertEqual(loose_key(_job("Contoso", "Process Engineer, Intern")), loose_key(_job("Contoso", "Intern - Process Engineer")))

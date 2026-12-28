@@ -8,7 +8,7 @@ import sys
 from datetime import UTC, datetime
 from pathlib import Path
 
-from .applied import is_applied, load_applied
+from .applied import applied_from_environment, is_applied
 from .config import ROOT, CompanyRule, load_blocklist, load_companies, load_excluded_urls, load_sources
 from .models import Job
 from .normalize import (
@@ -195,7 +195,7 @@ def send_digest(
         if job.apply_url not in excluded
     ]
     sent_keys = set(state.get("sent_keys", []))
-    applied = load_applied(os.environ.get("APPLIED_ROLES", ""))
+    applied = applied_from_environment()
     jobs = [job for job in jobs if not is_applied(job, applied)]
     pending = pending_jobs(jobs, last_sent, sent_keys)
     if sent_keys:

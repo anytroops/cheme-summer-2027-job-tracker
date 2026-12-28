@@ -1,14 +1,18 @@
 """Leave roles that were already applied to out of the email.
 
-The list of applications is private: it comes from a repository secret and is never written to the
-repository or printed, because the repository and its workflow logs are public.
+The list of applications is private: it comes from a repository secret (a link to a Google
+Sheet, or the rows themselves) and is never written to the repository or printed, because the repository and its workflow logs are public.
 """
 from __future__ import annotations
 
+import csv
+import io
 import json
+import os
 import re
 from difflib import SequenceMatcher
 
+from .fetch import fetch_text
 from .models import Job
 from .normalize import normalize_name
 
@@ -147,3 +151,38 @@ def load_applied(raw: str) -> list[dict[str, str]]:
         # Never echo the content: workflow logs are public.
         print("APPLIED_ROLES is not valid JSON; ignoring it.")
         return []
+
+
+def sheet_csv_url(link: str) -> str:
+    """Turn a normal Google Sheets link into its CSV download link."""
+    match = re.search(r"/spreadsheets/d/([\w-]+)", link)
+    if not match:
+        return link.strip()
+    tab = re.search(r"[#?&]gid=(\d+)", link)
+    return f"https://docs.google.com/spreadsheets/d/{match.group(1)}/export?format=csv" + (f"&gid={tab.group(1)}" if tab else "")
+
+
+def parse_applied_csv(text: str) -> list[dict[str, str]]:
+    rows = []
+    for record in csv.DictReader(io.StringIO(text)):
+        row = {(key or "").strip().lower(): (value or "").strip() for key, value in record.items() if isinstance(value, str)}
+        if row.get("company"):
+            location = row.get("location", "")
+            rows.append({"company": row["company"], "role": row.get("role", ""), "location": "" if location in {"0", "TBD"} else location})
+    return rows
+
+
+def applied_from_environment() -> list[dict[str, str]]:
+    rows = load_applied(os.environ.get("APPLIED_ROLES", ""))
+    link = os.environ.get("APPLIED_SHEET_URL", "").strip()
+    if link:
+        try:
+            sheet = parse_applied_csv(fetch_text(sheet_csv_url(link)))
+        except Exception as exc:  # The email still goes out; only the error type is safe to print.
+            print(f"Private skip list: could not be read ({type(exc).__name__}).")
+            return rows
+        print("Private skip list: loaded." if sheet else "Private skip list: no rows found; check that the link opens without signing in.")
+        rows += sheet
+    elif not rows:
+        print("Private skip list: not set up.")
+    return rows

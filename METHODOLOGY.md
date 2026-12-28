@@ -55,7 +55,7 @@ A posting must also:
 
 ## Private skip list
 
-An optional `APPLIED_ROLES` repository secret (JSON rows with `company`, `role`, `location`) keeps matching roles out of the email, including reposts, reworded titles and typos. It is never written to the repository or the logs.
+An optional `APPLIED_SHEET_URL` repository secret (a link-viewable Google Sheet with Company, Role and Location columns, read fresh before each email) keeps matching roles out of the email, including reposts, reworded titles and typos. It is never written to the repository or the logs.
 
 ## Preferred areas
 
