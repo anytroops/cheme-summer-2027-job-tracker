@@ -28,7 +28,7 @@ Companies marked `"manual": true` are good fits whose career sites have no feed 
 
 ## Role types
 
-After user feedback (Dec 2026), the tracker focuses on **R&D and process/manufacturing** roles. Supply chain, procurement, logistics, EHS and general operations roles are no longer included; quality roles are kept only when they are engineering, validation or lab work.
+After user feedback (Dec 2026), the tracker includes anything related to chemical engineering, biomedical, cosmetics chemistry or food work: R&D, lab, process, manufacturing, quality, regulatory, clinical research, environmental and EHS roles, plus data or computational roles with a clear life-science focus. Procurement, general supply chain (clinical supply is kept) and business operations stay out, as do hospital-care and pharmacy-counter roles.
 
 A posting qualifies when its title is an internship or co-op and matches one of these functions:
 
@@ -53,6 +53,10 @@ A posting must also:
 - not be limited to graduate (master's or PhD) students
 - not come from a staffing agency or a blocked company, and not be unpaid
 
+## Private skip list
+
+An optional `APPLIED_ROLES` repository secret (JSON rows with `company`, `role`, `location`) keeps matching roles out of the email, including reposts, reworded titles and typos. It is never written to the repository or the logs.
+
 ## Preferred areas
 
 - **🗽 NYC / NJ metro**: NYC, Long Island, Westchester (Tarrytown, Purchase, Valhalla and more), Fairfield County CT, and all of New Jersey (the pharma and chemicals corridor).
@@ -65,7 +69,9 @@ These roles get their own README sections, sorted by tier then newest, and come 
 - Employer Workday career sites (most large chemical, pharma and food companies use Workday)
 - Community-maintained lists that are refreshed automatically and together cover hundreds of employers:
   - [NathanYKo/Chem-e](https://github.com/NathanYKo/Chem-e) (chemical engineering)
-  - [vinaynarahari/Summer2027-Biotech-Internships](https://github.com/vinaynarahari/Summer2027-Biotech-Internships) (biotech and pharma, including manufacturing, quality and supply chain)
+  - [AugustineVu/summer-2027-biotech-internships](https://github.com/AugustineVu/summer-2027-biotech-internships) (biotech and medical devices, undergraduate)
+  - [dougal-paw/internships-2027](https://github.com/dougal-paw/internships-2027) and [arav-d-patel/summer-2027-internships](https://github.com/arav-d-patel/summer-2027-internships) (all fields, direct employer links)
+  - [coawp-com science](https://github.com/coawp-com/US-Science-Health-Internships-2027), [coawp-com engineering](https://github.com/coawp-com/US-Engineering-Internships-2027) and [SawellApp](https://github.com/SawellApp/US-Summer2027-Internships) (links go through their own site, so they are used only when no other source has the role)
   - [nehaabalaji/Summer-2027-Internship](https://github.com/nehaabalaji/Summer-2027-Internship) (supply chain and operations)
   - [Tracker05/mechanical-engineering-internships](https://github.com/Tracker05/mechanical-engineering-internships) (manufacturing and process roles)
   - The public Simplify Summer 2027 list

@@ -8,6 +8,7 @@ import sys
 from datetime import UTC, datetime
 from pathlib import Path
 
+from .applied import is_applied, load_applied
 from .config import ROOT, CompanyRule, load_blocklist, load_companies, load_excluded_urls, load_sources
 from .models import Job
 from .normalize import (
@@ -20,7 +21,8 @@ from .normalize import (
 )
 from .pipeline import merge_state, qualify_jobs, state_fingerprint
 from .render import render_new_jobs_notification, render_readme
-from .sources import enrich_exact_posted_dates, fetch_all
+from .pipeline import AGGREGATOR_SOURCES
+from .sources import enrich_exact_posted_dates, fetch_all, source_id_for
 from .storage import load_state, write_csv, write_state
 
 
@@ -52,7 +54,12 @@ def update(root: Path, *, fresh: bool = False) -> int:
     previous = [job for job in previous if job.apply_url not in excluded]
     exact_dates_enriched = enrich_exact_posted_dates(current, previous)
     stamp = datetime.now(UTC).isoformat(timespec="seconds")
-    merged = merge_state(current, previous, result.successful_source_ids)
+    # Listings from a source that was removed from the config expire like any other missing listing.
+    config = load_sources(root / "config" / "sources.json")
+    configured = {source_id_for(kind, board) for kind in config if kind != "simplify" for board in config[kind]}
+    configured.add("simplify-summer-2027")
+    retired = {job.source_id for job in previous if job.source_id not in configured}
+    merged = merge_state(current, previous, result.successful_source_ids | retired)
     new_jobs = [
         job
         for job in merged
@@ -188,13 +195,23 @@ def send_digest(
         if job.apply_url not in excluded
     ]
     sent_keys = set(state.get("sent_keys", []))
+    applied = load_applied(os.environ.get("APPLIED_ROLES", ""))
+    jobs = [job for job in jobs if not is_applied(job, applied)]
     pending = pending_jobs(jobs, last_sent, sent_keys)
     if sent_keys:
-        # Keep each daily email short: every NYC/Chicago role plus the 15 best elsewhere.
+        # Keep each daily email short: the 25 best NYC/Chicago roles plus the 15 best elsewhere.
         # Anything not shown stays pending and comes in a later email.
-        near = [job for job in pending if job.area]
-        other = sorted((job for job in pending if not job.area), key=lambda job: (job.tier or 9, job.company.lower()))
-        pending = near + other[:15]
+        # At most three roles per company before moving on, so one employer never fills the whole email.
+        seen: dict[str, int] = {}
+        order: dict[int, int] = {}
+        for job in sorted(
+            pending,
+            key=lambda job: (not job.area, job.source_id in AGGREGATOR_SOURCES, " ai" in f" {job.title.lower()}", job.title.lower()),
+        ):
+            order[id(job)] = seen.get(job.company, 0) // 3
+            seen[job.company] = seen.get(job.company, 0) + 1
+        ranked = sorted(pending, key=lambda job: (order[id(job)], job.tier or 9, job.company.lower()))
+        pending = [job for job in ranked if job.area][:25] + [job for job in ranked if not job.area][:15]
 
     def record_sent() -> None:
         for job in pending:

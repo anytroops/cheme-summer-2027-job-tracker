@@ -21,7 +21,10 @@ ROLE_LABELS = {
 
 ROLE_ORDER = tuple(ROLE_LABELS)
 
-_INTERNSHIP = r"\b(intern|interns|internship|co-?op|summer analyst|summer associate|summer program)\b"
+_INTERNSHIP = (
+    r"\b(intern|interns|internship|internships|co-?op|summer analyst|summer associate|summer program|reu|"
+    r"student|undergraduate research|summer fellow|summer fellowship)\b"
+)
 
 # Titles in these functions are not chemical-engineering roles even if they mention "engineering".
 _EXCLUDED_TITLE = re.compile(
@@ -44,16 +47,56 @@ _EXCLUDED_TITLE = re.compile(
 )
 # A title that mentions one of these is kept even when it also names an excluded discipline.
 _CHEME_OVERRIDE = re.compile(r"\b(chemical|chem|process|materials?|polymer)\b", re.I)
+# Life-science, food, cosmetics and water words also rescue titles that name data, computation or
+# another engineering discipline...
+_SCIENCE_OVERRIDE = re.compile(
+    r"\bbio(?!metric)|chemi(st|cal)|omics\b|genom|protein|\bcell\b|molecular|immunolog|neuro|brain|patholog|pharmacolog|"
+    r"toxicolog|translational|cosmetic|skincare|fragrance|flavou?r|\bfood|beverage|nutrition|formulat|medical device|"
+    r"water (treatment|quality|resources|process|engineer)|wastewater|membrane|drug (product|substance|discovery|development)|"
+    r"\br ?& ?d\b|research (and|&) development|manufacturing (science|quality|process)|environmental|thermal|fluid",
+    re.I,
+)
+# ...but never these, whatever else the title says.
+_HARD_EXCLUDED_TITLE = re.compile(
+    r"\b(marketing|sales|brand|commercial|finance|financial|accounting|audit|tax|treasury|human resources|hr|recruit\w*|"
+    r"talent acquisition|legal|law|paralegal|communications|public affairs|mba|social media|graphic|ux|user experience|"
+    r"software|firmware|embedded|developer|cyber\w*|information technology|it|business intelligence|consult\w*|"
+    r"product manage(ment|r)|electrical|rf|asic|quantum|quantitative research\w*|robotics|construction|"
+    r"nurs(e|es|ing)|pharmacy|pharmcst|pharmacist|radiolog\w*|sonograph\w*|ultrasound|respiratory|physical therap\w*|"
+    r"occupational therap\w*|therapist|extern|dental|dietitian|dietetic|social work\w*|patient (care|access)|"
+    r"surgical (tech\w*|care)|phlebotom\w*|veterinar\w*|counsel\w*|chaplain\w*|medical assistant|clinical (rotation|placement|"
+    r"account|specialty|field)|curriculum|teach\w*|museum|archives?|exhibition\w*|anthropolog\w*)\b",
+    re.I,
+)
+
+# Hospital care, pharmacy-counter, fieldwork and unrelated research roles that share science words.
+_CLINICAL_CARE_TITLE = re.compile(
+    r"\b(nurs(e|es|ing)|pharmacy|pharmcst|pharmacist|radiolog\w*|sonograph\w*|ultrasound|respiratory therap\w*|"
+    r"(physical|occupational|speech|mental health) therap\w*|therapist|extern|dental|dietitian|dietetic|social work\w*|patient care|"
+    r"surgical (tech\w*|care)|phlebotom\w*|veterinar\w*|counsel\w*|chaplain\w*|medical assistant|"
+    r"clinical (rotation|placement|account)|curriculum|teach\w*|museum|archives?|exhibition\w*|anthropolog\w*|quantum|"
+    r"agentic|agents|generative ai|machine learning (scientist|infrastructure|engineer)|radio|traffic|sdet|infotainment|ota|"
+    r"events?|distribution center|(mission|business) operations|post-silicon|podcast|exposition|fire science|"
+    r"library|political|social scien\w*|computer scien\w*|space scien\w*|physics|actuar\w*|econom\w*|equity research|"
+    r"macro research|quantitative research\w*|user research\w*|market research|wildlife|fisher(y|ies)|crop|seed|agronom\w*|grower)\b",
+    re.I,
+)
 
 _ROLE_PATTERNS = (
     ("process_engineering", r"\bchemical\b|\bprocess (engineer|engineering|development|validation|technology|research|sciences?)\b|"
      r"\bscale.?up\b|\btech(nology)? transfer\b|\bms&?t\b|\bmanufacturing science|\bbioprocess|\bupstream\b|"
      r"\bdownstream\b|\brefin(ing|ery)\b|\bcmc\b|\bprocess engineer"),
-    ("quality", r"\bquality\b|\bqa\b|\bqc\b|\bfood safety\b|\bvalidation\b|\bregulatory\b"),
+    ("quality", r"(?<!air )(?<!water )\bquality\b|\bqa\b|\bqc\b|\bfood safety\b|\bvalidation\b|\bregulatory\b"),
     ("supply_chain", r"\bsupply chain\b|\bprocurement\b|\bsourcing\b|\blogistics\b|\bpurchasing\b|\b(demand|supply|production|materials?) planning\b|\bsupplier\b|\bproduct supply\b"),
-    ("ehs_sustainability", r"\benvironmental\b|\behs\b|\beh&s\b|\bhealth,? (and|&) safety\b|\bsustainability\b"),
+    ("ehs_sustainability", r"\benvironmental\b|\behs\b|\beh&s\b|\bhealth,? (and|&) safety\b|\bsustainability\b|\bhse\b|\bair quality\b|"
+     r"\bwater (quality|resources|treatment|engineer\w*|process)|\bwastewater\b|\bremediation\b|\bhydrogeolog"),
     ("rnd", r"\br ?& ?d\b|\bresearch\b|\bproduct development\b|\bformulation|\binnovation\b|\bscientist\b|"
-     r"\bmaterials?\b|\bmetallurg|\bpolymer|\bchemist|\bsensory\b|\blab(oratory)?\b|\bdrug (product|substance)\b|\bpackaging\b|\bclinical\b|\bbioanaly|\banalytical\b"),
+     r"\bmaterials?\b|\bmetallurg|\bpolymer|\bchemist|\bsensory\b|\blab(oratory)?\b|\bdrug (product|substance)\b|\bpackaging\b|\bclinical\b|\bbioanaly|\banalytical\b|"
+     r"\bbio(?!metric)|\bchemi|\bscien(ce|ces|tific)\b|\blaborator|\bgenom|omics\b|\bprotein|\bantibod|\bcell\b|\bgene\b|"
+     r"\bmolecular\b|\bimmunolog|\bneuro|\bbrain\b|\boncolog|\bvaccine|\bpatholog|\bpharmacolog|\btoxicolog|\bpharmac(eutical|okinetic)|"
+     r"\btranslational\b|\bepidemiolog|\bmedical device|\bmedical affairs\b|\bsterili[sz]ation\b|\bassay|\bmicrofluidic|\bdiscovery\b|"
+     r"\bfoods?\b|\bbeverage|\bnutrition|\bculinary\b|\bflavou?r|\bfragrance|\bcosmetic|\bskin ?care\b|\bbeauty\b|\bhair\b|"
+     r"\bmembrane|\bcoatings?\b|\badhesive|\bbatter(y|ies)\b|\bcataly|\bnano|\bplastics?\b|\btechnical development\b|\breu\b"),
     ("manufacturing_operations", r"\bmanufactur|\bproduction\b|\boperations\b|\bplant\b|\breliability\b|\bequipment\b|"
      r"\bindustrial engineer|\bcontinuous improvement\b|\bmaintenance\b|\bfacilities engineer|\bbrewing\b"),
 )
@@ -77,13 +120,18 @@ _US_HINTS = re.compile(
 _FOREIGN_HINTS = re.compile(
     r"\b(canada|ontario|quebec|toronto|united kingdom|uk|england|ireland|germany|france|spain|italy|netherlands|"
     r"belgium|poland|romania|india|singapore|australia|japan|china|hong kong|mexico|brazil|israel|switzerland|"
-    r"sweden|denmark|saudi|egypt|philippines|korea|vietnam|thailand|malaysia|puerto rico)\b",
+    r"sweden|denmark|saudi|egypt|philippines|korea|vietnam|thailand|malaysia|puerto rico|colombia|peru|argentina|"
+    r"costa rica|chile|turkey|turkiye|balikesir|susurluk|nijmegen|taiwan|hsinchu|czech|hungary|austria|portugal|"
+    r"scotland|wales|belgium|norway|finland|mx|ita|are|sgp|deu|fra|nld|gbr|basel|penzberg|mannheim|gent|ghent|geel|osterbro|sterbro|amsterdam(?!,\s*(?:" + _US_STATES + r"|new york|ohio|texas)\b)|"
+    r"cape town|western cape|marcy|lyon|treviso|dubai|emirates|pallavaram|chennai|bangalore|bengaluru|hyderabad|pune|"
+    r"samut prakan|woodlands(?!,\s*(?:" + _US_STATES + r"|new york|ohio|texas)\b)|markham|brampton|waterford(?!,\s*(?:" + _US_STATES + r"|new york|ohio|texas)\b)|limerick|dublin(?!,\s*(?:" + _US_STATES + r"|new york|ohio|texas)\b)|cork|oss|leiden|new zealand|south africa|indonesia|"
+    r"alberta|calgary|vancouver|montreal|ottawa|las condes)\b",
     re.I,
 )
 
 # Preferred metros. "New York" counts unless it is used as a state name (e.g. "Rensselaer, New York").
 _NYC_AREA = re.compile(
-    r"(?<!, )\bnew york\b(?!\s*-\s*\w)|\bnyc\b|\bmanhattan\b(?!\s+beach)|\bbrooklyn\b|\bqueens\b|\bbronx\b|"
+    r"(?<!, )\bnew york\b(?!\s*-\s*\w)|\bnyc\b|\bmanhattan\b(?!\s+beach)|\bbrooklyn\b(?!\s+(park|center))|\bqueens\b|\bbronx\b|"
     r"\bstaten island\b|\blong island\b|\bnew jersey\b|\bnj\b|\bwestchester county\b|\btarrytown\b|"
     r"\bsleepy hollow\b|\bpurchase\b|\bvalhalla\b|\bwhite plains\b|\bpearl river\b|\byonkers\b|"
     r"\bmelville\b|\bfarmingdale\b|\bbohemia\b|\bronkonkoma\b|\bhauppauge\b|\bstamford\b|\bgreenwich\b|"
@@ -157,6 +205,9 @@ def classify_role(title: str, description: str = "") -> str | None:
     if not re.search(_INTERNSHIP, text):
         return None
     if _EXCLUDED_TITLE.search(text) and not _CHEME_OVERRIDE.search(text):
+        if _HARD_EXCLUDED_TITLE.search(text) or not _SCIENCE_OVERRIDE.search(text):
+            return None
+    if _CLINICAL_CARE_TITLE.search(text):
         return None
     for role, pattern in _ROLE_PATTERNS:
         if re.search(pattern, text, re.I):
@@ -168,6 +219,8 @@ def classify_role(title: str, description: str = "") -> str | None:
 
 def requires_graduate_student(title: str, description: str = "") -> bool:
     if "🎓" in title:
+        return True
+    if re.search(r"^\s*md\s*[–-]|\bmd intern|\bpharm\.?\s?d\b|\bmba\b|\bpost-?doc", plain_text(title), re.I):
         return True
 
     advanced_degree = re.compile(
@@ -184,7 +237,7 @@ def requires_graduate_student(title: str, description: str = "") -> bool:
     # Bank programs label graduate-level internships "Summer Associate" or "Internship - Associate".
     if re.search(r"\b(summer|internship)\W+associate\b", title_text, re.I):
         return True
-    if re.search(r"\bgrad(uate)?\s+(intern|internship|co-?op)\b", title_text, re.I):
+    if re.search(r"\bgrad(uate)?\b\W{0,3}(intern|internship|co-?op)\b|^grad\b", title_text, re.I):
         return True
 
     for sentence in re.split(r"[.!?;\n]+", plain_text(description)):
@@ -227,7 +280,8 @@ def is_us_location(location: str, description: str = "") -> bool:
         return False
     if value.lower() in {"remote", "multiple locations", "various"}:
         return True
-    if _FOREIGN_HINTS.search(value) and not _US_HINTS.search(value):
+    folded = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode()
+    if _FOREIGN_HINTS.search(folded) and not _US_HINTS.search(value):
         return False
     if _US_HINTS.search(value) or _NYC_AREA.search(value) or _CHICAGO_AREA.search(value):
         return True
@@ -235,7 +289,7 @@ def is_us_location(location: str, description: str = "") -> bool:
         return True
     # Workday often lists a bare site name ("TARRYTOWN"). U.S. postings carry pay-transparency ranges.
     text = plain_text(description)[:8000]
-    return bool(re.search(r"\$\s?\d", text)) and not _FOREIGN_HINTS.search(value)
+    return bool(re.search(r"\$\s?\d", text)) and not _FOREIGN_HINTS.search(folded)
 
 
 def short_location(location: str, limit: int = 70) -> str:
@@ -292,6 +346,11 @@ def is_blocked_company(name: str, blocked: tuple[str, ...] = ()) -> bool:
     return any(needle == normalize_name(item) for item in blocked)
 
 
+def is_search_page(url: str) -> bool:
+    """Links that open a generic job-search page instead of one posting."""
+    return bool(re.search(r"indeed\.com/(q-|jobs)|internships\.com/browse|linkedin\.com/jobs/(search|[a-z-]+-jobs)|glassdoor\.com/Job/", url, re.I))
+
+
 def is_unpaid(title: str, description: str = "") -> bool:
     text = f"{plain_text(title)} {plain_text(description)[:6000]}"
     return bool(re.search(r"\bunpaid\b|\bvolunteer\b|\bfor academic credit only\b", text, re.I))
@@ -303,25 +362,47 @@ _NON_INDUSTRY_COMPANY = re.compile(
     re.I,
 )
 _SCIENCE_TITLE = re.compile(
-    r"chem|material|polymer|formulat|\blab|bio|pharma|food|product development|r ?& ?d|scien|"
-    r"metallurg|process|clinical|drug|vaccine|analytical|sensory|packaging",
+    r"chem|material|polymer|formulat|\blab(?!s\b)|\bbio(?!metric)|pharma|food|beverage|nutrition|culinary|product development|r ?& ?d|"
+    r"research (and|&) development|metallurg|process|clinical|drug|vaccine|analytical|sensory|packaging|genom|omics\b|protein|"
+    r"molecular|immunolog|neuro|brain|oncolog|patholog|toxicolog|translational|epidemiolog|medical|sterili|assay|microfluid|"
+    r"\bcell\b|\bgene\b|antibod|cosmetic|beauty|skin ?care|fragrance|flavou?r|membrane|coating|adhesive|batter(y|ies)|nano|plastic|"
+    r"life scien|\breu\b",
+    re.I,
+)
+# Company names that make a plain "Research Intern" or "Quality Intern" worth showing.
+_SCIENCE_COMPANY = re.compile(
+    r"\bbio|\w+bio\b|gen(e|ics|omics|ix)\b|therap|pharm|medicine|medical|(?<!lincoln )laborator|chem|material|food|beverage|dairy|"
+    r"cosmetic|beauty|fragrance|flavou?r|skin|nutrition|vaccine|diagnostic|life scien|surgical|water|environment|polymer|plastic|"
+    r"coating|energy|brew|coffee|snack|ingredient|surgery|orthop|clinic|cancer|health sciences",
     re.I,
 )
 
 
 def plausible_unranked(company: str, title: str, role: str) -> bool:
     """Extra checks for companies that are not in the curated list."""
-    if _NON_INDUSTRY_COMPANY.search(plain_text(company)):
+    name, text = plain_text(company), plain_text(title)
+    if _NON_INDUSTRY_COMPANY.search(name):
         return False
-    if role == "rnd" and not _SCIENCE_TITLE.search(plain_text(title)):
-        return False
-    if role == "general_engineering" and not re.search(
-        r"chem|process|material|manufactur|industrial|quality|production|plant|bio|environment|packaging|"
-        r"mechanical|metallurg|polymer|energy|water|food",
-        plain_text(title),
+    if role == "rnd" and not _SCIENCE_TITLE.search(text):
+        return bool(_SCIENCE_COMPANY.search(name))
+    if role == "manufacturing_operations" and not re.search(
+        r"manufactur|industrial|plant|reliability|process|maintenance|continuous improvement|facilit|pilot|"
+        r"production (engineer|tech|super|manage)",
+        text,
         re.I,
     ):
-        return False
+        return bool(_SCIENCE_COMPANY.search(name))
+    if role == "quality" and not re.search(
+        r"engineer|manufactur|process|food|\blab|chem|control|\bqc\b|validation|regulatory|supplier", text, re.I
+    ):
+        return bool(_SCIENCE_COMPANY.search(name))
+    if role == "general_engineering" and not re.search(
+        r"chem|process|material|manufactur|industrial|quality|production|plant|bio|environment|packaging|"
+        r"mechanical|metallurg|polymer|energy|water|food|thermal|fluid|medical|project engineer|r ?& ?d",
+        text,
+        re.I,
+    ):
+        return bool(_SCIENCE_COMPANY.search(name))
     return True
 
 
@@ -333,29 +414,30 @@ _EXCLUDED_SECTION = re.compile(
 )
 
 
-def from_excluded_section(source_id: str, description: str) -> bool:
-    """Community lists group roles under headings; skip whole sections that are clearly not relevant."""
-    return source_id.startswith("list:") and bool(_EXCLUDED_SECTION.search(plain_text(description)[:120]))
+def from_excluded_section(source_id: str, description: str, title: str = "") -> bool:
+    """Community lists group roles under headings; skip sections that are clearly not relevant.
+
+    A title with a clear science word is kept, because these lists often file lab roles under "Data" or "Other".
+    """
+    if not source_id.startswith("list:") or not _EXCLUDED_SECTION.search(plain_text(description)[:120]):
+        return False
+    return not _SCIENCE_OVERRIDE.search(plain_text(title))
 
 
-# User feedback (Dec 2026): the candidate's background fits R&D and process/manufacturing, not operations
-# or supply chain. These roles are dropped; manufacturing and quality titles must look like
-# hands-on engineering or production work rather than business operations.
-PROFILE_ROLES = frozenset({"process_engineering", "rnd", "manufacturing_operations", "quality", "general_engineering"})
+# User feedback (Dec 2026): show anything related to chemical engineering, biomedical, cosmetics chemistry
+# or food work. Business operations, procurement and general supply chain stay out; clinical supply is kept.
+PROFILE_ROLES = frozenset(
+    {"process_engineering", "rnd", "manufacturing_operations", "quality", "general_engineering", "ehs_sustainability"}
+)
 _MANUFACTURING_TITLE = re.compile(
     r"manufactur|production|process|plant|engineer|reliability|equipment|packaging|technician|scale.?up|pilot|continuous improvement", re.I
-)
-_QUALITY_TITLE = re.compile(
-    r"engineer|process|manufactur|validation|\blab|analytical|bioassay|chemist|microbiolog|\bqc\b", re.I
 )
 
 
 def fits_profile(role: str, title: str) -> bool:
     text = plain_text(title)
-    if role not in PROFILE_ROLES:
-        return False
+    if role == "supply_chain":
+        return bool(re.search(r"\bclinical\b|\bdrug\b", text, re.I))
     if role == "manufacturing_operations":
         return bool(_MANUFACTURING_TITLE.search(text))
-    if role == "quality":
-        return bool(_QUALITY_TITLE.search(text))
-    return True
+    return role in PROFILE_ROLES

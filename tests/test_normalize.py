@@ -38,7 +38,6 @@ class NormalizeTests(unittest.TestCase):
             "2027 Finance Internship",
             "Marketing Intern",
             "Summer Intern/Co-op-Mechanical Engineering (2027)",
-            "R&D Biostatistics Intern",
             "Data & AI Engineering Internship",
             "Process Engineer",
             "Workplace Strategy & Planning Analytics Intern",
@@ -49,7 +48,7 @@ class NormalizeTests(unittest.TestCase):
 
     def test_generic_engineering_titles_are_kept(self) -> None:
         self.assertEqual(classify_role("Engineering Internship, Summer 2027"), "general_engineering")
-        self.assertEqual(classify_role("Biomedical Engineering Intern, Imaging"), "general_engineering")
+        self.assertEqual(classify_role("Biomedical Engineering Intern, Imaging"), "rnd")
         self.assertEqual(classify_role("R&D Device Engineer Summer Intern"), "rnd")
         self.assertIsNone(classify_role("Site Reliability Engineer Co-op"))
         self.assertIsNone(classify_role("Network Engineering & Operations Intern"))

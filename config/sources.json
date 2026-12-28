@@ -299,12 +299,6 @@
       "assume_us": true
     },
     {
-      "id": "biotech",
-      "name": "Biotech list (vinaynarahari)",
-      "url": "https://raw.githubusercontent.com/vinaynarahari/Summer2027-Biotech-Internships/main/README.md",
-      "assume_us": true
-    },
-    {
       "id": "supply-chain",
       "name": "Supply chain list (nehaabalaji)",
       "url": "https://raw.githubusercontent.com/nehaabalaji/Summer-2027-Internship/main/README.md",
@@ -320,6 +314,44 @@
       "id": "zapply",
       "name": "Internships list (zapplyjobs)",
       "url": "https://raw.githubusercontent.com/zapplyjobs/Internships-2027/main/README.md",
+      "assume_us": true
+    },
+    {
+      "id": "biotech-undergrad",
+      "name": "Biotech undergrad list (AugustineVu)",
+      "url": "https://raw.githubusercontent.com/AugustineVu/summer-2027-biotech-internships/HEAD/README.md",
+      "assume_us": true
+    },
+    {
+      "id": "us-boards",
+      "name": "US employer boards (dougal-paw)",
+      "url": "https://raw.githubusercontent.com/dougal-paw/internships-2027/HEAD/lists/united-states.md",
+      "assume_us": true
+    },
+    {
+      "id": "arav",
+      "name": "US internships (arav-d-patel)",
+      "url": "https://raw.githubusercontent.com/arav-d-patel/summer-2027-internships/HEAD/README.md",
+      "skip_sections": "marketing|finance|sales|consulting|policy|people and hr|design and creative|software",
+      "assume_us": true
+    },
+    {
+      "id": "coawp-science",
+      "name": "Science list (coawp)",
+      "url": "https://raw.githubusercontent.com/coawp-com/US-Science-Health-Internships-2027/HEAD/README.md",
+      "skip_sections": "healthcare",
+      "assume_us": true
+    },
+    {
+      "id": "coawp-engineering",
+      "name": "Engineering list (coawp)",
+      "url": "https://raw.githubusercontent.com/coawp-com/US-Engineering-Internships-2027/HEAD/README.md",
+      "assume_us": true
+    },
+    {
+      "id": "sawell",
+      "name": "US internships (SawellApp)",
+      "url": "https://raw.githubusercontent.com/SawellApp/US-Summer2027-Internships/HEAD/README.md",
       "assume_us": true
     }
   ]

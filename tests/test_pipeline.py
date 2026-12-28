@@ -81,10 +81,17 @@ class ProfileTests(unittest.TestCase):
             "Operations Intern": False,
             "Supply Chain Intern": False,
             "Procurement Co-op": False,
-            "EHS Summer Intern": False,
-            "Quality Assurance Analyst Intern": False,
+            "EHS Summer Intern": True,
+            "Quality Assurance Analyst Intern": True,
             "2027 Co-op QC Analytical & Bioassay Sciences": True,
             "Continuous Improvement Intern": True,
+            "Translational Data Science Intern": True,
+            "Cosmetic Chemistry Intern": True,
+            "Food Science Intern": True,
+            "Clinical Supply Chain Intern": True,
+            "Registered Nurse Intern": False,
+            "Pharmacy Intern": False,
+            "Biologics Marketing Intern": False,
         }
         raw = [_job(title, url=f"https://example.com/{i}") for i, title in enumerate(titles)]
         kept = {job.title for job in qualify_jobs(raw, rules)}

@@ -210,6 +210,18 @@ def _list_posted_date(value: str, today: date) -> tuple[str, bool]:
     return approx, bool(approx)
 
 
+def _list_location(value: str, assume_us: bool) -> str:
+    from .normalize import _FOREIGN_HINTS, is_us_location
+
+    # "[+2 more postings]", "Hybrid" and "+1" are notes about the listing, not places.
+    location = plain_text(re.sub(r"<sub>.*?</sub>", "", value, flags=re.S))
+    location = re.sub(r"\s*\+\d+$", "", location).strip(" ;")
+    if assume_us and location and not is_us_location(location) and not _FOREIGN_HINTS.search(location):
+        # U.S.-only lists often give a bare city ("Santa Clara").
+        location += ", United States"
+    return location
+
+
 def _header_index(headers: list[str], *names: str) -> int:
     for index, header in enumerate(headers):
         if any(name in header for name in names):
@@ -250,20 +262,31 @@ def parse_community_list(
             if not headers or len(cells) < 3:
                 continue
             company_i = _header_index(headers, "company")
-            title_i = _header_index(headers, "role", "position", "title", "job")
-            location_i = _header_index(headers, "location")
+            title_i = _header_index(headers, "role", "position", "title", "job", "internship")
+            location_i = _header_index(headers, "location", "where")
             link_i = _header_index(headers, "apply", "application", "link")
-            posted_i = _header_index(headers, "posted", "age", "date")
+            posted_i = _header_index(headers, "posted", "age", "date", "up for")
+            term_i = _header_index(headers, "term")
+            status_i = _header_index(headers, "status")
             if min(company_i, title_i, location_i) < 0 or max(company_i, title_i, location_i) >= len(cells):
                 continue
+            term = plain_text(str(cells[term_i]["text"])) if 0 <= term_i < len(cells) else ""
+            wrong_term = re.search(r"\b(winter|spring|fall|autumn)\b", term, re.I) and not re.search("summer", term, re.I)
+            wrong_year = re.search(r"\b20\d\d\b", term) and "2027" not in term
+            status = plain_text(str(cells[status_i]["text"])).lower() if 0 <= status_i < len(cells) else ""
             company = _clean_cell(str(cells[company_i]["text"]))
             if company in {"", "↳"} or company.startswith("↳"):
                 company = previous_company
             else:
                 previous_company = company
-            title = _clean_cell(str(cells[title_i]["text"]))
-            location = plain_text(str(cells[location_i]["text"]))
+            if wrong_term or wrong_year or (status and "open" != status):
+                continue
+            title = _clean_cell(str(cells[title_i]["text"]).replace("\u200b", "").replace("\\|", "|"))
+            title = re.sub(r"\s*_\(\d+ openings\)_", "", title)
+            location = _list_location(str(cells[location_i]["text"]), assume_us)
             links = list(cells[link_i]["links"]) if 0 <= link_i < len(cells) else []
+            if not links:
+                links = list(cells[title_i]["links"])
             if not links:
                 links = [link for cell in cells for link in cell["links"]]
             apply_url = _application_link(links)
@@ -311,7 +334,7 @@ def _markdown_rows(section: str) -> list[list[dict[str, Any]]]:
         for part in parts:
             links = re.findall(r"\]\((https?://[^)\s]+)\)", part) + re.findall(r'href="([^"]+)"', part)
             text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", part)
-            text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text).replace("**", "")
+            text = re.sub(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\([^)]*\)", r"\1", text).replace("**", "")
             cells.append({"text": text, "links": [html.unescape(link) for link in links]})
         rows.append(cells)
     return rows

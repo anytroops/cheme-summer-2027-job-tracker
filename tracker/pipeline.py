@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 
+from .applied import loose_key, same_listing
 from .config import CompanyRule
 from .models import Job
 from .normalize import (
@@ -12,6 +13,7 @@ from .normalize import (
     is_summer_2027,
     fits_profile,
     from_excluded_section,
+    is_search_page,
     is_unpaid,
     plausible_unranked,
     is_us_location,
@@ -31,7 +33,7 @@ def qualify_jobs(
         if is_blocked_company(job.company, blocked):
             continue
         company = match_company(job.company, companies) or CompanyRule(job.company.strip(), 0, "", ())
-        if from_excluded_section(job.source_id, job.description):
+        if from_excluded_section(job.source_id, job.description, job.title):
             continue
         role = classify_role(job.title, job.description)
         if role is None or not company.allows(role):
@@ -46,7 +48,7 @@ def qualify_jobs(
             continue
         if not is_us_location(job.location, job.description):
             continue
-        if is_unpaid(job.title, job.description):
+        if is_unpaid(job.title, job.description) or is_search_page(job.apply_url):
             continue
         job.company = company.name
         job.role = role
@@ -71,7 +73,27 @@ def qualify_jobs(
         elif previous is not None and not previous.posted_at and job.posted_at:
             previous.posted_at = job.posted_at
             previous.posted_at_is_estimated = job.posted_at_is_estimated
-    return list(qualified.values())
+    return _drop_reworded_copies(list(qualified.values()))
+
+
+# Lists that reword titles and link through their own site; used only when nobody else has the role.
+AGGREGATOR_SOURCES = frozenset({"list:coawp-engineering", "list:coawp-science", "list:sawell"})
+
+
+def _drop_reworded_copies(jobs: list[Job]) -> list[Job]:
+    kept = [job for job in jobs if job.source_id not in AGGREGATOR_SOURCES]
+    by_company: dict[str, list[Job]] = {}
+    for job in kept:
+        by_company.setdefault(loose_key(job).split("|")[0], []).append(job)
+    for job in jobs:
+        if job.source_id not in AGGREGATOR_SOURCES:
+            continue
+        others = by_company.setdefault(loose_key(job).split("|")[0], [])
+        if any(same_listing(job, other) for other in others):
+            continue
+        others.append(job)
+        kept.append(job)
+    return kept
 
 
 def _source_priority(source: str) -> int:

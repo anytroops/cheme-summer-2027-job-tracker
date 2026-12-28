@@ -1,0 +1,53 @@
+import contextlib
+import io
+import json
+import unittest
+
+from tracker.applied import is_applied, load_applied, loose_key
+from tracker.models import Job
+from tracker.pipeline import qualify_jobs
+
+
+def _job(company: str, title: str, location: str = "Boston, MA", url: str = "https://example.com/1", source: str = "t") -> Job:
+    return Job(company, title, location, url, "t", source)
+
+
+def _row(company: str, role: str, location: str = "") -> dict[str, str]:
+    return {"company": company, "role": role, "location": location}
+
+
+class AppliedTests(unittest.TestCase):
+    """All companies and roles here are made up."""
+
+    def test_matches_typos_reworded_titles_and_new_links(self) -> None:
+        cases = [
+            (_row("Northwind Biolgics", "Intern, Gene Therapy Purification"),
+             _job("Northwind Biologics", "Summer 2027 Intern, Gene Therapy Purification")),
+            (_row("Acme Tech", "Polymer Engineering Intern"), _job("Acme Technologies", "2027 Summer Intern (Polymer Engineer)")),
+            (_row("Z Foods", "Quality Intern"), _job("Z-Foods", "Quality Engineer Intern")),
+            (_row("Contoso", "Coatngs Engineer"), _job("Contoso", "Internship - Coatings Engineer")),
+        ]
+        for row, job in cases:
+            with self.subTest(row=row):
+                self.assertTrue(is_applied(job, [row]))
+
+    def test_keeps_other_roles_and_places(self) -> None:
+        self.assertFalse(is_applied(_job("Contoso", "Industrial Engineering Intern"), [_row("Contoso", "Engineering Intern")]))
+        self.assertFalse(is_applied(_job("Acmeful Company", "Quality Intern"), [_row("Acme", "Quality Intern")]))
+        row = _row("Contoso", "Manufacturing Engineering Intern", "Albany, NY")
+        self.assertTrue(is_applied(_job("Contoso", "Manufacturing Engineering Intern", "Albany, New York"), [row]))
+        self.assertFalse(is_applied(_job("Contoso", "Manufacturing Engineering Intern", "Dallas, Texas"), [row]))
+
+    def test_private_list_is_never_printed(self) -> None:
+        self.assertEqual(load_applied(""), [])
+        self.assertEqual(load_applied(json.dumps([{"company": "Contoso", "role": None}, {"company": ""}])), [_row("Contoso", "")])
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            self.assertEqual(load_applied("Contoso, Secret Role"), [])
+        self.assertNotIn("Contoso", output.getvalue())
+
+    def test_aggregator_copy_of_a_direct_listing_is_dropped(self) -> None:
+        self.assertEqual(loose_key(_job("Contoso", "Process Engineer, Intern")), loose_key(_job("Contoso", "Intern - Process Engineer")))
+        jobs = [_job("Contoso", "Process Engineer, Intern", url="https://a.com/1", source="list:coawp-engineering"),
+                _job("Contoso", "Intern - Process Engineer", url="https://b.com/2", source="list:mechanical")]
+        self.assertEqual([job.source_id for job in qualify_jobs(jobs, [])], ["list:mechanical"])

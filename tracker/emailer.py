@@ -164,22 +164,26 @@ def due_today(last_sent: str, now: datetime | None = None) -> bool:
 
 def email_keys(job: Job) -> set[str]:
     """Identifiers that mark a role as already emailed: its link, and its company plus title."""
+    from .applied import loose_key
     from .normalize import canonical_url, normalize_name
 
     keys = {f"title:{normalize_name(job.company)}|{normalize_name(job.title)}"}
+    keys.add(loose_key(job))
     if job.apply_url:
         keys.add("url:" + canonical_url(job.apply_url).lower())
     return keys
 
 
 def pending_jobs(jobs: list[Job], last_sent: str, sent_keys: set[str] | None = None) -> list[Job]:
-    from .normalize import normalize_name
+    from .applied import loose_key
+    from .pipeline import AGGREGATOR_SOURCES
 
     # The same role often arrives from two sources; keep one, preferring the employer's own site.
-    unique: dict[tuple[str, str], Job] = {}
-    for job in sorted(jobs, key=lambda item: item.source not in {"Workday", "Greenhouse", "Lever", "Ashby", "Oracle"}):
+    unique: dict[str, Job] = {}
+    direct = {"Workday", "Greenhouse", "Lever", "Ashby", "Oracle"}
+    for job in sorted(jobs, key=lambda item: (item.source not in direct, item.source_id in AGGREGATOR_SOURCES)):
         if job.status == "active":
-            unique.setdefault((normalize_name(job.company), normalize_name(job.title)), job)
+            unique.setdefault(loose_key(job), job)
     active = list(unique.values())
     if sent_keys:
         return [job for job in active if not (email_keys(job) & sent_keys)]

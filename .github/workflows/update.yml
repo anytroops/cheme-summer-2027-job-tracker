@@ -40,6 +40,7 @@ jobs:
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           EMAIL_GREETING_NAME: ${{ secrets.EMAIL_GREETING_NAME }}
+          APPLIED_ROLES: ${{ secrets.APPLIED_ROLES }}
           TEST_EMAIL_TO: ${{ inputs.test_email_to }}
         run: |
           if [[ -n "$TEST_EMAIL_TO" ]]; then
