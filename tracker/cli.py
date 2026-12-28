@@ -212,6 +212,11 @@ def send_digest(
             seen[job.company] = seen.get(job.company, 0) + 1
         ranked = sorted(pending, key=lambda job: (order[id(job)], job.tier or 9, job.company.lower()))
         pending = [job for job in ranked if job.area][:25] + [job for job in ranked if not job.area][:15]
+        limit = int(os.environ.get("EMAIL_LIMIT") or 0)
+        if limit:
+            # Used for hand-sent emails: a shorter list, still NYC/Chicago first.
+            near = [job for job in pending if job.area][: limit * 2 // 3]
+            pending = near + [job for job in pending if not job.area][: limit - len(near)]
 
     def record_sent() -> None:
         for job in pending:
