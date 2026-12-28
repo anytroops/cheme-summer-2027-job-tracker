@@ -698,7 +698,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "07219b2e97f46b89"
     },
     {
@@ -1393,10 +1393,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-21T21:52:19+00:00",
-      "last_seen": "2026-12-28T08:19:22+00:00",
+      "last_seen": "2026-12-28T11:16:20+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0eb840c427a37254"
@@ -1638,7 +1638,7 @@
       "first_seen": "2026-12-23T07:28:41+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "111cfeaa2bca3547"
     },
     {
@@ -2458,7 +2458,7 @@
       "first_seen": "2026-12-27T07:29:20+00:00",
       "last_seen": "2026-12-27T07:29:20+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "18b75af683808d54"
     },
     {
@@ -4713,10 +4713,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-24T19:44:40+00:00",
-      "last_seen": "2026-12-28T08:19:22+00:00",
+      "last_seen": "2026-12-28T11:16:20+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3258acd648309ece"
@@ -6413,12 +6413,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-20",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-27T07:29:20+00:00",
+      "last_seen": "2026-12-28T11:16:20+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "49297f770fddd39a"
     },
     {
@@ -7398,7 +7398,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-27T11:18:27+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "539f2fcc5707b31a"
     },
     {
@@ -8196,9 +8196,9 @@
       "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T20:07:56+00:00",
-      "last_seen": "2026-12-26T07:25:59+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2026-12-28T11:16:20+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "5d9b2e19bc11c51d"
     },
     {
@@ -9798,7 +9798,7 @@
       "first_seen": "2026-12-18T18:19:24+00:00",
       "last_seen": "2026-12-19T06:26:48+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "6dddb041b59f85ee"
     },
     {
@@ -19557,8 +19557,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d5657cb00c7f9f99"
     },
     {
@@ -20418,7 +20418,7 @@
       "first_seen": "2026-12-22T20:07:56+00:00",
       "last_seen": "2026-12-27T18:43:26+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "e042a77a26a40710"
     },
     {
@@ -21658,7 +21658,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f0246b31153eeff7"
     },
     {
@@ -21973,10 +21973,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-22",
+      "posted_at": "2026-12-21",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-22T07:45:59+00:00",
-      "last_seen": "2026-12-28T08:19:22+00:00",
+      "last_seen": "2026-12-28T11:16:20+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "f3dd7d709fe025d2"
@@ -22278,7 +22278,7 @@
       "first_seen": "2026-12-18T06:49:01+00:00",
       "last_seen": "2026-12-28T08:19:22+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "f9ebd8f8e056fd8e"
     },
     {
