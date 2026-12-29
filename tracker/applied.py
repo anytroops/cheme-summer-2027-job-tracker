@@ -93,10 +93,20 @@ def same_listing(left: Job, right: Job) -> bool:
     return a == b or (shared >= 2 and (shared / len(a | b) >= 0.6 or (min(len(a), len(b)) >= 3 and shared == min(len(a), len(b)))))
 
 
+_STATES = {
+    "alabama": "al", "arizona": "az", "california": "ca", "cali": "ca", "colorado": "co", "connecticut": "ct",
+    "delaware": "de", "florida": "fl", "georgia": "ga", "illinois": "il", "indiana": "in", "iowa": "ia", "kentucky": "ky",
+    "maine": "me", "maryland": "md", "massachusetts": "ma", "michigan": "mi", "minnesota": "mn", "missouri": "mo",
+    "new jersey": "nj", "new york": "new york ny", "north carolina": "nc", "ohio": "oh", "oregon": "or",
+    "pennsylvania": "pa", "south carolina": "sc", "tennessee": "tn", "texas": "tx", "virginia": "va", "wisconsin": "wi",
+}
+
+
 def _same_place(applied: str, listed: str) -> bool:
     """False only when the sheet names a place and the listing is clearly somewhere else."""
     def words(value: str) -> set[str]:
         text = re.sub(r"\bnyc\b", "new york city ny", normalize_name(value))
+        text = re.sub(r"\b(" + "|".join(_STATES) + r")\b", lambda match: _STATES[match.group(1)], text)
         return set(text.split()) - {"city", "new", "united", "states", "us", "usa", "st", "north", "south", "san", "park"}
 
     left, right = words(applied), words(listed)
@@ -114,6 +124,8 @@ def same_role(applied_role: str, job: Job) -> bool:
     listed = _role_words(job.title, job.company, job.location)
     if not wanted or not listed:
         return wanted == listed
+    if set(wanted) == {"research", "development", "engineer"}:
+        wanted.remove("engineer")  # "R&D Engineer" is usually listed as "R&D Intern".
     found = sum(_covered(word, listed) for word in wanted)
     # "Quality Intern" and "Quality Engineer Intern" are the same role; "engineer" adds nothing.
     extra = sum(not _covered(word, wanted) for word in listed if word != "engineer" or wanted == ["engineer"])
@@ -121,6 +133,8 @@ def same_role(applied_role: str, job: Job) -> bool:
         # "Engineering Intern" must not swallow "Process Engineering Intern".
         generic = len(wanted) == 1 or set(wanted) == {"research", "development"}
         return extra <= (0 if generic else 1 if len(wanted) == 2 else 3)
+    if len(listed) >= 3 and extra == 0 and found / len(wanted) >= 0.6:
+        return True  # Lists often shorten a long title.
     return len(wanted) >= 3 and found / len(wanted) >= 0.75 and extra <= 1
 
 

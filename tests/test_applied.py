@@ -38,6 +38,13 @@ class AppliedTests(unittest.TestCase):
         self.assertTrue(is_applied(_job("Contoso", "Manufacturing Engineering Intern", "Albany, New York"), [row]))
         self.assertFalse(is_applied(_job("Contoso", "Manufacturing Engineering Intern", "Dallas, Texas"), [row]))
 
+    def test_state_names_and_shortened_titles(self) -> None:
+        self.assertTrue(is_applied(_job("Contoso", "R&D Intern", "Trenton, New Jersey"), [_row("Contoso", "R&D Engineer", "NJ")]))
+        self.assertTrue(is_applied(_job("Contoso", "Site Engineering Intern", "Portland, ME"), [_row("Contoso", "Engineer Site Intern", "Maine")]))
+        self.assertFalse(is_applied(_job("Contoso", "R&D Intern", "Dallas, TX"), [_row("Contoso", "R&D Intern", "New Jersey")]))
+        row = _row("Contoso", "Coatings Intern - Thin Film & Bulk Polymers in Harsh Weather")
+        self.assertTrue(is_applied(_job("Contoso", "Coatings - Thin Film & Bulk Polymers, Intern"), [row]))
+
     def test_private_list_is_never_printed(self) -> None:
         self.assertEqual(load_applied(""), [])
         self.assertEqual(load_applied(json.dumps([{"company": "Contoso", "role": None}, {"company": ""}])), [_row("Contoso", "")])
