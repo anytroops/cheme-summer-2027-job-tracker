@@ -45,6 +45,11 @@ class AppliedTests(unittest.TestCase):
         row = _row("Contoso", "Coatings Intern - Thin Film & Bulk Polymers in Harsh Weather")
         self.assertTrue(is_applied(_job("Contoso", "Coatings - Thin Film & Bulk Polymers, Intern"), [row]))
 
+    def test_msat_abbreviation(self) -> None:
+        row = _row("Contoso", "Manufacturing Sciences & Analytical Technology (MSAT) Downstream Lab Intern")
+        self.assertTrue(is_applied(_job("Contoso", "MSAT Downstream Lab, Intern"), [row]))
+        self.assertFalse(is_applied(_job("Contoso", "MSAT Upstream Bioreactor, Intern"), [row]))
+
     def test_private_list_is_never_printed(self) -> None:
         self.assertEqual(load_applied(""), [])
         self.assertEqual(load_applied(json.dumps([{"company": "Contoso", "role": None}, {"company": ""}])), [_row("Contoso", "")])

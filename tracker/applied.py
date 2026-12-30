@@ -118,10 +118,15 @@ def _same_place(applied: str, listed: str) -> bool:
     return bool((cities or left) & right)
 
 
+def _short_msat(title: str) -> str:
+    """"Manufacturing Sciences & Analytical Technology (MSAT)" and "MSAT" are the same department."""
+    return re.sub(r"manufacturing sciences? (?:and|&) (?:analytical )?technolog(?:y|ies)(?:\s*\(msat\))?", "MSAT", title, flags=re.I)
+
+
 def same_role(applied_role: str, job: Job) -> bool:
     """True when the titles describe the same role; extra specialties in the listing mean a different role."""
-    wanted = _role_words(applied_role)
-    listed = _role_words(job.title, job.company, job.location)
+    wanted = _role_words(_short_msat(applied_role))
+    listed = _role_words(_short_msat(job.title), job.company, job.location)
     if not wanted or not listed:
         return wanted == listed
     if set(wanted) == {"research", "development", "engineer"}:
