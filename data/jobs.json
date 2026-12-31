@@ -138,7 +138,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-01T19:44:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "00cfd105f12bfeb7"
     },
     {
@@ -513,12 +513,12 @@
       "tier": 1,
       "tier_reason": "Large pharma/medtech intern and co-op program with many NJ roles.",
       "area": "",
-      "posted_at": "2026-12-29",
+      "posted_at": "2026-12-28",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2026-12-30T20:26:46+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "03e9f63e9e17e543"
     },
     {
@@ -577,8 +577,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "04017a861d907365"
     },
     {
@@ -997,8 +997,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-29T20:59:54+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "063221224099641f"
     },
     {
@@ -1938,7 +1938,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "0af2eb8becb13dfe"
     },
     {
@@ -2513,10 +2513,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-29T20:59:54+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "0f6f68104ae9201c"
@@ -3398,7 +3398,7 @@
       "first_seen": "2026-12-30T20:26:46+00:00",
       "last_seen": "2026-12-30T20:26:46+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "154f6b66122284f1"
     },
     {
@@ -5017,8 +5017,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "2087c09533f95cc1"
     },
     {
@@ -5693,10 +5693,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-30",
+      "posted_at": "2026-12-29",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T08:09:57+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2465356ccae871be"
@@ -5960,6 +5960,26 @@
       "status": "closed",
       "misses": 3,
       "job_id": "25ca54390bfc1d7e"
+    },
+    {
+      "company": "Takeda",
+      "title": "2027 Summer Internship Program: AI/ML for Drug Discovery Intern",
+      "location": "Cambridge, MA",
+      "apply_url": "https://sawell.app/jobs/2027-summer-internship-program-ai-ml-for-drug-discovery-intern-at-takeda-cj_50b9c0a2699919761d9633fcbbec8dde13eb3b9c",
+      "source": "US internships (SawellApp)",
+      "source_id": "list:sawell",
+      "source_url": "",
+      "role": "rnd",
+      "tier": 1,
+      "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
+      "area": "",
+      "posted_at": "2026-12-29",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-31T11:07:00+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "261e07338995453a"
     },
     {
       "company": "JBT Marel",
@@ -6897,8 +6917,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-29T20:59:54+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "2cdfcbc025fd6941"
     },
     {
@@ -7213,10 +7233,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T08:09:57+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "2f0d845b8182f07b"
@@ -7238,7 +7258,7 @@
       "first_seen": "2026-12-31T08:09:57+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "2f407ba22570c063"
     },
     {
@@ -7298,7 +7318,7 @@
       "first_seen": "2026-12-30T20:26:46+00:00",
       "last_seen": "2026-12-30T20:26:46+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "2f9beb5bde4f5cc7"
     },
     {
@@ -8098,7 +8118,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "34be5559a3d27493"
     },
     {
@@ -9073,10 +9093,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "chicago",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T23:36:12+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "3acdd1a87f559b5d"
@@ -9198,7 +9218,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3bb5f2f1bae20dc3"
     },
     {
@@ -9338,7 +9358,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3cd697faa4d07ccf"
     },
     {
@@ -9773,10 +9793,10 @@
       "tier": 2,
       "tier_reason": "Medtech manufacturing.",
       "area": "",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:46:28+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "4025c982806b4a2b"
@@ -10798,7 +10818,7 @@
       "first_seen": "2026-12-09T11:17:01+00:00",
       "last_seen": "2026-12-09T11:17:01+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "481f862d36d4bc6c"
     },
     {
@@ -11038,7 +11058,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-29T08:33:17+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "49d58a9f30b1094d"
     },
     {
@@ -11718,7 +11738,7 @@
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "4f5e546eb68bbc87"
     },
     {
@@ -12336,9 +12356,9 @@
       "posted_at": "2026-12-29",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T23:36:12+00:00",
-      "last_seen": "2026-12-29T08:33:17+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "52a3a7f68dfc1118"
     },
     {
@@ -14438,7 +14458,7 @@
       "first_seen": "2026-12-29T20:59:54+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "6135641374a475bd"
     },
     {
@@ -15816,9 +15836,9 @@
       "posted_at": "2026-12-13",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-30T11:06:40+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "6af4e5e0e6938994"
     },
     {
@@ -16237,8 +16257,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "6e8b220c1fc13c6d"
     },
     {
@@ -16398,7 +16418,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "6f41c299fc9ce405"
     },
     {
@@ -17058,7 +17078,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "7481007e6e76a761"
     },
     {
@@ -17958,7 +17978,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-30T11:06:40+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "793804c959678cfe"
     },
     {
@@ -18158,7 +18178,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "7a5fd4deefbcefe9"
     },
     {
@@ -19078,7 +19098,7 @@
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "823cbc1cf4585e7d"
     },
     {
@@ -19373,10 +19393,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "844ecbeb11b0f68e"
@@ -19393,10 +19413,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "844ed817d4efdff7"
@@ -19913,12 +19933,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-23",
+      "posted_at": "2026-12-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "882e6f2017474774"
     },
     {
@@ -20498,7 +20518,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "8ad2305c15890f87"
     },
     {
@@ -21918,7 +21938,7 @@
       "first_seen": "2026-12-29T20:59:54+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "92c9c9715e9102b5"
     },
     {
@@ -22757,8 +22777,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-30T08:09:06+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "987eea2253673f92"
     },
     {
@@ -24957,8 +24977,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-29T20:59:54+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a73b4f8b092f31ac"
     },
     {
@@ -25158,7 +25178,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a86ba70c7aafbb7d"
     },
     {
@@ -25313,10 +25333,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "a9429fe1d451b37f"
@@ -25433,10 +25453,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-29",
+      "posted_at": "2026-12-28",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-29T20:59:54+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "aa5a0ce72e62290c"
@@ -25458,7 +25478,7 @@
       "first_seen": "2026-12-31T08:09:57+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "aaa2c9574ea60a83"
     },
     {
@@ -25538,7 +25558,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "ab93190d321a0fec"
     },
     {
@@ -25598,7 +25618,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "ac1e548e7bf1cb35"
     },
     {
@@ -26798,7 +26818,7 @@
       "first_seen": "2026-12-18T05:07:15+00:00",
       "last_seen": "2026-12-18T05:07:15+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b3ecc90348caaa11"
     },
     {
@@ -27333,10 +27353,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T08:09:57+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b78062288c739480"
@@ -27418,7 +27438,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b7deaec032f1137c"
     },
     {
@@ -27838,7 +27858,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b9d2960a57a87f27"
     },
     {
@@ -27897,8 +27917,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-29T08:33:17+00:00",
       "last_seen": "2026-12-29T08:33:17+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "ba7ddec62adf30d0"
     },
     {
@@ -28193,10 +28213,10 @@
       "tier": 1,
       "tier_reason": "Top pharma; Boston and LA bioprocess sites.",
       "area": "",
-      "posted_at": "2026-12-24",
+      "posted_at": "2026-12-23",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "bc3ccf211e9c3c59"
@@ -28873,10 +28893,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T08:09:57+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "c10de6800010cbff"
@@ -29282,6 +29302,26 @@
       "job_id": "c330eb87a26321ae"
     },
     {
+      "company": "Terracon",
+      "title": "2027 Summer Intern for Natural Resources-Environmental Department",
+      "location": "Raleigh, NC",
+      "apply_url": "https://sawell.app/jobs/2027-summer-intern-for-natural-resources-environmental-department-at-terracon-cj_b51f56b8563916daa5254c78089369b3ed1cf2ab",
+      "source": "US internships (SawellApp)",
+      "source_id": "list:sawell",
+      "source_url": "",
+      "role": "ehs_sustainability",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-30",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-31T11:07:00+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "c355466a644547e0"
+    },
+    {
       "company": "Genentech",
       "title": "2027 Summer Intern - Immunology Discovery",
       "location": "South San Francisco",
@@ -29500,6 +29540,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "c43f23d2c77ac74f"
+    },
+    {
+      "company": "Johnson & Johnson",
+      "title": "Manufacturing Engineering, Co-op",
+      "location": "Cornelia, GA",
+      "apply_url": "https://coawp.com/go/fb6e4265-b1d8-4ad8-b072-e22cedcfbb95?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 1,
+      "tier_reason": "Large pharma/medtech intern and co-op program with many NJ roles.",
+      "area": "",
+      "posted_at": "2026-12-27",
+      "posted_at_is_estimated": false,
+      "first_seen": "2026-12-31T11:07:00+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "c44f2615445c1ba9"
     },
     {
       "company": "Fanatics Collectibles",
@@ -29978,7 +30038,7 @@
       "first_seen": "2026-12-29T20:59:54+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "c7e7fd047664f735"
     },
     {
@@ -30213,10 +30273,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "c959189cd1f9e396"
@@ -30713,10 +30773,10 @@
       "tier": 2,
       "tier_reason": "Chicago-headquartered; R&D internships in Chicago.",
       "area": "",
-      "posted_at": "2026-12-29",
+      "posted_at": "2026-12-28",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T23:36:12+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "cc8577d3b338281c"
@@ -31438,7 +31498,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "d18b851907ec5a21"
     },
     {
@@ -31473,10 +31533,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T08:09:57+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d19f333d31763d56"
@@ -31518,7 +31578,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "d21b2f819309a991"
     },
     {
@@ -31818,7 +31878,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "d40105d45c8b35cb"
     },
     {
@@ -32298,7 +32358,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "d69f75c2424768be"
     },
     {
@@ -32437,8 +32497,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-29T20:59:54+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "d7a8e5a50b33b85d"
     },
     {
@@ -32473,10 +32533,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-24",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "d8b7b0053ec4c2c6"
@@ -33578,7 +33638,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "e03f47caabfd1873"
     },
     {
@@ -34077,8 +34137,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-29T08:33:17+00:00",
       "last_seen": "2026-12-29T08:33:17+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "e47b20b4d826f54f"
     },
     {
@@ -34318,7 +34378,7 @@
       "first_seen": "2026-12-17T01:39:13+00:00",
       "last_seen": "2026-12-17T01:39:13+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "e5c48433cae148c3"
     },
     {
@@ -35102,6 +35162,26 @@
       "job_id": "eb071c5fbceed5dd"
     },
     {
+      "company": "Terracon",
+      "title": "2027 Summer Intern for Industrial Hygiene-Environmental Department",
+      "location": "Raleigh, NC",
+      "apply_url": "https://sawell.app/jobs/2027-summer-intern-for-industrial-hygiene-environmental-department-at-terracon-cj_00b84361d9ffd3e16ce16aac5d912d3fe8c377d2",
+      "source": "US internships (SawellApp)",
+      "source_id": "list:sawell",
+      "source_url": "",
+      "role": "ehs_sustainability",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-30",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-31T11:07:00+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "eb2234852cab340d"
+    },
+    {
       "company": "Insmed",
       "title": "Gene Therapy Research, Intern",
       "location": "San Diego, CA",
@@ -35153,10 +35233,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "eb8b3ab7a12f6a5f"
@@ -35798,7 +35878,7 @@
       "first_seen": "2026-12-29T20:59:54+00:00",
       "last_seen": "2026-12-30T08:09:06+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "f2cbb4a1291ae03c"
     },
     {
@@ -35958,7 +36038,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "f3676e60263a584f"
     },
     {
@@ -36858,8 +36938,28 @@
       "first_seen": "2026-12-31T08:09:57+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "fbd5f6f21ab14a81"
+    },
+    {
+      "company": "Terracon",
+      "title": "2027 Summer Intern for Environmental Department - Site Investigation and Remediation",
+      "location": "Raleigh, NC",
+      "apply_url": "https://sawell.app/jobs/2027-summer-intern-for-environmental-department-site-investigation-and-remediati-at-terracon-cj_01772c8f2f524d18b714e1acc870c31e22c567f0",
+      "source": "US internships (SawellApp)",
+      "source_id": "list:sawell",
+      "source_url": "",
+      "role": "ehs_sustainability",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2026-12-30",
+      "posted_at_is_estimated": true,
+      "first_seen": "2026-12-31T11:07:00+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "fbd69e20bfeadbb5"
     },
     {
       "company": "Sanofi",
@@ -36957,8 +37057,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "fcb87ee9c6d4607d"
     },
     {
@@ -37333,10 +37433,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T08:09:57+00:00",
-      "last_seen": "2026-12-31T08:09:57+00:00",
+      "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "ff4cef373da45dfb"
