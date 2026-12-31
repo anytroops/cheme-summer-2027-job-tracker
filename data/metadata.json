@@ -1,5 +1,5 @@
 {
-  "last_material_update": "2026-12-30T20:26:46+00:00",
+  "last_material_update": "2026-12-31T08:09:57+00:00",
   "source_errors": [
     "workday:3m/Search: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:abbott/abbottcareers: HTTPError: HTTP Error 429: Too Many Requests",
@@ -11,7 +11,6 @@
     "workday:campbellsoup/ExternalCareers_GlobalSite: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:cc/ChanelCareers: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:chemours/Chemours: HTTPError: HTTP Error 429: Too Many Requests",
-    "workday:chevron/University: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:churchdwight/chdcareers: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:clorox/Clorox: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:conagrabrands/Careers_US: HTTPError: HTTP Error 429: Too Many Requests",
@@ -44,7 +43,6 @@
     "workday:smucker/us_external_careers: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:solenis/Solenis: HTTPError: HTTP Error 429: Too Many Requests",
     "workday:ttmtech/jobs: HTTPError: HTTP Error 429: Too Many Requests",
-    "workday:westlake/westlake: HTTPError: HTTP Error 429: Too Many Requests",
-    "workday:zoetis/zoetis_intern: HTTPError: HTTP Error 429: Too Many Requests"
+    "workday:westlake/westlake: HTTPError: HTTP Error 429: Too Many Requests"
   ]
 }
