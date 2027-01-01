@@ -573,10 +573,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-25",
+      "posted_at": "2026-12-18",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-19T06:26:48+00:00",
-      "last_seen": "2027-01-01T08:31:48+00:00",
+      "last_seen": "2027-01-01T11:06:33+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "03f80e0be1635089"
@@ -3898,7 +3898,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-21T21:52:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "17ddfd41bf755517"
     },
     {
@@ -4438,7 +4438,7 @@
       "first_seen": "2026-12-26T18:17:22+00:00",
       "last_seen": "2026-12-26T18:17:22+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "1ca05d5418767793"
     },
     {
@@ -5218,7 +5218,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "213e0d58cbe1b4fb"
     },
     {
@@ -9118,7 +9118,7 @@
       "first_seen": "2026-12-28T23:36:12+00:00",
       "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3acdd1a87f559b5d"
     },
     {
@@ -9178,7 +9178,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3b33c48e69a92b61"
     },
     {
@@ -9638,7 +9638,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3eaf9af35a637f4a"
     },
     {
@@ -9818,7 +9818,7 @@
       "first_seen": "2026-12-28T19:46:28+00:00",
       "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "4025c982806b4a2b"
     },
     {
@@ -12398,7 +12398,7 @@
       "first_seen": "2026-12-28T23:36:12+00:00",
       "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "52a3a7f68dfc1118"
     },
     {
@@ -15053,10 +15053,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2027-01-01",
+      "posted_at": "2026-12-31",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T20:43:53+00:00",
-      "last_seen": "2027-01-01T08:31:48+00:00",
+      "last_seen": "2027-01-01T11:06:33+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "651943b2dc2d7193"
@@ -15557,8 +15557,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "68dbe4fbe496aeaf"
     },
     {
@@ -15678,7 +15678,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "6975070662383dfc"
     },
     {
@@ -15896,9 +15896,9 @@
       "posted_at": "2026-12-13",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-31T11:07:00+00:00",
+      "last_seen": "2027-01-01T11:06:33+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "6af4e5e0e6938994"
     },
     {
@@ -16198,7 +16198,7 @@
       "first_seen": "2026-12-31T08:09:57+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "6d2ef37755e5b3d0"
     },
     {
@@ -19453,10 +19453,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2027-01-01T08:31:48+00:00",
+      "last_seen": "2027-01-01T11:06:33+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "844ecbeb11b0f68e"
@@ -19976,9 +19976,9 @@
       "posted_at": "2026-12-03",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-31T20:43:53+00:00",
-      "last_seen": "2026-12-31T20:43:53+00:00",
+      "last_seen": "2027-01-01T11:06:33+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "87da5c94325a000d"
     },
     {
@@ -21762,6 +21762,26 @@
       "job_id": "90c6697686137df3"
     },
     {
+      "company": "Northrop Grumman",
+      "title": "2027 Process & Product Engineer Intern - Redondo Beach CA",
+      "location": "United..., United States",
+      "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "general_engineering",
+      "tier": 2,
+      "tier_reason": "Defense manufacturing and materials.",
+      "area": "",
+      "posted_at": "2027-01-01",
+      "posted_at_is_estimated": true,
+      "first_seen": "2027-01-01T11:06:33+00:00",
+      "last_seen": "2027-01-01T11:06:33+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "9110ef5c7caa7a28"
+    },
+    {
       "company": "Allison Transmission",
       "title": "Internship - Manufacturing Engineer",
       "location": "Indianapolis, IN",
@@ -22538,7 +22558,7 @@
       "first_seen": "2026-12-21T21:52:19+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "95a13084f487ad7d"
     },
     {
@@ -24037,8 +24057,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "9f2da47cd24017f0"
     },
     {
@@ -24717,8 +24737,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a52472c58f724b18"
     },
     {
@@ -25458,7 +25478,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "a9429fe1d451b37f"
     },
     {
@@ -27198,7 +27218,7 @@
       "first_seen": "2026-12-01T05:58:54+00:00",
       "last_seen": "2026-12-01T05:58:54+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b568cadca0d5a080"
     },
     {
@@ -27378,7 +27398,7 @@
       "first_seen": "2026-12-16T10:04:23+00:00",
       "last_seen": "2026-12-18T18:19:24+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "b71aa9fb3b03687f"
     },
     {
@@ -27717,8 +27737,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b84b70d8aae1fcbc"
     },
     {
@@ -28378,7 +28398,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-31T11:07:00+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "bc3ccf211e9c3c59"
     },
     {
@@ -29338,7 +29358,7 @@
       "first_seen": "2026-12-18T05:07:15+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "c29e34b75166b708"
     },
     {
@@ -30433,10 +30453,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2027-01-01T08:31:48+00:00",
+      "last_seen": "2027-01-01T11:06:33+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "c959189cd1f9e396"
@@ -30953,10 +30973,10 @@
       "tier": 2,
       "tier_reason": "Chicago-headquartered; R&D internships in Chicago.",
       "area": "",
-      "posted_at": "2026-12-29",
+      "posted_at": "2026-12-28",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T23:36:12+00:00",
-      "last_seen": "2027-01-01T08:31:48+00:00",
+      "last_seen": "2027-01-01T11:06:33+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "cc8577d3b338281c"
@@ -31297,8 +31317,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "cf2732442516323a"
     },
     {
@@ -34358,7 +34378,7 @@
       "first_seen": "2026-12-14T11:17:46+00:00",
       "last_seen": "2026-12-14T11:17:46+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "e47753c3ffd5b015"
     },
     {
@@ -34877,8 +34897,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "e830af6b9e88bf3b"
     },
     {
