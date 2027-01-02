@@ -2137,8 +2137,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "0c2fdcf2a3ef639b"
     },
     {
@@ -2400,6 +2400,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "0e1e2db0e9e63d3f"
+    },
+    {
+      "company": "Relling",
+      "title": "Manufacturing Engineering, Intern",
+      "location": "San Francisco, CA",
+      "apply_url": "https://coawp.com/go/c3ab8693-bbf0-4de6-a29a-267566885d1a?from=github-us-engineering",
+      "source": "Engineering list (coawp)",
+      "source_id": "list:coawp-engineering",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2027-01-02",
+      "posted_at_is_estimated": false,
+      "first_seen": "2027-01-02T11:06:38+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "0e7fce202b12b502"
     },
     {
       "company": "Entegris",
@@ -7038,7 +7058,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "2d87021d0cf1a66b"
     },
     {
@@ -9258,7 +9278,7 @@
       "first_seen": "2026-12-08T05:18:41+00:00",
       "last_seen": "2027-01-01T21:04:58+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "3b33c48e69a92b61"
     },
     {
@@ -13117,8 +13137,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "5652c251f5e909cb"
     },
     {
@@ -15213,10 +15233,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2027-01-01",
+      "posted_at": "2026-12-31",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T20:43:53+00:00",
-      "last_seen": "2027-01-02T07:54:47+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "651943b2dc2d7193"
@@ -16056,9 +16076,9 @@
       "posted_at": "2026-12-13",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2027-01-01T11:06:33+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
-      "misses": 2,
+      "misses": 0,
       "job_id": "6af4e5e0e6938994"
     },
     {
@@ -18416,9 +18436,9 @@
       "posted_at": "2026-12-03",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "closed",
-      "misses": 3,
+      "last_seen": "2027-01-02T11:06:38+00:00",
+      "status": "active",
+      "misses": 0,
       "job_id": "7a5fd4deefbcefe9"
     },
     {
@@ -18837,8 +18857,8 @@
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2027-01-01T08:31:48+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "7d63df8d9afbd6e0"
     },
     {
@@ -19593,10 +19613,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2027-01-02T07:54:47+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "844ecbeb11b0f68e"
@@ -19938,7 +19958,7 @@
       "first_seen": "2026-12-31T08:09:57+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "86f1bc084b89ce1f"
     },
     {
@@ -20193,12 +20213,12 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-18",
+      "posted_at": "2026-12-19",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-18T06:49:01+00:00",
-      "last_seen": "2027-01-01T08:31:48+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 0,
       "job_id": "882e6f2017474774"
     },
     {
@@ -21953,10 +21973,10 @@
       "tier": 2,
       "tier_reason": "Defense manufacturing and materials.",
       "area": "",
-      "posted_at": "2027-01-02",
+      "posted_at": "2027-01-01",
       "posted_at_is_estimated": true,
       "first_seen": "2027-01-01T11:06:33+00:00",
-      "last_seen": "2027-01-02T07:54:47+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "9110ef5c7caa7a28"
@@ -22740,6 +22760,26 @@
       "status": "active",
       "misses": 0,
       "job_id": "95a13084f487ad7d"
+    },
+    {
+      "company": "UPS",
+      "title": "Summer 2027 Industrial Engineering Co-Op",
+      "location": "LOUISVILLE, Kentucky",
+      "apply_url": "https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL/Summer-2027-Industrial-Engineering-Co-Op",
+      "source": "Internships list (zapplyjobs)",
+      "source_id": "list:zapply",
+      "source_url": "",
+      "role": "manufacturing_operations",
+      "tier": 0,
+      "tier_reason": "",
+      "area": "",
+      "posted_at": "2027-01-02",
+      "posted_at_is_estimated": true,
+      "first_seen": "2027-01-02T11:06:38+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
+      "status": "active",
+      "misses": 0,
+      "job_id": "95afeee6220d7a20"
     },
     {
       "company": "AbbVie",
@@ -23698,7 +23738,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "9c818e7396f2331f"
     },
     {
@@ -24457,8 +24497,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "a0d0830966b8e029"
     },
     {
@@ -25858,7 +25898,7 @@
       "first_seen": "2026-12-28T19:31:49+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "aaf2fcf82dd60961"
     },
     {
@@ -25978,7 +26018,7 @@
       "first_seen": "2026-12-03T11:16:19+00:00",
       "last_seen": "2026-12-31T08:09:57+00:00",
       "status": "active",
-      "misses": 1,
+      "misses": 2,
       "job_id": "acd602b6a75cf90a"
     },
     {
@@ -27657,8 +27697,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-28T19:31:49+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "b749fd1d54079df9"
     },
     {
@@ -27733,10 +27773,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-31T08:09:57+00:00",
-      "last_seen": "2027-01-02T07:54:47+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "b78062288c739480"
@@ -30257,8 +30297,8 @@
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-01T19:44:58+00:00",
       "last_seen": "2026-12-03T11:16:19+00:00",
-      "status": "active",
-      "misses": 2,
+      "status": "closed",
+      "misses": 3,
       "job_id": "c64e152cd506ee76"
     },
     {
@@ -30673,10 +30713,10 @@
       "tier": 1,
       "tier_reason": "Top biotech; process development and manufacturing internships.",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2027-01-02T07:54:47+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "c959189cd1f9e396"
@@ -31173,10 +31213,10 @@
       "tier": 2,
       "tier_reason": "Chicago-headquartered; R&D internships in Chicago.",
       "area": "",
-      "posted_at": "2026-12-29",
+      "posted_at": "2026-12-28",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-28T23:36:12+00:00",
-      "last_seen": "2027-01-02T07:54:47+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "cc8577d3b338281c"
@@ -34624,7 +34664,7 @@
     {
       "company": "AtkinsRéalis",
       "title": "Water Infrastructure Engineering, Intern",
-      "location": "Escanaba, MI; Henderson, NV",
+      "location": "Escanaba, MI",
       "apply_url": "https://coawp.com/go/b6a087d0-6334-47f0-8f7b-862d324677ab?from=github-us-engineering",
       "source": "Engineering list (coawp)",
       "source_id": "list:coawp-engineering",
@@ -34636,7 +34676,7 @@
       "posted_at": "2026-12-20",
       "posted_at_is_estimated": false,
       "first_seen": "2026-12-28T19:31:49+00:00",
-      "last_seen": "2026-12-30T08:09:06+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "e4a7b1df7a82864b"
@@ -35713,10 +35753,10 @@
       "tier": 0,
       "tier_reason": "",
       "area": "",
-      "posted_at": "2026-12-31",
+      "posted_at": "2026-12-30",
       "posted_at_is_estimated": true,
       "first_seen": "2026-12-30T20:26:46+00:00",
-      "last_seen": "2027-01-02T07:54:47+00:00",
+      "last_seen": "2027-01-02T11:06:38+00:00",
       "status": "active",
       "misses": 0,
       "job_id": "eb8b3ab7a12f6a5f"
@@ -37458,7 +37498,7 @@
       "first_seen": "2026-12-31T08:09:57+00:00",
       "last_seen": "2027-01-02T07:54:47+00:00",
       "status": "active",
-      "misses": 0,
+      "misses": 1,
       "job_id": "fbd5f6f21ab14a81"
     },
     {
